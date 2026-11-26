@@ -1,0 +1,2 @@
+"/usr/bin/gcc-ar-13" cr liboctree.a CMakeFiles/octree.dir/src/octree.c.o CMakeFiles/octree.dir/src/geometry.c.o CMakeFiles/octree.dir/src/grid.c.o
+"/usr/bin/gcc-ranlib-13" liboctree.a
