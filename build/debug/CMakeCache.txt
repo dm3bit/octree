@@ -220,6 +220,9 @@ MEMORYCHECK_COMMAND:FILEPATH=MEMORYCHECK_COMMAND-NOTFOUND
 //File that contains suppressions for the memory checker
 MEMORYCHECK_SUPPRESSIONS_FILE:FILEPATH=
 
+//Build octree benchmarks
+OCTREE_BUILD_BENCHMARKS:BOOL=OFF
+
 //Enable interprocedural optimization (LTO)
 OCTREE_ENABLE_IPO:BOOL=ON
 

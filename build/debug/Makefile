@@ -568,6 +568,58 @@ test_morton_grid/fast:
 	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_morton_grid.dir/build.make tests/CMakeFiles/test_morton_grid.dir/build
 .PHONY : test_morton_grid/fast
 
+#=============================================================================
+# Target rules for targets named test_partition
+
+# Build rule for target.
+test_partition: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 test_partition
+.PHONY : test_partition
+
+# fast build rule for target.
+test_partition/fast:
+	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_partition.dir/build.make tests/CMakeFiles/test_partition.dir/build
+.PHONY : test_partition/fast
+
+#=============================================================================
+# Target rules for targets named test_static_tree
+
+# Build rule for target.
+test_static_tree: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 test_static_tree
+.PHONY : test_static_tree
+
+# fast build rule for target.
+test_static_tree/fast:
+	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_static_tree.dir/build.make tests/CMakeFiles/test_static_tree.dir/build
+.PHONY : test_static_tree/fast
+
+#=============================================================================
+# Target rules for targets named test_static_tree_builder
+
+# Build rule for target.
+test_static_tree_builder: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 test_static_tree_builder
+.PHONY : test_static_tree_builder
+
+# fast build rule for target.
+test_static_tree_builder/fast:
+	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_static_tree_builder.dir/build.make tests/CMakeFiles/test_static_tree_builder.dir/build
+.PHONY : test_static_tree_builder/fast
+
+#=============================================================================
+# Target rules for targets named test_static_tree_query
+
+# Build rule for target.
+test_static_tree_query: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 test_static_tree_query
+.PHONY : test_static_tree_query
+
+# fast build rule for target.
+test_static_tree_query/fast:
+	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_static_tree_query.dir/build.make tests/CMakeFiles/test_static_tree_query.dir/build
+.PHONY : test_static_tree_query/fast
+
 src/geometry.o: src/geometry.c.o
 .PHONY : src/geometry.o
 
@@ -688,6 +740,102 @@ src/octree.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/octree.dir/build.make CMakeFiles/octree.dir/src/octree.c.s
 .PHONY : src/octree.c.s
 
+src/partition.o: src/partition.c.o
+.PHONY : src/partition.o
+
+# target to build an object file
+src/partition.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/octree.dir/build.make CMakeFiles/octree.dir/src/partition.c.o
+.PHONY : src/partition.c.o
+
+src/partition.i: src/partition.c.i
+.PHONY : src/partition.i
+
+# target to preprocess a source file
+src/partition.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/octree.dir/build.make CMakeFiles/octree.dir/src/partition.c.i
+.PHONY : src/partition.c.i
+
+src/partition.s: src/partition.c.s
+.PHONY : src/partition.s
+
+# target to generate assembly for a file
+src/partition.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/octree.dir/build.make CMakeFiles/octree.dir/src/partition.c.s
+.PHONY : src/partition.c.s
+
+src/static_tree.o: src/static_tree.c.o
+.PHONY : src/static_tree.o
+
+# target to build an object file
+src/static_tree.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/octree.dir/build.make CMakeFiles/octree.dir/src/static_tree.c.o
+.PHONY : src/static_tree.c.o
+
+src/static_tree.i: src/static_tree.c.i
+.PHONY : src/static_tree.i
+
+# target to preprocess a source file
+src/static_tree.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/octree.dir/build.make CMakeFiles/octree.dir/src/static_tree.c.i
+.PHONY : src/static_tree.c.i
+
+src/static_tree.s: src/static_tree.c.s
+.PHONY : src/static_tree.s
+
+# target to generate assembly for a file
+src/static_tree.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/octree.dir/build.make CMakeFiles/octree.dir/src/static_tree.c.s
+.PHONY : src/static_tree.c.s
+
+src/static_tree_builder.o: src/static_tree_builder.c.o
+.PHONY : src/static_tree_builder.o
+
+# target to build an object file
+src/static_tree_builder.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/octree.dir/build.make CMakeFiles/octree.dir/src/static_tree_builder.c.o
+.PHONY : src/static_tree_builder.c.o
+
+src/static_tree_builder.i: src/static_tree_builder.c.i
+.PHONY : src/static_tree_builder.i
+
+# target to preprocess a source file
+src/static_tree_builder.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/octree.dir/build.make CMakeFiles/octree.dir/src/static_tree_builder.c.i
+.PHONY : src/static_tree_builder.c.i
+
+src/static_tree_builder.s: src/static_tree_builder.c.s
+.PHONY : src/static_tree_builder.s
+
+# target to generate assembly for a file
+src/static_tree_builder.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/octree.dir/build.make CMakeFiles/octree.dir/src/static_tree_builder.c.s
+.PHONY : src/static_tree_builder.c.s
+
+src/static_tree_query.o: src/static_tree_query.c.o
+.PHONY : src/static_tree_query.o
+
+# target to build an object file
+src/static_tree_query.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/octree.dir/build.make CMakeFiles/octree.dir/src/static_tree_query.c.o
+.PHONY : src/static_tree_query.c.o
+
+src/static_tree_query.i: src/static_tree_query.c.i
+.PHONY : src/static_tree_query.i
+
+# target to preprocess a source file
+src/static_tree_query.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/octree.dir/build.make CMakeFiles/octree.dir/src/static_tree_query.c.i
+.PHONY : src/static_tree_query.c.i
+
+src/static_tree_query.s: src/static_tree_query.c.s
+.PHONY : src/static_tree_query.s
+
+# target to generate assembly for a file
+src/static_tree_query.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/octree.dir/build.make CMakeFiles/octree.dir/src/static_tree_query.c.s
+.PHONY : src/static_tree_query.c.s
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -731,6 +879,10 @@ help:
 	@echo "... test_grid"
 	@echo "... test_morton"
 	@echo "... test_morton_grid"
+	@echo "... test_partition"
+	@echo "... test_static_tree"
+	@echo "... test_static_tree_builder"
+	@echo "... test_static_tree_query"
 	@echo "... src/geometry.o"
 	@echo "... src/geometry.i"
 	@echo "... src/geometry.s"
@@ -746,6 +898,18 @@ help:
 	@echo "... src/octree.o"
 	@echo "... src/octree.i"
 	@echo "... src/octree.s"
+	@echo "... src/partition.o"
+	@echo "... src/partition.i"
+	@echo "... src/partition.s"
+	@echo "... src/static_tree.o"
+	@echo "... src/static_tree.i"
+	@echo "... src/static_tree.s"
+	@echo "... src/static_tree_builder.o"
+	@echo "... src/static_tree_builder.i"
+	@echo "... src/static_tree_builder.s"
+	@echo "... src/static_tree_query.o"
+	@echo "... src/static_tree_query.i"
+	@echo "... src/static_tree_query.s"
 .PHONY : help
 
 

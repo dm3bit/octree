@@ -1,0 +1,1 @@
+/usr/bin/c++ -O3 -DNDEBUG CMakeFiles/bench_upstream.dir/bench_upstream.cpp.o -o bench_upstream  liboctree_benchmark_common.a ../liboctree.a -lm 

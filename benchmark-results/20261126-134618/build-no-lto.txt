@@ -1,0 +1,5 @@
+[ 55%] Built target octree
+[ 66%] Built target octree_benchmark_common
+[ 77%] Built target bench_smoke
+[ 88%] Built target bench_static_tree_builder
+[100%] Built target bench_frustum_culling

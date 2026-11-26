@@ -196,6 +196,62 @@ test_morton_grid/fast:
 	cd /home/dm3/dev/octree_c/build/debug && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_morton_grid.dir/build.make tests/CMakeFiles/test_morton_grid.dir/build
 .PHONY : test_morton_grid/fast
 
+# Convenience name for target.
+tests/CMakeFiles/test_partition.dir/rule:
+	cd /home/dm3/dev/octree_c/build/debug && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 tests/CMakeFiles/test_partition.dir/rule
+.PHONY : tests/CMakeFiles/test_partition.dir/rule
+
+# Convenience name for target.
+test_partition: tests/CMakeFiles/test_partition.dir/rule
+.PHONY : test_partition
+
+# fast build rule for target.
+test_partition/fast:
+	cd /home/dm3/dev/octree_c/build/debug && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_partition.dir/build.make tests/CMakeFiles/test_partition.dir/build
+.PHONY : test_partition/fast
+
+# Convenience name for target.
+tests/CMakeFiles/test_static_tree.dir/rule:
+	cd /home/dm3/dev/octree_c/build/debug && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 tests/CMakeFiles/test_static_tree.dir/rule
+.PHONY : tests/CMakeFiles/test_static_tree.dir/rule
+
+# Convenience name for target.
+test_static_tree: tests/CMakeFiles/test_static_tree.dir/rule
+.PHONY : test_static_tree
+
+# fast build rule for target.
+test_static_tree/fast:
+	cd /home/dm3/dev/octree_c/build/debug && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_static_tree.dir/build.make tests/CMakeFiles/test_static_tree.dir/build
+.PHONY : test_static_tree/fast
+
+# Convenience name for target.
+tests/CMakeFiles/test_static_tree_builder.dir/rule:
+	cd /home/dm3/dev/octree_c/build/debug && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 tests/CMakeFiles/test_static_tree_builder.dir/rule
+.PHONY : tests/CMakeFiles/test_static_tree_builder.dir/rule
+
+# Convenience name for target.
+test_static_tree_builder: tests/CMakeFiles/test_static_tree_builder.dir/rule
+.PHONY : test_static_tree_builder
+
+# fast build rule for target.
+test_static_tree_builder/fast:
+	cd /home/dm3/dev/octree_c/build/debug && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_static_tree_builder.dir/build.make tests/CMakeFiles/test_static_tree_builder.dir/build
+.PHONY : test_static_tree_builder/fast
+
+# Convenience name for target.
+tests/CMakeFiles/test_static_tree_query.dir/rule:
+	cd /home/dm3/dev/octree_c/build/debug && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 tests/CMakeFiles/test_static_tree_query.dir/rule
+.PHONY : tests/CMakeFiles/test_static_tree_query.dir/rule
+
+# Convenience name for target.
+test_static_tree_query: tests/CMakeFiles/test_static_tree_query.dir/rule
+.PHONY : test_static_tree_query
+
+# fast build rule for target.
+test_static_tree_query/fast:
+	cd /home/dm3/dev/octree_c/build/debug && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_static_tree_query.dir/build.make tests/CMakeFiles/test_static_tree_query.dir/build
+.PHONY : test_static_tree_query/fast
+
 __/vendors/unity/src/unity.o: __/vendors/unity/src/unity.c.o
 .PHONY : __/vendors/unity/src/unity.o
 
@@ -316,6 +372,102 @@ test_morton_grid.c.s:
 	cd /home/dm3/dev/octree_c/build/debug && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_morton_grid.dir/build.make tests/CMakeFiles/test_morton_grid.dir/test_morton_grid.c.s
 .PHONY : test_morton_grid.c.s
 
+test_partition.o: test_partition.c.o
+.PHONY : test_partition.o
+
+# target to build an object file
+test_partition.c.o:
+	cd /home/dm3/dev/octree_c/build/debug && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_partition.dir/build.make tests/CMakeFiles/test_partition.dir/test_partition.c.o
+.PHONY : test_partition.c.o
+
+test_partition.i: test_partition.c.i
+.PHONY : test_partition.i
+
+# target to preprocess a source file
+test_partition.c.i:
+	cd /home/dm3/dev/octree_c/build/debug && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_partition.dir/build.make tests/CMakeFiles/test_partition.dir/test_partition.c.i
+.PHONY : test_partition.c.i
+
+test_partition.s: test_partition.c.s
+.PHONY : test_partition.s
+
+# target to generate assembly for a file
+test_partition.c.s:
+	cd /home/dm3/dev/octree_c/build/debug && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_partition.dir/build.make tests/CMakeFiles/test_partition.dir/test_partition.c.s
+.PHONY : test_partition.c.s
+
+test_static_tree.o: test_static_tree.c.o
+.PHONY : test_static_tree.o
+
+# target to build an object file
+test_static_tree.c.o:
+	cd /home/dm3/dev/octree_c/build/debug && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_static_tree.dir/build.make tests/CMakeFiles/test_static_tree.dir/test_static_tree.c.o
+.PHONY : test_static_tree.c.o
+
+test_static_tree.i: test_static_tree.c.i
+.PHONY : test_static_tree.i
+
+# target to preprocess a source file
+test_static_tree.c.i:
+	cd /home/dm3/dev/octree_c/build/debug && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_static_tree.dir/build.make tests/CMakeFiles/test_static_tree.dir/test_static_tree.c.i
+.PHONY : test_static_tree.c.i
+
+test_static_tree.s: test_static_tree.c.s
+.PHONY : test_static_tree.s
+
+# target to generate assembly for a file
+test_static_tree.c.s:
+	cd /home/dm3/dev/octree_c/build/debug && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_static_tree.dir/build.make tests/CMakeFiles/test_static_tree.dir/test_static_tree.c.s
+.PHONY : test_static_tree.c.s
+
+test_static_tree_builder.o: test_static_tree_builder.c.o
+.PHONY : test_static_tree_builder.o
+
+# target to build an object file
+test_static_tree_builder.c.o:
+	cd /home/dm3/dev/octree_c/build/debug && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_static_tree_builder.dir/build.make tests/CMakeFiles/test_static_tree_builder.dir/test_static_tree_builder.c.o
+.PHONY : test_static_tree_builder.c.o
+
+test_static_tree_builder.i: test_static_tree_builder.c.i
+.PHONY : test_static_tree_builder.i
+
+# target to preprocess a source file
+test_static_tree_builder.c.i:
+	cd /home/dm3/dev/octree_c/build/debug && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_static_tree_builder.dir/build.make tests/CMakeFiles/test_static_tree_builder.dir/test_static_tree_builder.c.i
+.PHONY : test_static_tree_builder.c.i
+
+test_static_tree_builder.s: test_static_tree_builder.c.s
+.PHONY : test_static_tree_builder.s
+
+# target to generate assembly for a file
+test_static_tree_builder.c.s:
+	cd /home/dm3/dev/octree_c/build/debug && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_static_tree_builder.dir/build.make tests/CMakeFiles/test_static_tree_builder.dir/test_static_tree_builder.c.s
+.PHONY : test_static_tree_builder.c.s
+
+test_static_tree_query.o: test_static_tree_query.c.o
+.PHONY : test_static_tree_query.o
+
+# target to build an object file
+test_static_tree_query.c.o:
+	cd /home/dm3/dev/octree_c/build/debug && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_static_tree_query.dir/build.make tests/CMakeFiles/test_static_tree_query.dir/test_static_tree_query.c.o
+.PHONY : test_static_tree_query.c.o
+
+test_static_tree_query.i: test_static_tree_query.c.i
+.PHONY : test_static_tree_query.i
+
+# target to preprocess a source file
+test_static_tree_query.c.i:
+	cd /home/dm3/dev/octree_c/build/debug && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_static_tree_query.dir/build.make tests/CMakeFiles/test_static_tree_query.dir/test_static_tree_query.c.i
+.PHONY : test_static_tree_query.c.i
+
+test_static_tree_query.s: test_static_tree_query.c.s
+.PHONY : test_static_tree_query.s
+
+# target to generate assembly for a file
+test_static_tree_query.c.s:
+	cd /home/dm3/dev/octree_c/build/debug && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_static_tree_query.dir/build.make tests/CMakeFiles/test_static_tree_query.dir/test_static_tree_query.c.s
+.PHONY : test_static_tree_query.c.s
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -330,6 +482,10 @@ help:
 	@echo "... test_grid"
 	@echo "... test_morton"
 	@echo "... test_morton_grid"
+	@echo "... test_partition"
+	@echo "... test_static_tree"
+	@echo "... test_static_tree_builder"
+	@echo "... test_static_tree_query"
 	@echo "... __/vendors/unity/src/unity.o"
 	@echo "... __/vendors/unity/src/unity.i"
 	@echo "... __/vendors/unity/src/unity.s"
@@ -345,6 +501,18 @@ help:
 	@echo "... test_morton_grid.o"
 	@echo "... test_morton_grid.i"
 	@echo "... test_morton_grid.s"
+	@echo "... test_partition.o"
+	@echo "... test_partition.i"
+	@echo "... test_partition.s"
+	@echo "... test_static_tree.o"
+	@echo "... test_static_tree.i"
+	@echo "... test_static_tree.s"
+	@echo "... test_static_tree_builder.o"
+	@echo "... test_static_tree_builder.i"
+	@echo "... test_static_tree_builder.s"
+	@echo "... test_static_tree_query.o"
+	@echo "... test_static_tree_query.i"
+	@echo "... test_static_tree_query.s"
 .PHONY : help
 
 

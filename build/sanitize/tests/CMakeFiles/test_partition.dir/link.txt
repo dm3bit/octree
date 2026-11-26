@@ -1,0 +1,1 @@
+/usr/bin/cc -fsanitize=address,undefined -fno-omit-frame-pointer -fno-sanitize-recover=all -g CMakeFiles/test_partition.dir/test_partition.c.o -o test_partition  ../liboctree.a liboctree_unity.a -lm 

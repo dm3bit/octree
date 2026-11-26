@@ -1,3 +1,9 @@
 [submodule "vendors/unity"]
 	path = vendors/unity
 	url = https://github.com/ThrowTheSwitch/Unity.git
+[submodule "vendors/ubench"]
+	path = vendors/ubench
+	url = https://github.com/sheredom/ubench.h.git
+[submodule "vendors/orthotree"]
+	path = vendors/orthotree
+	url = https://github.com/attcs/Octree.git

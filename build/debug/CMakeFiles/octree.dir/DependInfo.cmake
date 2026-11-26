@@ -13,6 +13,10 @@ set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/home/dm3/dev/octree_c/src/morton.c" "CMakeFiles/octree.dir/src/morton.c.o" "gcc" "CMakeFiles/octree.dir/src/morton.c.o.d"
   "/home/dm3/dev/octree_c/src/morton_grid.c" "CMakeFiles/octree.dir/src/morton_grid.c.o" "gcc" "CMakeFiles/octree.dir/src/morton_grid.c.o.d"
   "/home/dm3/dev/octree_c/src/octree.c" "CMakeFiles/octree.dir/src/octree.c.o" "gcc" "CMakeFiles/octree.dir/src/octree.c.o.d"
+  "/home/dm3/dev/octree_c/src/partition.c" "CMakeFiles/octree.dir/src/partition.c.o" "gcc" "CMakeFiles/octree.dir/src/partition.c.o.d"
+  "/home/dm3/dev/octree_c/src/static_tree.c" "CMakeFiles/octree.dir/src/static_tree.c.o" "gcc" "CMakeFiles/octree.dir/src/static_tree.c.o.d"
+  "/home/dm3/dev/octree_c/src/static_tree_builder.c" "CMakeFiles/octree.dir/src/static_tree_builder.c.o" "gcc" "CMakeFiles/octree.dir/src/static_tree_builder.c.o.d"
+  "/home/dm3/dev/octree_c/src/static_tree_query.c" "CMakeFiles/octree.dir/src/static_tree_query.c.o" "gcc" "CMakeFiles/octree.dir/src/static_tree_query.c.o.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

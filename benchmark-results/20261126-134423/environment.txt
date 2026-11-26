@@ -1,0 +1,171 @@
+Timestamp: 2026-11-26T13:44:23+05:00
+
+=== Git commit ===
+b44775127f3a2dfea24520ce8bf8f4f6eb82eb3a
+
+=== Git status ===
+M  .gitmodules
+ M CMakeLists.txt
+ M build/debug/CMakeCache.txt
+ M build/debug/CMakeFiles/CMakeConfigureLog.yaml
+ M build/debug/CMakeFiles/Makefile.cmake
+ M build/debug/CMakeFiles/Makefile2
+ M build/debug/CMakeFiles/TargetDirectories.txt
+ M build/debug/CMakeFiles/_CMakeLTOTest-C/bin/CMakeFiles/boo.dir/main.c.o
+ M build/debug/CMakeFiles/_CMakeLTOTest-C/bin/CMakeFiles/foo.dir/foo.c.o
+ M build/debug/CMakeFiles/_CMakeLTOTest-C/bin/libfoo.a
+ M build/debug/CMakeFiles/octree.dir/DependInfo.cmake
+ M build/debug/CMakeFiles/octree.dir/build.make
+ M build/debug/CMakeFiles/octree.dir/cmake_clean.cmake
+ D build/debug/CMakeFiles/octree.dir/compiler_depend.internal
+ M build/debug/CMakeFiles/octree.dir/compiler_depend.make
+ M build/debug/CMakeFiles/octree.dir/link.txt
+ M build/debug/CMakeFiles/octree.dir/progress.make
+ M build/debug/CMakeFiles/octree.dir/src/geometry.c.o
+ M build/debug/CMakeFiles/octree.dir/src/geometry.c.o.d
+ M build/debug/CMakeFiles/octree.dir/src/grid.c.o
+ M build/debug/CMakeFiles/octree.dir/src/morton.c.o
+ M build/debug/CMakeFiles/octree.dir/src/morton_grid.c.o
+ M build/debug/CMakeFiles/progress.marks
+ M build/debug/Makefile
+ M build/debug/Testing/Temporary/CTestCostData.txt
+ M build/debug/Testing/Temporary/LastTest.log
+ M build/debug/liboctree.a
+ D build/debug/tests/CMakeFiles/octree_unity.dir/compiler_depend.internal
+ M build/debug/tests/CMakeFiles/octree_unity.dir/compiler_depend.make
+ M build/debug/tests/CMakeFiles/octree_unity.dir/progress.make
+ M build/debug/tests/CMakeFiles/progress.marks
+ D build/debug/tests/CMakeFiles/test_geometry.dir/compiler_depend.internal
+ M build/debug/tests/CMakeFiles/test_geometry.dir/compiler_depend.make
+ M build/debug/tests/CMakeFiles/test_geometry.dir/progress.make
+ M build/debug/tests/CMakeFiles/test_geometry.dir/test_geometry.c.o
+ M build/debug/tests/CMakeFiles/test_geometry.dir/test_geometry.c.o.d
+ D build/debug/tests/CMakeFiles/test_grid.dir/compiler_depend.internal
+ M build/debug/tests/CMakeFiles/test_grid.dir/compiler_depend.make
+ M build/debug/tests/CMakeFiles/test_grid.dir/progress.make
+ M build/debug/tests/CMakeFiles/test_grid.dir/test_grid.c.o
+ D build/debug/tests/CMakeFiles/test_morton.dir/compiler_depend.internal
+ M build/debug/tests/CMakeFiles/test_morton.dir/compiler_depend.make
+ M build/debug/tests/CMakeFiles/test_morton.dir/progress.make
+ M build/debug/tests/CMakeFiles/test_morton.dir/test_morton.c.o
+ M build/debug/tests/CMakeFiles/test_morton_grid.dir/progress.make
+ M build/debug/tests/CMakeFiles/test_morton_grid.dir/test_morton_grid.c.o
+ M build/debug/tests/CTestTestfile.cmake
+ M build/debug/tests/Makefile
+ M build/debug/tests/test_geometry
+ M build/debug/tests/test_grid
+ M build/debug/tests/test_morton
+ M build/debug/tests/test_morton_grid
+ M src/geometry.c
+ M src/geometry.h
+ M src/morton.c
+ M src/morton.h
+ M src/types.h
+ M tests/CMakeLists.txt
+ M tests/test_geometry.c
+A  vendors/ubench
+?? benchmark-results/
+?? benchmarks/
+?? build/debug/CMakeFiles/octree.dir/src/partition.c.o
+?? build/debug/CMakeFiles/octree.dir/src/partition.c.o.d
+?? build/debug/CMakeFiles/octree.dir/src/static_tree.c.o
+?? build/debug/CMakeFiles/octree.dir/src/static_tree.c.o.d
+?? build/debug/CMakeFiles/octree.dir/src/static_tree_builder.c.o
+?? build/debug/CMakeFiles/octree.dir/src/static_tree_builder.c.o.d
+?? build/debug/CMakeFiles/octree.dir/src/static_tree_query.c.o
+?? build/debug/CMakeFiles/octree.dir/src/static_tree_query.c.o.d
+?? build/debug/tests/CMakeFiles/test_partition.dir/
+?? build/debug/tests/CMakeFiles/test_static_tree.dir/
+?? build/debug/tests/CMakeFiles/test_static_tree_builder.dir/
+?? build/debug/tests/CMakeFiles/test_static_tree_query.dir/
+?? build/debug/tests/test_partition
+?? build/debug/tests/test_static_tree
+?? build/debug/tests/test_static_tree_builder
+?? build/debug/tests/test_static_tree_query
+?? build/sanitize/
+?? build/ubench-no-lto/
+?? build/ubench/
+?? scripts/
+?? src/partition.c
+?? src/partition.h
+?? src/static_tree.c
+?? src/static_tree.h
+?? src/static_tree_builder.c
+?? src/static_tree_builder.h
+?? src/static_tree_query.c
+?? src/static_tree_query.h
+?? tests/test_partition.c
+?? tests/test_static_tree.c
+?? tests/test_static_tree_builder.c
+?? tests/test_static_tree_query.c
+
+=== Dependencies ===
+ bd1e82513444d24d6020d8d0acf95fd11b37cab8 vendors/ubench (pre-ai-35-gbd1e825)
+ 54f864cf6027a50f4cc5424616e9e01e1bb729da vendors/unity (v2.7.0-32-g54f864c)
+
+=== Operating system ===
+Linux dm3-ThinkBook-14-G7-IML 7.0.0-43-generic #43~24.04.1-Ubuntu SMP PREEMPT_DYNAMIC Sat Oct 31 06:52:47 UTC 2 x86_64 x86_64 x86_64 GNU/Linux
+
+=== CPU ===
+Architecture:                            x86_64
+CPU op-mode(s):                          32-bit, 64-bit
+Address sizes:                           46 bits physical, 48 bits virtual
+Byte Order:                              Little Endian
+CPU(s):                                  22
+On-line CPU(s) list:                     0-21
+Vendor ID:                               GenuineIntel
+Model name:                              Intel(R) Core(TM) Ultra 7 155H
+CPU family:                              6
+Model:                                   170
+Thread(s) per core:                      2
+Core(s) per socket:                      16
+Socket(s):                               1
+Stepping:                                4
+CPU(s) scaling MHz:                      44%
+CPU max MHz:                             4800.0000
+CPU min MHz:                             400.0000
+BogoMIPS:                                5990.40
+Flags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb intel_pt sha_ni xsaveopt xsavec xgetbv1 xsaves split_lock_detect user_shstk avx_vnni dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp hwp_pkg_req hfi vnmi umip pku ospke waitpkg gfni vaes vpclmulqdq rdpid bus_lock_detect movdiri movdir64b fsrm md_clear serialize arch_lbr ibt flush_l1d arch_capabilities
+Virtualization:                          VT-x
+L1d cache:                               544 KiB (14 instances)
+L1i cache:                               896 KiB (14 instances)
+L2 cache:                                18 MiB (9 instances)
+L3 cache:                                24 MiB (1 instance)
+NUMA node(s):                            1
+NUMA node0 CPU(s):                       0-21
+Vulnerability Gather data sampling:      Not affected
+Vulnerability Ghostwrite:                Not affected
+Vulnerability Indirect target selection: Not affected
+Vulnerability Itlb multihit:             Not affected
+Vulnerability L1tf:                      Not affected
+Vulnerability Mds:                       Not affected
+Vulnerability Meltdown:                  Not affected
+Vulnerability Mmio stale data:           Not affected
+Vulnerability Old microcode:             Not affected
+Vulnerability Reg file data sampling:    Not affected
+Vulnerability Retbleed:                  Not affected
+Vulnerability Spec rstack overflow:      Not affected
+Vulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl
+Vulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization
+Vulnerability Spectre v2:                Mitigation; Enhanced / Automatic IBRS; IBPB conditional; PBRSB-eIBRS Not affected; BHI BHI_DIS_S
+Vulnerability Srbds:                     Not affected
+Vulnerability Tsa:                       Not affected
+Vulnerability Tsx async abort:           Not affected
+Vulnerability Vmscape:                   Mitigation; IBPB before exit to userspace
+
+=== Memory ===
+               total        used        free      shared  buff/cache   available
+Mem:            30Gi        14Gi       4.6Gi       1.6Gi        11Gi        16Gi
+Swap:          8.0Gi       285Mi       7.7Gi
+
+=== Compiler ===
+cc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+Copyright (C) 2023 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+
+=== CMake ===
+cmake version 3.28.3
+
+CMake suite maintained and supported by Kitware (kitware.com/cmake).

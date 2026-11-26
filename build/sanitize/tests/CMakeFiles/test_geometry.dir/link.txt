@@ -1,0 +1,1 @@
+/usr/bin/cc -fsanitize=address,undefined -fno-omit-frame-pointer -fno-sanitize-recover=all -g CMakeFiles/test_geometry.dir/test_geometry.c.o -o test_geometry  ../liboctree.a liboctree_unity.a -lm 

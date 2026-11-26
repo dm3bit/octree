@@ -7,6 +7,8 @@
 #define OT_CHILD_COUNT 8u
 
 #define OT_INVALID_GRID_ID UINT32_MAX
+#define OT_NODE_ID_ROOT    UINT32_C(0)
+#define OT_NODE_ID_INVALID UINT32_MAX
 
 typedef uint32_t ot_entity_id_t;
 typedef uint32_t ot_node_id_t;

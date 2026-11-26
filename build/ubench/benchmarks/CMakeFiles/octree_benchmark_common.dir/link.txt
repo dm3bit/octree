@@ -1,0 +1,2 @@
+"/usr/bin/gcc-ar-13" cr liboctree_benchmark_common.a CMakeFiles/octree_benchmark_common.dir/benchmark_common.c.o
+"/usr/bin/gcc-ranlib-13" liboctree_benchmark_common.a

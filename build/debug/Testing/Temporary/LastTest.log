@@ -1,55 +1,144 @@
-Start testing: Nov 26 10:43 +05
+Start testing: Nov 26 12:57 +05
 ----------------------------------------------------------
-1/4 Testing: test_geometry
-1/4 Test: test_geometry
+1/8 Testing: test_geometry
+1/8 Test: test_geometry
 Command: "/home/dm3/dev/octree_c/build/debug/tests/test_geometry"
 Directory: /home/dm3/dev/octree_c/build/debug/tests
-"test_geometry" start time: Nov 26 10:43 +05
+"test_geometry" start time: Nov 26 12:57 +05
 Output:
 ----------------------------------------------------------
-/home/dm3/dev/octree_c/tests/test_geometry.c:502:test_vec3_add:PASS
-/home/dm3/dev/octree_c/tests/test_geometry.c:503:test_vec3_sub:PASS
-/home/dm3/dev/octree_c/tests/test_geometry.c:504:test_vec3_mul:PASS
-/home/dm3/dev/octree_c/tests/test_geometry.c:505:test_vec3_dot:PASS
-/home/dm3/dev/octree_c/tests/test_geometry.c:506:test_vec3_dot_orthogonal:PASS
-/home/dm3/dev/octree_c/tests/test_geometry.c:507:test_vec3_dot_opposite:PASS
-/home/dm3/dev/octree_c/tests/test_geometry.c:508:test_vec3_dot_self:PASS
-/home/dm3/dev/octree_c/tests/test_geometry.c:510:test_aabb_center:PASS
-/home/dm3/dev/octree_c/tests/test_geometry.c:511:test_aabb_size:PASS
-/home/dm3/dev/octree_c/tests/test_geometry.c:512:test_aabb_half_size:PASS
-/home/dm3/dev/octree_c/tests/test_geometry.c:513:test_aabb_degenerate:PASS
-/home/dm3/dev/octree_c/tests/test_geometry.c:515:test_aabb_empty:PASS
-/home/dm3/dev/octree_c/tests/test_geometry.c:516:test_aabb_expand_empty:PASS
-/home/dm3/dev/octree_c/tests/test_geometry.c:517:test_aabb_expand_union:PASS
-/home/dm3/dev/octree_c/tests/test_geometry.c:518:test_aabb_expand_contained:PASS
-/home/dm3/dev/octree_c/tests/test_geometry.c:520:test_aabb_contains:PASS
-/home/dm3/dev/octree_c/tests/test_geometry.c:521:test_aabb_contains_equal:PASS
-/home/dm3/dev/octree_c/tests/test_geometry.c:522:test_aabb_contains_boundary:PASS
-/home/dm3/dev/octree_c/tests/test_geometry.c:523:test_aabb_contains_partial:PASS
-/home/dm3/dev/octree_c/tests/test_geometry.c:524:test_aabb_contains_tolerance:PASS
-/home/dm3/dev/octree_c/tests/test_geometry.c:526:test_aabb_overlaps:PASS
-/home/dm3/dev/octree_c/tests/test_geometry.c:527:test_aabb_overlaps_equal:PASS
-/home/dm3/dev/octree_c/tests/test_geometry.c:528:test_aabb_overlaps_contained:PASS
-/home/dm3/dev/octree_c/tests/test_geometry.c:529:test_aabb_overlaps_separated:PASS
-/home/dm3/dev/octree_c/tests/test_geometry.c:530:test_aabb_overlaps_touching:PASS
-/home/dm3/dev/octree_c/tests/test_geometry.c:531:test_aabb_overlaps_tolerance:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3864:test_vec3_add:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3865:test_vec3_sub:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3866:test_vec3_mul:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3867:test_vec3_dot:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3868:test_vec3_dot_orthogonal:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3869:test_vec3_dot_opposite:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3870:test_vec3_dot_self:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3872:test_aabb_center:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3873:test_aabb_size:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3874:test_aabb_half_size:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3875:test_aabb_degenerate:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3877:test_aabb_empty:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3878:test_aabb_expand_empty:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3879:test_aabb_expand_union:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3880:test_aabb_expand_contained:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3882:test_aabb_contains:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3883:test_aabb_contains_equal:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3884:test_aabb_contains_boundary:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3885:test_aabb_contains_partial:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3886:test_aabb_contains_tolerance:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3888:test_aabb_overlaps:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3889:test_aabb_overlaps_equal:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3890:test_aabb_overlaps_contained:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3891:test_aabb_overlaps_separated:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3892:test_aabb_overlaps_touching:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3893:test_aabb_overlaps_tolerance:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3897:test_aabb_is_valid_regular:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3898:test_aabb_is_valid_degenerate:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3899:test_aabb_is_valid_inverted:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3900:test_aabb_is_valid_nonfinite:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3901:test_aabb_is_valid_empty:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3902:test_aabb_is_valid_null:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3903:test_aabb_is_valid_extreme_coordinates:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3907:test_plane_is_valid_unit_normal:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3908:test_plane_is_valid_nonunit_normal:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3909:test_plane_is_valid_zero_normal:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3910:test_plane_is_valid_nonfinite_normal:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3911:test_plane_is_valid_nonfinite_distance:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3912:test_plane_is_valid_null:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3913:test_plane_is_valid_extreme_normals:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3917:test_plane_is_normalized_unit:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3918:test_plane_is_normalized_nonunit:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3919:test_plane_is_normalized_tolerance:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3920:test_plane_is_normalized_invalid_arguments:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3924:test_plane_normalize_unit:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3925:test_plane_normalize_scaled:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3926:test_plane_normalize_negative:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3927:test_plane_normalize_diagonal:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3928:test_plane_normalize_three_components:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3929:test_plane_normalize_in_place:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3930:test_plane_normalize_large_normal:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3931:test_plane_normalize_large_diagonal:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3932:test_plane_normalize_small_normal:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3933:test_plane_normalize_distance_overflow:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3934:test_plane_normalize_invalid_arguments:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3935:test_plane_normalize_preserves_output:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3936:test_plane_normalize_failed_in_place:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3940:test_aabb_plane_negative:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3941:test_aabb_plane_positive:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3942:test_aabb_plane_intersecting:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3943:test_aabb_plane_all_axes:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3944:test_aabb_plane_touch_negative_side:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3945:test_aabb_plane_touch_positive_side:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3946:test_aabb_plane_touch_edge:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3947:test_aabb_plane_touch_corner:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3948:test_aabb_plane_diagonal:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3949:test_aabb_plane_mixed_normal_signs:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3953:test_aabb_plane_point:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3954:test_aabb_plane_line:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3955:test_aabb_plane_coplanar_box:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3959:test_aabb_plane_negative_tolerance:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3960:test_aabb_plane_positive_tolerance:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3961:test_aabb_plane_adjacent_float_values:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3965:test_aabb_plane_large_positive_coordinates:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3966:test_aabb_plane_large_negative_coordinates:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3967:test_aabb_plane_large_extent:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3968:test_aabb_plane_large_diagonal_projection:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3972:test_frustum_normalize:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3973:test_frustum_normalize_in_place:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3974:test_frustum_normalize_preserves_output:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3975:test_frustum_normalize_failed_in_place:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3976:test_frustum_normalize_null_arguments:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3980:test_aabb_frustum_inside:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3981:test_aabb_frustum_outside_each_plane:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3982:test_aabb_frustum_intersects_each_plane:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3983:test_aabb_frustum_intersection_then_rejection:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3984:test_aabb_frustum_touch_boundary:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3985:test_aabb_frustum_equal_bounds:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3986:test_aabb_frustum_contains_frustum:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3987:test_aabb_frustum_points:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3988:test_aabb_frustum_tolerance:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3992:test_aabb_perspective_frustum:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3993:test_aabb_perspective_behind_camera:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3994:test_aabb_perspective_near_far:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3995:test_aabb_perspective_conservative_visibility:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:3999:test_frustum_mask_zero:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:4000:test_frustum_mask_clear_all:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:4001:test_frustum_mask_multiple_intersections:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:4002:test_frustum_mask_inactive_plane:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:4003:test_frustum_mask_rejection_preserves_mask:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:4004:test_frustum_mask_partial_rejection:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:4008:test_frustum_mask_parent_child:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:4009:test_frustum_mask_sibling_independence:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:4010:test_frustum_mask_multiple_levels:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:4014:test_aabb_plane_randomized:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:4015:test_aabb_plane_reversal_randomized:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:4016:test_aabb_plane_tolerance_monotonicity:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:4020:test_aabb_frustum_randomized:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:4021:test_aabb_frustum_orthographic_reference:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:4022:test_aabb_perspective_randomized:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:4026:test_frustum_mask_all_combinations:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:4027:test_frustum_mask_randomized:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:4031:test_frustum_mask_inheritance_orthographic:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:4032:test_frustum_mask_inheritance_perspective:PASS
+/home/dm3/dev/octree_c/tests/test_geometry.c:4033:test_frustum_mask_inheritance_deep:PASS
 
 -----------------------
-26 Tests 0 Failures 0 Ignored 
+115 Tests 0 Failures 0 Ignored 
 OK
 <end of output>
-Test time =   0.00 sec
+Test time =   0.08 sec
 ----------------------------------------------------------
 Test Passed.
-"test_geometry" end time: Nov 26 10:43 +05
+"test_geometry" end time: Nov 26 12:57 +05
 "test_geometry" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-2/4 Testing: test_grid
-2/4 Test: test_grid
+2/8 Testing: test_grid
+2/8 Test: test_grid
 Command: "/home/dm3/dev/octree_c/build/debug/tests/test_grid"
 Directory: /home/dm3/dev/octree_c/build/debug/tests
-"test_grid" start time: Nov 26 10:43 +05
+"test_grid" start time: Nov 26 12:57 +05
 Output:
 ----------------------------------------------------------
 /home/dm3/dev/octree_c/tests/test_grid.c:937:test_grid_init:PASS
@@ -101,15 +190,15 @@ OK
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"test_grid" end time: Nov 26 10:43 +05
+"test_grid" end time: Nov 26 12:57 +05
 "test_grid" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-3/4 Testing: test_morton
-3/4 Test: test_morton
+3/8 Testing: test_morton
+3/8 Test: test_morton
 Command: "/home/dm3/dev/octree_c/build/debug/tests/test_morton"
 Directory: /home/dm3/dev/octree_c/build/debug/tests
-"test_morton" start time: Nov 26 10:43 +05
+"test_morton" start time: Nov 26 12:57 +05
 Output:
 ----------------------------------------------------------
 /home/dm3/dev/octree_c/tests/test_morton.c:1855:test_encode_origin:PASS
@@ -184,18 +273,18 @@ Output:
 67 Tests 0 Failures 0 Ignored 
 OK
 <end of output>
-Test time =   0.24 sec
+Test time =   0.23 sec
 ----------------------------------------------------------
 Test Passed.
-"test_morton" end time: Nov 26 10:43 +05
+"test_morton" end time: Nov 26 12:57 +05
 "test_morton" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-4/4 Testing: test_morton_grid
-4/4 Test: test_morton_grid
+4/8 Testing: test_morton_grid
+4/8 Test: test_morton_grid
 Command: "/home/dm3/dev/octree_c/build/debug/tests/test_morton_grid"
 Directory: /home/dm3/dev/octree_c/build/debug/tests
-"test_morton_grid" start time: Nov 26 10:43 +05
+"test_morton_grid" start time: Nov 26 12:57 +05
 Output:
 ----------------------------------------------------------
 /home/dm3/dev/octree_c/tests/test_morton_grid.c:1772:test_init:PASS
@@ -270,8 +359,265 @@ OK
 Test time =   0.01 sec
 ----------------------------------------------------------
 Test Passed.
-"test_morton_grid" end time: Nov 26 10:43 +05
+"test_morton_grid" end time: Nov 26 12:57 +05
 "test_morton_grid" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-End testing: Nov 26 10:43 +05
+5/8 Testing: test_partition
+5/8 Test: test_partition
+Command: "/home/dm3/dev/octree_c/build/debug/tests/test_partition"
+Directory: /home/dm3/dev/octree_c/build/debug/tests
+"test_partition" start time: Nov 26 12:57 +05
+Output:
+----------------------------------------------------------
+/home/dm3/dev/octree_c/tests/test_partition.c:1867:test_non_refinable_empty:PASS
+/home/dm3/dev/octree_c/tests/test_partition.c:1868:test_non_refinable_single_matching:PASS
+/home/dm3/dev/octree_c/tests/test_partition.c:1869:test_non_refinable_single_nonmatching:PASS
+/home/dm3/dev/octree_c/tests/test_partition.c:1870:test_non_refinable_all_matching:PASS
+/home/dm3/dev/octree_c/tests/test_partition.c:1871:test_non_refinable_none_matching:PASS
+/home/dm3/dev/octree_c/tests/test_partition.c:1872:test_non_refinable_mixed:PASS
+/home/dm3/dev/octree_c/tests/test_partition.c:1873:test_non_refinable_reversed:PASS
+/home/dm3/dev/octree_c/tests/test_partition.c:1874:test_non_refinable_root:PASS
+/home/dm3/dev/octree_c/tests/test_partition.c:1875:test_non_refinable_maximum_depth:PASS
+/home/dm3/dev/octree_c/tests/test_partition.c:1879:test_child_single_entity:PASS
+/home/dm3/dev/octree_c/tests/test_partition.c:1880:test_child_all_matching:PASS
+/home/dm3/dev/octree_c/tests/test_partition.c:1881:test_child_only_pivot_matches:PASS
+/home/dm3/dev/octree_c/tests/test_partition.c:1882:test_child_mixed:PASS
+/home/dm3/dev/octree_c/tests/test_partition.c:1886:test_child_compressed_location:PASS
+/home/dm3/dev/octree_c/tests/test_partition.c:1887:test_child_placement_depth_constraint:PASS
+/home/dm3/dev/octree_c/tests/test_partition.c:1888:test_child_identical_codes_different_depths:PASS
+/home/dm3/dev/octree_c/tests/test_partition.c:1889:test_child_non_root_parent:PASS
+/home/dm3/dev/octree_c/tests/test_partition.c:1890:test_child_maximum_depth:PASS
+/home/dm3/dev/octree_c/tests/test_partition.c:1891:test_child_highest_morton_bits:PASS
+/home/dm3/dev/octree_c/tests/test_partition.c:1895:test_non_refinable_subrange:PASS
+/home/dm3/dev/octree_c/tests/test_partition.c:1896:test_child_subrange:PASS
+/home/dm3/dev/octree_c/tests/test_partition.c:1900:test_partition_all_children:PASS
+/home/dm3/dev/octree_c/tests/test_partition.c:1904:test_child_invalid_arguments:PASS
+/home/dm3/dev/octree_c/tests/test_partition.c:1905:test_child_invalid_depth:PASS
+/home/dm3/dev/octree_c/tests/test_partition.c:1906:test_child_invalid_pivot:PASS
+/home/dm3/dev/octree_c/tests/test_partition.c:1907:test_child_preserves_output:PASS
+/home/dm3/dev/octree_c/tests/test_partition.c:1911:test_non_refinable_randomized:PASS
+/home/dm3/dev/octree_c/tests/test_partition.c:1912:test_child_partition_randomized:PASS
+/home/dm3/dev/octree_c/tests/test_partition.c:1916:test_partition_node:PASS
+
+-----------------------
+29 Tests 0 Failures 0 Ignored 
+OK
+<end of output>
+Test time =   0.13 sec
+----------------------------------------------------------
+Test Passed.
+"test_partition" end time: Nov 26 12:57 +05
+"test_partition" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/8 Testing: test_static_tree
+6/8 Test: test_static_tree
+Command: "/home/dm3/dev/octree_c/build/debug/tests/test_static_tree"
+Directory: /home/dm3/dev/octree_c/build/debug/tests
+"test_static_tree" start time: Nov 26 12:57 +05
+Output:
+----------------------------------------------------------
+/home/dm3/dev/octree_c/tests/test_static_tree.c:2605:test_init:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree.c:2606:test_init_entity_storage:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree.c:2607:test_init_empty_tree:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree.c:2608:test_init_zero_depth:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree.c:2609:test_init_maximum_depth:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree.c:2610:test_init_non_cubic_bounds:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree.c:2611:test_init_degenerate_bounds:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree.c:2612:test_init_invalid_depth:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree.c:2613:test_init_invalid_target:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree.c:2614:test_init_invalid_bounds:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree.c:2615:test_init_null_arguments:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree.c:2616:test_init_excessive_entity_count:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree.c:2617:test_init_preserves_destination:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree.c:2621:test_destroy:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree.c:2622:test_destroy_repeated:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree.c:2623:test_destroy_zero_initialized:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree.c:2624:test_destroy_null:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree.c:2625:test_reinitialize_after_destroy:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree.c:2629:test_reserve_nodes:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree.c:2630:test_reserve_zero:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree.c:2631:test_reserve_does_not_shrink:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree.c:2632:test_reserve_null_tree:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree.c:2633:test_reserve_preserves_nodes:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree.c:2634:test_reserve_excessive_capacity:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree.c:2635:test_reserve_allocation_size_overflow:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree.c:2639:test_append_root_leaf:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree.c:2640:test_append_root_with_children:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree.c:2641:test_append_empty_internal_node:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree.c:2642:test_append_zero_depth_tree:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree.c:2643:test_append_maximum_depth_node:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree.c:2647:test_root_all_children:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree.c:2648:test_child_segments_intermediate_leaf:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree.c:2649:test_child_segments_multiple_gaps:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree.c:2650:test_child_segments_multiple_parents:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree.c:2654:test_path_compressed_tree:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree.c:2658:test_node_entity_segment:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree.c:2659:test_node_entities:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree.c:2660:test_node_entities_empty:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree.c:2661:test_nonmonotonic_entity_segments:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree.c:2662:test_node_depth:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree.c:2663:test_node_bounds_initially_empty:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree.c:2664:test_node_bounds:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree.c:2665:test_node_access_invalid_id:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree.c:2666:test_node_access_null_tree:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree.c:2667:test_node_entities_null_count:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree.c:2668:test_node_access_empty_tree:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree.c:2672:test_append_null_tree:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree.c:2673:test_append_uninitialized_tree:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree.c:2674:test_append_to_empty_tree:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree.c:2675:test_append_invalid_root_depth:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree.c:2676:test_append_excessive_depth:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree.c:2677:test_append_non_root_depth_zero:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree.c:2678:test_append_entity_begin_outside:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree.c:2679:test_append_entity_length_outside:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree.c:2680:test_append_entity_segment_overflow:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree.c:2681:test_append_entity_segment_exact_end:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree.c:2682:test_append_excessive_child_count:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree.c:2683:test_append_children_at_maximum_depth:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree.c:2684:test_append_children_at_zero_depth_limit:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree.c:2685:test_append_empty_leaf:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree.c:2686:test_append_unscheduled_node:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree.c:2687:test_append_exceeds_scheduled_children:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree.c:2688:test_append_failure_preserves_state:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree.c:2692:test_automatic_capacity_growth:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree.c:2693:test_full_tree_child_segments:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree.c:2697:test_full_tree_structure:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree.c:2698:test_compressed_tree_structure:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree.c:2699:test_root_only_structure:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree.c:2700:test_empty_tree_structure:PASS
+
+-----------------------
+69 Tests 0 Failures 0 Ignored 
+OK
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"test_static_tree" end time: Nov 26 12:57 +05
+"test_static_tree" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/8 Testing: test_static_tree_builder
+7/8 Test: test_static_tree_builder
+Command: "/home/dm3/dev/octree_c/build/debug/tests/test_static_tree_builder"
+Directory: /home/dm3/dev/octree_c/build/debug/tests
+"test_static_tree_builder" start time: Nov 26 12:57 +05
+Output:
+----------------------------------------------------------
+/home/dm3/dev/octree_c/tests/test_static_tree_builder.c:3359:test_build_empty_automatic_bounds:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_builder.c:3360:test_build_empty_explicit_bounds:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_builder.c:3361:test_build_single_entity:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_builder.c:3362:test_build_zero_depth:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_builder.c:3366:test_build_automatic_bounds:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_builder.c:3367:test_build_explicit_bounds:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_builder.c:3368:test_build_root_boundaries:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_builder.c:3372:test_build_subdivision_threshold:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_builder.c:3373:test_build_all_non_refinable:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_builder.c:3374:test_build_mixed_refinability:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_builder.c:3378:test_build_all_octants:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_builder.c:3379:test_build_compressed_cluster:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_builder.c:3380:test_build_compressed_branch:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_builder.c:3381:test_build_compression_depth_constraint:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_builder.c:3382:test_build_maximum_depth:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_builder.c:3386:test_build_leaf_mbr:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_builder.c:3387:test_build_internal_node_mbr:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_builder.c:3388:test_build_mbr_includes_retained_entities:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_builder.c:3392:test_build_identical_points:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_builder.c:3393:test_build_identical_boxes:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_builder.c:3394:test_build_flat_axis:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_builder.c:3395:test_build_non_cubic_world:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_builder.c:3399:test_build_full_tree:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_builder.c:3400:test_build_full_tree_larger_target:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_builder.c:3404:test_build_null_destination:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_builder.c:3405:test_build_null_entities:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_builder.c:3406:test_build_invalid_depth:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_builder.c:3407:test_build_invalid_target:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_builder.c:3408:test_build_excessive_entity_count:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_builder.c:3409:test_build_inverted_entity:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_builder.c:3410:test_build_nonfinite_entities:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_builder.c:3411:test_build_invalid_root_bounds:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_builder.c:3412:test_build_outside_root:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_builder.c:3416:test_build_replaces_existing_tree:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_builder.c:3417:test_build_replaces_with_empty_tree:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_builder.c:3418:test_failed_build_preserves_tree:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_builder.c:3422:test_build_random_small_boxes:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_builder.c:3423:test_build_random_mixed_boxes:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_builder.c:3424:test_build_random_clustered_boxes:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_builder.c:3425:test_build_random_automatic_bounds:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_builder.c:3426:test_build_input_permutation:PASS
+
+-----------------------
+41 Tests 0 Failures 0 Ignored 
+OK
+<end of output>
+Test time =   0.16 sec
+----------------------------------------------------------
+Test Passed.
+"test_static_tree_builder" end time: Nov 26 12:57 +05
+"test_static_tree_builder" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/8 Testing: test_static_tree_query
+8/8 Test: test_static_tree_query
+Command: "/home/dm3/dev/octree_c/build/debug/tests/test_static_tree_query"
+Directory: /home/dm3/dev/octree_c/build/debug/tests
+"test_static_tree_query" start time: Nov 26 12:57 +05
+Output:
+----------------------------------------------------------
+/home/dm3/dev/octree_c/tests/test_static_tree_query.c:3121:test_frustum_empty_tree:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_query.c:3122:test_frustum_single_visible_entity:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_query.c:3123:test_frustum_single_invisible_entity:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_query.c:3124:test_frustum_root_only_tree:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_query.c:3128:test_frustum_reject_entire_tree:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_query.c:3129:test_frustum_accept_entire_tree:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_query.c:3130:test_frustum_single_visible_octant:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_query.c:3131:test_frustum_each_octant:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_query.c:3135:test_frustum_visible_internal_entity:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_query.c:3136:test_frustum_invisible_internal_entity:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_query.c:3137:test_frustum_mixed_internal_and_leaf_entities:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_query.c:3141:test_frustum_sibling_mask_isolation:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_query.c:3142:test_frustum_intersection_then_rejection:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_query.c:3146:test_frustum_compressed_leaf:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_query.c:3147:test_frustum_compressed_branch:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_query.c:3151:test_frustum_boundary_contact:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_query.c:3152:test_frustum_tolerance:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_query.c:3153:test_frustum_identical_entities:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_query.c:3157:test_frustum_perspective:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_query.c:3158:test_frustum_conservative_visibility:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_query.c:3162:test_frustum_full_tree_all_visible:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_query.c:3163:test_frustum_full_tree_half_visible:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_query.c:3164:test_frustum_full_tree_one_octant:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_query.c:3165:test_frustum_full_tree_single_cell:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_query.c:3166:test_frustum_full_tree_repeated_queries:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_query.c:3170:test_frustum_deep_tree:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_query.c:3171:test_frustum_deep_tree_partial_visibility:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_query.c:3175:test_frustum_exact_output_capacity:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_query.c:3176:test_frustum_output_buffer_boundaries:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_query.c:3177:test_frustum_unused_output_storage:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_query.c:3181:test_frustum_insufficient_capacity:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_query.c:3182:test_frustum_invalid_arguments:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_query.c:3183:test_frustum_invalid_tolerance:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_query.c:3184:test_frustum_empty_tree_null_output:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_query.c:3188:test_frustum_random_uniform_scenes:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_query.c:3189:test_frustum_random_mixed_scenes:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_query.c:3190:test_frustum_random_clustered_scenes:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_query.c:3191:test_frustum_random_perspective_scenes:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_query.c:3195:test_frustum_configuration_invariance:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_query.c:3196:test_frustum_tolerance_monotonicity:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_query.c:3199:test_frustum_invalid_plane:PASS
+/home/dm3/dev/octree_c/tests/test_static_tree_query.c:3200:test_frustum_unnormalized_plane:PASS
+
+-----------------------
+42 Tests 0 Failures 0 Ignored 
+OK
+<end of output>
+Test time =   0.52 sec
+----------------------------------------------------------
+Test Passed.
+"test_static_tree_query" end time: Nov 26 12:57 +05
+"test_static_tree_query" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Nov 26 12:57 +05

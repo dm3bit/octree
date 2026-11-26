@@ -7,6 +7,17 @@ option(OCTREE_ENABLE_IPO
     ON
 )
 
+option(OCTREE_BUILD_BENCHMARKS
+    "Build octree benchmarks"
+    OFF
+)
+
+option(
+    OCTREE_BUILD_UPSTREAM_BENCHMARKS
+    "Build benchmarks against upstream OrthoTree"
+    OFF
+)
+
 # Library
 add_library(octree STATIC
     src/octree.c
@@ -14,6 +25,10 @@ add_library(octree STATIC
     src/grid.c
     src/morton.c
     src/morton_grid.c
+    src/partition.c
+    src/static_tree.c
+    src/static_tree_builder.c
+    src/static_tree_query.c
 )
 
 target_compile_features(octree
@@ -88,4 +103,12 @@ include(CTest)
 
 if(BUILD_TESTING)
     add_subdirectory(tests)
+endif()
+
+if(OCTREE_BUILD_BENCHMARKS)
+    if(OCTREE_BUILD_UPSTREAM_BENCHMARKS)
+        enable_language(CXX)
+    endif()
+
+    add_subdirectory(benchmarks)
 endif()

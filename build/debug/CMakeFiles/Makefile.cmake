@@ -88,4 +88,8 @@ set(CMAKE_DEPEND_INFO_FILES
   "tests/CMakeFiles/test_grid.dir/DependInfo.cmake"
   "tests/CMakeFiles/test_morton.dir/DependInfo.cmake"
   "tests/CMakeFiles/test_morton_grid.dir/DependInfo.cmake"
+  "tests/CMakeFiles/test_partition.dir/DependInfo.cmake"
+  "tests/CMakeFiles/test_static_tree.dir/DependInfo.cmake"
+  "tests/CMakeFiles/test_static_tree_builder.dir/DependInfo.cmake"
+  "tests/CMakeFiles/test_static_tree_query.dir/DependInfo.cmake"
   )

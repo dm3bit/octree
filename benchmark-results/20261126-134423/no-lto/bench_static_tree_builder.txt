@@ -1,0 +1,411 @@
+[==========] Running 24 benchmarks.
+[ RUN      ] build_destroy.points_1k
+  Entities:               1000
+  Nodes:                  255
+  Leaf nodes:             222
+  Internal nodes:         33
+  Leaf entities:          1000
+  Internal entities:      0 (0.00%)
+  Average leaf occupancy: 4.50
+  Maximum leaf occupancy: 16
+  Maximum node occupancy: 16
+  Spatial depth:          8
+  Structural depth:       3
+  Node capacity usage:    99.61%
+  Used payload:           12.40 KiB
+  Allocated payload:      12.66 KiB
+  Allocated bytes/entity: 12.96
+[       OK ] build_destroy.points_1k (mean 68.554us, confidence interval +- 1.822173%)
+[ RUN      ] build_destroy.points_10k
+  Entities:               10000
+  Nodes:                  3494
+  Leaf nodes:             3034
+  Internal nodes:         460
+  Leaf entities:          10000
+  Internal entities:      0 (0.00%)
+  Average leaf occupancy: 3.30
+  Maximum leaf occupancy: 16
+  Maximum node occupancy: 16
+  Spatial depth:          8
+  Structural depth:       4
+  Node capacity usage:    85.30%
+  Used payload:           153.95 KiB
+  Allocated payload:      175.06 KiB
+  Allocated bytes/entity: 17.93
+[       OK ] build_destroy.points_10k (mean 1.078ms, confidence interval +- 2.058077%)
+[ RUN      ] build_destroy.points_100k
+  Entities:               100000
+  Nodes:                  34404
+  Leaf nodes:             29930
+  Internal nodes:         4474
+  Leaf entities:          100000
+  Internal entities:      0 (0.00%)
+  Average leaf occupancy: 3.34
+  Maximum leaf occupancy: 16
+  Maximum node occupancy: 16
+  Spatial depth:          8
+  Structural depth:       5
+  Node capacity usage:    52.50%
+  Used payload:           1517.64 KiB
+  Allocated payload:      2534.62 KiB
+  Allocated bytes/entity: 25.95
+[       OK ] build_destroy.points_100k (mean 11.828ms, confidence interval +- 0.831798%)
+[ RUN      ] build_destroy.points_1m
+  Entities:               1000000
+  Nodes:                  293110
+  Leaf nodes:             255756
+  Internal nodes:         37354
+  Leaf entities:          1000000
+  Internal entities:      0 (0.00%)
+  Average leaf occupancy: 3.91
+  Maximum leaf occupancy: 16
+  Maximum node occupancy: 16
+  Spatial depth:          8
+  Structural depth:       6
+  Node capacity usage:    55.91%
+  Used payload:           13498.47 KiB
+  Allocated payload:      21058.25 KiB
+  Allocated bytes/entity: 21.56
+[       OK ] build_destroy.points_1m (mean 166.071ms, confidence interval +- 1.792678%)
+[ RUN      ] build_destroy.uniform_1k
+  Entities:               1000
+  Nodes:                  244
+  Leaf nodes:             212
+  Internal nodes:         32
+  Leaf entities:          965
+  Internal entities:      35 (3.50%)
+  Average leaf occupancy: 4.55
+  Maximum leaf occupancy: 16
+  Maximum node occupancy: 16
+  Spatial depth:          7
+  Structural depth:       3
+  Node capacity usage:    95.31%
+  Used payload:           12.05 KiB
+  Allocated payload:      12.66 KiB
+  Allocated bytes/entity: 12.96
+[       OK ] build_destroy.uniform_1k (mean 75.323us, confidence interval +- 0.705879%)
+[ RUN      ] build_destroy.uniform_10k
+  Entities:               10000
+  Nodes:                  3105
+  Leaf nodes:             2691
+  Internal nodes:         414
+  Leaf entities:          8921
+  Internal entities:      1079 (10.79%)
+  Average leaf occupancy: 3.32
+  Maximum leaf occupancy: 16
+  Maximum node occupancy: 91
+  Spatial depth:          8
+  Structural depth:       4
+  Node capacity usage:    75.81%
+  Used payload:           141.41 KiB
+  Allocated payload:      175.06 KiB
+  Allocated bytes/entity: 17.93
+[       OK ] build_destroy.uniform_10k (mean 1.079ms, confidence interval +- 0.431861%)
+[ RUN      ] build_destroy.uniform_100k
+  Entities:               100000
+  Nodes:                  30833
+  Leaf nodes:             26687
+  Internal nodes:         4146
+  Leaf entities:          77449
+  Internal entities:      22551 (22.55%)
+  Average leaf occupancy: 2.90
+  Maximum leaf occupancy: 16
+  Maximum node occupancy: 816
+  Spatial depth:          8
+  Structural depth:       5
+  Node capacity usage:    94.09%
+  Used payload:           1402.56 KiB
+  Allocated payload:      1478.62 KiB
+  Allocated bytes/entity: 15.14
+[       OK ] build_destroy.uniform_100k (mean 11.961ms, confidence interval +- 0.483293%)
+[ RUN      ] build_destroy.uniform_1m
+  Entities:               1000000
+  Nodes:                  254757
+  Leaf nodes:             219693
+  Internal nodes:         35064
+  Leaf entities:          573761
+  Internal entities:      426239 (42.62%)
+  Average leaf occupancy: 2.61
+  Maximum leaf occupancy: 16
+  Maximum node occupancy: 8175
+  Spatial depth:          8
+  Structural depth:       6
+  Node capacity usage:    97.18%
+  Used payload:           12262.48 KiB
+  Allocated payload:      12610.25 KiB
+  Allocated bytes/entity: 12.91
+[       OK ] build_destroy.uniform_1m (mean 161.656ms, confidence interval +- 1.839521%)
+[ RUN      ] build_destroy.clustered_1k
+  Entities:               1000
+  Nodes:                  196
+  Leaf nodes:             168
+  Internal nodes:         28
+  Leaf entities:          860
+  Internal entities:      140 (14.00%)
+  Average leaf occupancy: 5.12
+  Maximum leaf occupancy: 16
+  Maximum node occupancy: 16
+  Spatial depth:          8
+  Structural depth:       3
+  Node capacity usage:    76.56%
+  Used payload:           10.47 KiB
+  Allocated payload:      12.41 KiB
+  Allocated bytes/entity: 12.70
+[       OK ] build_destroy.clustered_1k (mean 71.986us, confidence interval +- 1.231722%)
+[ RUN      ] build_destroy.clustered_10k
+  Entities:               10000
+  Nodes:                  1617
+  Leaf nodes:             1359
+  Internal nodes:         258
+  Leaf entities:          6426
+  Internal entities:      3574 (35.74%)
+  Average leaf occupancy: 4.73
+  Maximum leaf occupancy: 16
+  Maximum node occupancy: 118
+  Spatial depth:          8
+  Structural depth:       4
+  Node capacity usage:    78.96%
+  Used payload:           93.45 KiB
+  Allocated payload:      109.06 KiB
+  Allocated bytes/entity: 11.17
+[       OK ] build_destroy.clustered_10k (mean 1.027ms, confidence interval +- 2.153464%)
+[ RUN      ] build_destroy.clustered_100k
+  Entities:               100000
+  Nodes:                  15196
+  Leaf nodes:             12893
+  Internal nodes:         2303
+  Leaf entities:          27373
+  Internal entities:      72627 (72.63%)
+  Average leaf occupancy: 2.12
+  Maximum leaf occupancy: 16
+  Maximum node occupancy: 1100
+  Spatial depth:          8
+  Structural depth:       5
+  Node capacity usage:    92.75%
+  Used payload:           895.04 KiB
+  Allocated payload:      934.62 KiB
+  Allocated bytes/entity: 9.57
+[       OK ] build_destroy.clustered_100k (mean 11.267ms, confidence interval +- 1.938000%)
+[ RUN      ] build_destroy.clustered_1m
+  Entities:               1000000
+  Nodes:                  39797
+  Leaf nodes:             29009
+  Internal nodes:         10788
+  Leaf entities:          131946
+  Internal entities:      868054 (86.81%)
+  Average leaf occupancy: 4.55
+  Maximum leaf occupancy: 29
+  Maximum node occupancy: 10467
+  Spatial depth:          8
+  Structural depth:       6
+  Node capacity usage:    60.73%
+  Used payload:           5273.57 KiB
+  Allocated payload:      6146.25 KiB
+  Allocated bytes/entity: 6.29
+[       OK ] build_destroy.clustered_1m (mean 134.923ms, confidence interval +- 2.147046%)
+[ RUN      ] build_destroy.mixed_1k
+  Entities:               1000
+  Nodes:                  176
+  Leaf nodes:             152
+  Internal nodes:         24
+  Leaf entities:          876
+  Internal entities:      124 (12.40%)
+  Average leaf occupancy: 5.76
+  Maximum leaf occupancy: 16
+  Maximum node occupancy: 50
+  Spatial depth:          8
+  Structural depth:       3
+  Node capacity usage:    68.75%
+  Used payload:           9.85 KiB
+  Allocated payload:      12.66 KiB
+  Allocated bytes/entity: 12.96
+[       OK ] build_destroy.mixed_1k (mean 73.841us, confidence interval +- 0.940282%)
+[ RUN      ] build_destroy.mixed_10k
+  Entities:               10000
+  Nodes:                  2393
+  Leaf nodes:             2070
+  Internal nodes:         323
+  Leaf entities:          8084
+  Internal entities:      1916 (19.16%)
+  Average leaf occupancy: 3.91
+  Maximum leaf occupancy: 16
+  Maximum node occupancy: 528
+  Spatial depth:          8
+  Structural depth:       4
+  Node capacity usage:    58.42%
+  Used payload:           118.47 KiB
+  Allocated payload:      175.06 KiB
+  Allocated bytes/entity: 17.93
+[       OK ] build_destroy.mixed_10k (mean 1.020ms, confidence interval +- 0.433129%)
+[ RUN      ] build_destroy.mixed_100k
+  Entities:               100000
+  Nodes:                  26683
+  Leaf nodes:             23071
+  Internal nodes:         3612
+  Leaf entities:          70737
+  Internal entities:      29263 (29.26%)
+  Average leaf occupancy: 3.07
+  Maximum leaf occupancy: 16
+  Maximum node occupancy: 5308
+  Spatial depth:          8
+  Structural depth:       5
+  Node capacity usage:    81.43%
+  Used payload:           1268.82 KiB
+  Allocated payload:      1478.62 KiB
+  Allocated bytes/entity: 15.14
+[       OK ] build_destroy.mixed_100k (mean 11.519ms, confidence interval +- 0.869201%)
+[ RUN      ] build_destroy.mixed_1m
+  Entities:               1000000
+  Nodes:                  230997
+  Leaf nodes:             198742
+  Internal nodes:         32255
+  Leaf entities:          527527
+  Internal entities:      472473 (47.25%)
+  Average leaf occupancy: 2.65
+  Maximum leaf occupancy: 16
+  Maximum node occupancy: 52708
+  Spatial depth:          8
+  Structural depth:       6
+  Node capacity usage:    88.12%
+  Used payload:           11496.78 KiB
+  Allocated payload:      12610.25 KiB
+  Allocated bytes/entity: 12.91
+[       OK ] build_destroy.mixed_1m (mean 156.320ms, confidence interval +- 0.639831%)
+[ RUN      ] build_destroy.large_1k
+  Entities:               1000
+  Nodes:                  10
+  Leaf nodes:             8
+  Internal nodes:         2
+  Leaf entities:          140
+  Internal entities:      860 (86.00%)
+  Average leaf occupancy: 17.50
+  Maximum leaf occupancy: 26
+  Maximum node occupancy: 842
+  Spatial depth:          2
+  Structural depth:       2
+  Node capacity usage:    62.50%
+  Used payload:           4.26 KiB
+  Allocated payload:      4.48 KiB
+  Allocated bytes/entity: 4.59
+[       OK ] build_destroy.large_1k (mean 52.293us, confidence interval +- 0.437111%)
+[ RUN      ] build_destroy.large_10k
+  Entities:               10000
+  Nodes:                  26
+  Leaf nodes:             19
+  Internal nodes:         7
+  Leaf entities:          385
+  Internal entities:      9615 (96.15%)
+  Average leaf occupancy: 20.26
+  Maximum leaf occupancy: 191
+  Maximum node occupancy: 8465
+  Spatial depth:          2
+  Structural depth:       2
+  Node capacity usage:    81.25%
+  Used payload:           39.94 KiB
+  Allocated payload:      40.16 KiB
+  Allocated bytes/entity: 4.11
+[       OK ] build_destroy.large_10k (mean 516.272us, confidence interval +- 0.536890%)
+[ RUN      ] build_destroy.large_100k
+  Entities:               100000
+  Nodes:                  73
+  Leaf nodes:             64
+  Internal nodes:         9
+  Leaf entities:          225
+  Internal entities:      99775 (99.78%)
+  Average leaf occupancy: 3.52
+  Maximum leaf occupancy: 8
+  Maximum node occupancy: 85015
+  Spatial depth:          2
+  Structural depth:       2
+  Node capacity usage:    57.03%
+  Used payload:           393.02 KiB
+  Allocated payload:      394.81 KiB
+  Allocated bytes/entity: 4.04
+[       OK ] build_destroy.large_100k (mean 5.300ms, confidence interval +- 0.303822%)
+[ RUN      ] build_destroy.large_1m
+  Entities:               1000000
+  Nodes:                  75
+  Leaf nodes:             64
+  Internal nodes:         11
+  Leaf entities:          2274
+  Internal entities:      997726 (99.77%)
+  Average leaf occupancy: 35.53
+  Maximum leaf occupancy: 53
+  Maximum node occupancy: 850472
+  Spatial depth:          3
+  Structural depth:       3
+  Node capacity usage:    58.59%
+  Used payload:           3908.91 KiB
+  Allocated payload:      3910.62 KiB
+  Allocated bytes/entity: 4.00
+[       OK ] build_destroy.large_1m (mean 58.897ms, confidence interval +- 0.591304%)
+[ RUN      ] build_destroy.planar_1k
+  Entities:               1000
+  Nodes:                  169
+  Leaf nodes:             128
+  Internal nodes:         41
+  Leaf entities:          965
+  Internal entities:      35 (3.50%)
+  Average leaf occupancy: 7.54
+  Maximum leaf occupancy: 14
+  Maximum node occupancy: 14
+  Spatial depth:          3
+  Structural depth:       3
+  Node capacity usage:    66.02%
+  Used payload:           9.52 KiB
+  Allocated payload:      12.41 KiB
+  Allocated bytes/entity: 12.70
+[       OK ] build_destroy.planar_1k (mean 76.742us, confidence interval +- 0.660005%)
+[ RUN      ] build_destroy.planar_10k
+  Entities:               10000
+  Nodes:                  1927
+  Leaf nodes:             1445
+  Internal nodes:         482
+  Leaf entities:          8547
+  Internal entities:      1453 (14.53%)
+  Average leaf occupancy: 5.91
+  Maximum leaf occupancy: 16
+  Maximum node occupancy: 91
+  Spatial depth:          8
+  Structural depth:       5
+  Node capacity usage:    94.09%
+  Used payload:           103.82 KiB
+  Allocated payload:      109.06 KiB
+  Allocated bytes/entity: 11.17
+[       OK ] build_destroy.planar_10k (mean 1.064ms, confidence interval +- 0.387455%)
+[ RUN      ] build_destroy.planar_100k
+  Entities:               100000
+  Nodes:                  11078
+  Leaf nodes:             8308
+  Internal nodes:         2770
+  Leaf entities:          68059
+  Internal entities:      31941 (31.94%)
+  Average leaf occupancy: 8.19
+  Maximum leaf occupancy: 16
+  Maximum node occupancy: 816
+  Spatial depth:          8
+  Structural depth:       7
+  Node capacity usage:    67.61%
+  Used payload:           790.03 KiB
+  Allocated payload:      982.62 KiB
+  Allocated bytes/entity: 10.06
+[       OK ] build_destroy.planar_100k (mean 11.405ms, confidence interval +- 0.728706%)
+[ RUN      ] build_destroy.planar_1m
+  Entities:               1000000
+  Nodes:                  60623
+  Leaf nodes:             44742
+  Internal nodes:         15881
+  Leaf entities:          352293
+  Internal entities:      647707 (64.77%)
+  Average leaf occupancy: 7.87
+  Maximum leaf occupancy: 21
+  Maximum node occupancy: 8175
+  Spatial depth:          8
+  Structural depth:       8
+  Node capacity usage:    92.50%
+  Used payload:           6030.58 KiB
+  Allocated payload:      6274.25 KiB
+  Allocated bytes/entity: 6.42
+[       OK ] build_destroy.planar_1m (mean 149.070ms, confidence interval +- 1.151950%)
+[==========] 24 benchmarks ran.
+[  PASSED  ] 24 benchmarks.

@@ -35,6 +35,10 @@
 /home/dm3/dev/octree_c/build/debug/tests/CMakeFiles/test_grid.dir
 /home/dm3/dev/octree_c/build/debug/tests/CMakeFiles/test_morton.dir
 /home/dm3/dev/octree_c/build/debug/tests/CMakeFiles/test_morton_grid.dir
+/home/dm3/dev/octree_c/build/debug/tests/CMakeFiles/test_partition.dir
+/home/dm3/dev/octree_c/build/debug/tests/CMakeFiles/test_static_tree.dir
+/home/dm3/dev/octree_c/build/debug/tests/CMakeFiles/test_static_tree_builder.dir
+/home/dm3/dev/octree_c/build/debug/tests/CMakeFiles/test_static_tree_query.dir
 /home/dm3/dev/octree_c/build/debug/tests/CMakeFiles/test.dir
 /home/dm3/dev/octree_c/build/debug/tests/CMakeFiles/edit_cache.dir
 /home/dm3/dev/octree_c/build/debug/tests/CMakeFiles/rebuild_cache.dir

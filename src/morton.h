@@ -20,6 +20,14 @@ typedef struct ot_morton_location {
     ot_depth_t depth;
 } ot_morton_location_t;
 
+typedef struct ot_morton_ancestor_accumulator {
+    ot_morton_code_t base;
+    ot_morton_code_t difference;
+    ot_depth_t min_depth;
+} ot_morton_ancestor_accumulator_t;
+
+
+
 /* Morton encoding */
 
 bool ot_morton_encode(
@@ -66,14 +74,32 @@ bool ot_morton_child_id(
     ot_child_id_t* result
 );
 
-bool ot_morton_is_ancestor(
-    ot_node_key_t ancestor,
-    ot_node_key_t descendant
+/* Lowest common containing location accumulator */
+
+bool ot_morton_ancestor_init(
+    ot_morton_ancestor_accumulator_t* accumulator,
+    ot_morton_location_t location
+);
+
+bool ot_morton_ancestor_add(
+    ot_morton_ancestor_accumulator_t* accumulator,
+    ot_morton_location_t location
+);
+
+bool ot_morton_ancestor_location(
+    const ot_morton_ancestor_accumulator_t* accumulator,
+    ot_depth_t max_depth,
+    ot_morton_location_t* result
 );
 
 ot_node_key_t ot_morton_common_ancestor(
     ot_node_key_t a,
     ot_node_key_t b
+);
+
+bool ot_morton_is_ancestor(
+    ot_node_key_t ancestor,
+    ot_node_key_t descendant
 );
 
 /* Grid range operations */

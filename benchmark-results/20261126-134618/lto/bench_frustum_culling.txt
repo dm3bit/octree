@@ -1,0 +1,969 @@
+[==========] Running 84 benchmarks.
+[ RUN      ] static_tree.planar_100
+  Distribution:       planar
+  Entities:           100000
+  World coverage:     100.00%
+  Visible entities:   100000
+  Rejected entities:  0
+  Actual visibility:  100.00%
+  Tree nodes:         11078
+  Leaf nodes:         8308
+  Internal entities:  31941 (31.94%)
+  Avg. leaf occupancy: 8.19
+  Spatial depth:      8
+  Structural depth:   7
+  Tree payload:       982.62 KiB
+[       OK ] static_tree.planar_100 (mean 69.449us, confidence interval +- 0.295332%)
+[ RUN      ] brute_force.planar_100
+  Distribution:       planar
+  Entities:           100000
+  World coverage:     100.00%
+  Visible entities:   100000
+  Rejected entities:  0
+  Actual visibility:  100.00%
+[       OK ] brute_force.planar_100 (mean 1.248ms, confidence interval +- 0.294233%)
+[ RUN      ] static_tree.planar_090
+  Distribution:       planar
+  Entities:           100000
+  World coverage:     90.00%
+  Visible entities:   90372
+  Rejected entities:  9628
+  Actual visibility:  90.37%
+  Tree nodes:         11078
+  Leaf nodes:         8308
+  Internal entities:  31941 (31.94%)
+  Avg. leaf occupancy: 8.19
+  Spatial depth:      8
+  Structural depth:   7
+  Tree payload:       982.62 KiB
+[       OK ] static_tree.planar_090 (mean 87.281us, confidence interval +- 1.210385%)
+[ RUN      ] brute_force.planar_090
+  Distribution:       planar
+  Entities:           100000
+  World coverage:     90.00%
+  Visible entities:   90372
+  Rejected entities:  9628
+  Actual visibility:  90.37%
+[       OK ] brute_force.planar_090 (mean 1.255ms, confidence interval +- 0.442774%)
+[ RUN      ] static_tree.planar_050
+  Distribution:       planar
+  Entities:           100000
+  World coverage:     50.00%
+  Visible entities:   50311
+  Rejected entities:  49689
+  Actual visibility:  50.31%
+  Tree nodes:         11078
+  Leaf nodes:         8308
+  Internal entities:  31941 (31.94%)
+  Avg. leaf occupancy: 8.19
+  Spatial depth:      8
+  Structural depth:   7
+  Tree payload:       982.62 KiB
+[       OK ] static_tree.planar_050 (mean 32.044us, confidence interval +- 0.554273%)
+[ RUN      ] brute_force.planar_050
+  Distribution:       planar
+  Entities:           100000
+  World coverage:     50.00%
+  Visible entities:   50311
+  Rejected entities:  49689
+  Actual visibility:  50.31%
+[       OK ] brute_force.planar_050 (mean 1.311ms, confidence interval +- 0.947533%)
+[ RUN      ] static_tree.planar_025
+  Distribution:       planar
+  Entities:           100000
+  World coverage:     25.00%
+  Visible entities:   25035
+  Rejected entities:  74965
+  Actual visibility:  25.04%
+  Tree nodes:         11078
+  Leaf nodes:         8308
+  Internal entities:  31941 (31.94%)
+  Avg. leaf occupancy: 8.19
+  Spatial depth:      8
+  Structural depth:   7
+  Tree payload:       982.62 KiB
+[       OK ] static_tree.planar_025 (mean 16.411us, confidence interval +- 0.687356%)
+[ RUN      ] brute_force.planar_025
+  Distribution:       planar
+  Entities:           100000
+  World coverage:     25.00%
+  Visible entities:   25035
+  Rejected entities:  74965
+  Actual visibility:  25.04%
+[       OK ] brute_force.planar_025 (mean 840.666us, confidence interval +- 1.001257%)
+[ RUN      ] static_tree.planar_010
+  Distribution:       planar
+  Entities:           100000
+  World coverage:     10.00%
+  Visible entities:   9966
+  Rejected entities:  90034
+  Actual visibility:  9.97%
+  Tree nodes:         11078
+  Leaf nodes:         8308
+  Internal entities:  31941 (31.94%)
+  Avg. leaf occupancy: 8.19
+  Spatial depth:      8
+  Structural depth:   7
+  Tree payload:       982.62 KiB
+[       OK ] static_tree.planar_010 (mean 21.212us, confidence interval +- 1.101167%)
+[ RUN      ] brute_force.planar_010
+  Distribution:       planar
+  Entities:           100000
+  World coverage:     10.00%
+  Visible entities:   9966
+  Rejected entities:  90034
+  Actual visibility:  9.97%
+[       OK ] brute_force.planar_010 (mean 555.415us, confidence interval +- 0.951785%)
+[ RUN      ] static_tree.planar_001
+  Distribution:       planar
+  Entities:           100000
+  World coverage:     1.00%
+  Visible entities:   1007
+  Rejected entities:  98993
+  Actual visibility:  1.01%
+  Tree nodes:         11078
+  Leaf nodes:         8308
+  Internal entities:  31941 (31.94%)
+  Avg. leaf occupancy: 8.19
+  Spatial depth:      8
+  Structural depth:   7
+  Tree payload:       982.62 KiB
+[       OK ] static_tree.planar_001 (mean 15.497us, confidence interval +- 1.278124%)
+[ RUN      ] brute_force.planar_001
+  Distribution:       planar
+  Entities:           100000
+  World coverage:     1.00%
+  Visible entities:   1007
+  Rejected entities:  98993
+  Actual visibility:  1.01%
+[       OK ] brute_force.planar_001 (mean 383.745us, confidence interval +- 0.272157%)
+[ RUN      ] static_tree.planar_000
+  Distribution:       planar
+  Entities:           100000
+  World coverage:     0.00%
+  Visible entities:   0
+  Rejected entities:  100000
+  Actual visibility:  0.00%
+  Tree nodes:         11078
+  Leaf nodes:         8308
+  Internal entities:  31941 (31.94%)
+  Avg. leaf occupancy: 8.19
+  Spatial depth:      8
+  Structural depth:   7
+  Tree payload:       982.62 KiB
+[       OK ] static_tree.planar_000 (mean 0.032us, confidence interval +- 0.831764%)
+[ RUN      ] brute_force.planar_000
+  Distribution:       planar
+  Entities:           100000
+  World coverage:     0.00%
+  Visible entities:   0
+  Rejected entities:  100000
+  Actual visibility:  0.00%
+[       OK ] brute_force.planar_000 (mean 151.510us, confidence interval +- 0.214682%)
+[ RUN      ] static_tree.large_100
+  Distribution:       large
+  Entities:           100000
+  World coverage:     100.00%
+  Visible entities:   100000
+  Rejected entities:  0
+  Actual visibility:  100.00%
+  Tree nodes:         73
+  Leaf nodes:         64
+  Internal entities:  99775 (99.78%)
+  Avg. leaf occupancy: 3.52
+  Spatial depth:      2
+  Structural depth:   2
+  Tree payload:       394.81 KiB
+[       OK ] static_tree.large_100 (mean 6.714us, confidence interval +- 0.721562%)
+[ RUN      ] brute_force.large_100
+  Distribution:       large
+  Entities:           100000
+  World coverage:     100.00%
+  Visible entities:   100000
+  Rejected entities:  0
+  Actual visibility:  100.00%
+[       OK ] brute_force.large_100 (mean 1.227ms, confidence interval +- 0.222700%)
+[ RUN      ] static_tree.large_090
+  Distribution:       large
+  Entities:           100000
+  World coverage:     90.00%
+  Visible entities:   100000
+  Rejected entities:  0
+  Actual visibility:  100.00%
+  Tree nodes:         73
+  Leaf nodes:         64
+  Internal entities:  99775 (99.78%)
+  Avg. leaf occupancy: 3.52
+  Spatial depth:      2
+  Structural depth:   2
+  Tree payload:       394.81 KiB
+[       OK ] static_tree.large_090 (mean 217.139us, confidence interval +- 0.431776%)
+[ RUN      ] brute_force.large_090
+  Distribution:       large
+  Entities:           100000
+  World coverage:     90.00%
+  Visible entities:   100000
+  Rejected entities:  0
+  Actual visibility:  100.00%
+[       OK ] brute_force.large_090 (mean 1.230ms, confidence interval +- 0.382731%)
+[ RUN      ] static_tree.large_050
+  Distribution:       large
+  Entities:           100000
+  World coverage:     50.00%
+  Visible entities:   73673
+  Rejected entities:  26327
+  Actual visibility:  73.67%
+  Tree nodes:         73
+  Leaf nodes:         64
+  Internal entities:  99775 (99.78%)
+  Avg. leaf occupancy: 3.52
+  Spatial depth:      2
+  Structural depth:   2
+  Tree payload:       394.81 KiB
+[       OK ] static_tree.large_050 (mean 436.122us, confidence interval +- 0.388407%)
+[ RUN      ] brute_force.large_050
+  Distribution:       large
+  Entities:           100000
+  World coverage:     50.00%
+  Visible entities:   73673
+  Rejected entities:  26327
+  Actual visibility:  73.67%
+[       OK ] brute_force.large_050 (mean 1.263ms, confidence interval +- 0.293498%)
+[ RUN      ] static_tree.large_025
+  Distribution:       large
+  Entities:           100000
+  World coverage:     25.00%
+  Visible entities:   36778
+  Rejected entities:  63222
+  Actual visibility:  36.78%
+  Tree nodes:         73
+  Leaf nodes:         64
+  Internal entities:  99775 (99.78%)
+  Avg. leaf occupancy: 3.52
+  Spatial depth:      2
+  Structural depth:   2
+  Tree payload:       394.81 KiB
+[       OK ] static_tree.large_025 (mean 595.330us, confidence interval +- 0.387250%)
+[ RUN      ] brute_force.large_025
+  Distribution:       large
+  Entities:           100000
+  World coverage:     25.00%
+  Visible entities:   36778
+  Rejected entities:  63222
+  Actual visibility:  36.78%
+[       OK ] brute_force.large_025 (mean 1.107ms, confidence interval +- 0.558496%)
+[ RUN      ] static_tree.large_010
+  Distribution:       large
+  Entities:           100000
+  World coverage:     10.00%
+  Visible entities:   14609
+  Rejected entities:  85391
+  Actual visibility:  14.61%
+  Tree nodes:         73
+  Leaf nodes:         64
+  Internal entities:  99775 (99.78%)
+  Avg. leaf occupancy: 3.52
+  Spatial depth:      2
+  Structural depth:   2
+  Tree payload:       394.81 KiB
+[       OK ] static_tree.large_010 (mean 401.943us, confidence interval +- 1.388950%)
+[ RUN      ] brute_force.large_010
+  Distribution:       large
+  Entities:           100000
+  World coverage:     10.00%
+  Visible entities:   14609
+  Rejected entities:  85391
+  Actual visibility:  14.61%
+[       OK ] brute_force.large_010 (mean 672.250us, confidence interval +- 0.671043%)
+[ RUN      ] static_tree.large_001
+  Distribution:       large
+  Entities:           100000
+  World coverage:     1.00%
+  Visible entities:   1469
+  Rejected entities:  98531
+  Actual visibility:  1.47%
+  Tree nodes:         73
+  Leaf nodes:         64
+  Internal entities:  99775 (99.78%)
+  Avg. leaf occupancy: 3.52
+  Spatial depth:      2
+  Structural depth:   2
+  Tree payload:       394.81 KiB
+[       OK ] static_tree.large_001 (mean 217.150us, confidence interval +- 1.359788%)
+[ RUN      ] brute_force.large_001
+  Distribution:       large
+  Entities:           100000
+  World coverage:     1.00%
+  Visible entities:   1469
+  Rejected entities:  98531
+  Actual visibility:  1.47%
+[       OK ] brute_force.large_001 (mean 409.289us, confidence interval +- 0.321015%)
+[ RUN      ] static_tree.large_000
+  Distribution:       large
+  Entities:           100000
+  World coverage:     0.00%
+  Visible entities:   0
+  Rejected entities:  100000
+  Actual visibility:  0.00%
+  Tree nodes:         73
+  Leaf nodes:         64
+  Internal entities:  99775 (99.78%)
+  Avg. leaf occupancy: 3.52
+  Spatial depth:      2
+  Structural depth:   2
+  Tree payload:       394.81 KiB
+[       OK ] static_tree.large_000 (mean 0.033us, confidence interval +- 1.127537%)
+[ RUN      ] brute_force.large_000
+  Distribution:       large
+  Entities:           100000
+  World coverage:     0.00%
+  Visible entities:   0
+  Rejected entities:  100000
+  Actual visibility:  0.00%
+[       OK ] brute_force.large_000 (mean 158.903us, confidence interval +- 0.531219%)
+[ RUN      ] static_tree.mixed_100
+  Distribution:       mixed
+  Entities:           100000
+  World coverage:     100.00%
+  Visible entities:   100000
+  Rejected entities:  0
+  Actual visibility:  100.00%
+  Tree nodes:         26683
+  Leaf nodes:         23071
+  Internal entities:  29263 (29.26%)
+  Avg. leaf occupancy: 3.07
+  Spatial depth:      8
+  Structural depth:   5
+  Tree payload:       1478.62 KiB
+[       OK ] static_tree.mixed_100 (mean 222.927us, confidence interval +- 1.223607%)
+[ RUN      ] brute_force.mixed_100
+  Distribution:       mixed
+  Entities:           100000
+  World coverage:     100.00%
+  Visible entities:   100000
+  Rejected entities:  0
+  Actual visibility:  100.00%
+[       OK ] brute_force.mixed_100 (mean 1.271ms, confidence interval +- 0.402583%)
+[ RUN      ] static_tree.mixed_090
+  Distribution:       mixed
+  Entities:           100000
+  World coverage:     90.00%
+  Visible entities:   91128
+  Rejected entities:  8872
+  Actual visibility:  91.13%
+  Tree nodes:         26683
+  Leaf nodes:         23071
+  Internal entities:  29263 (29.26%)
+  Avg. leaf occupancy: 3.07
+  Spatial depth:      8
+  Structural depth:   5
+  Tree payload:       1478.62 KiB
+[       OK ] static_tree.mixed_090 (mean 289.032us, confidence interval +- 0.320555%)
+[ RUN      ] brute_force.mixed_090
+  Distribution:       mixed
+  Entities:           100000
+  World coverage:     90.00%
+  Visible entities:   91128
+  Rejected entities:  8872
+  Actual visibility:  91.13%
+[       OK ] brute_force.mixed_090 (mean 1.308ms, confidence interval +- 0.834927%)
+[ RUN      ] static_tree.mixed_050
+  Distribution:       mixed
+  Entities:           100000
+  World coverage:     50.00%
+  Visible entities:   51505
+  Rejected entities:  48495
+  Actual visibility:  51.51%
+  Tree nodes:         26683
+  Leaf nodes:         23071
+  Internal entities:  29263 (29.26%)
+  Avg. leaf occupancy: 3.07
+  Spatial depth:      8
+  Structural depth:   5
+  Tree payload:       1478.62 KiB
+[       OK ] static_tree.mixed_050 (mean 142.576us, confidence interval +- 0.525663%)
+[ RUN      ] brute_force.mixed_050
+  Distribution:       mixed
+  Entities:           100000
+  World coverage:     50.00%
+  Visible entities:   51505
+  Rejected entities:  48495
+  Actual visibility:  51.51%
+[       OK ] brute_force.mixed_050 (mean 1.339ms, confidence interval +- 0.659607%)
+[ RUN      ] static_tree.mixed_025
+  Distribution:       mixed
+  Entities:           100000
+  World coverage:     25.00%
+  Visible entities:   25773
+  Rejected entities:  74227
+  Actual visibility:  25.77%
+  Tree nodes:         26683
+  Leaf nodes:         23071
+  Internal entities:  29263 (29.26%)
+  Avg. leaf occupancy: 3.07
+  Spatial depth:      8
+  Structural depth:   5
+  Tree payload:       1478.62 KiB
+[       OK ] static_tree.mixed_025 (mean 93.429us, confidence interval +- 0.553723%)
+[ RUN      ] brute_force.mixed_025
+  Distribution:       mixed
+  Entities:           100000
+  World coverage:     25.00%
+  Visible entities:   25773
+  Rejected entities:  74227
+  Actual visibility:  25.77%
+[       OK ] brute_force.mixed_025 (mean 844.193us, confidence interval +- 0.282888%)
+[ RUN      ] static_tree.mixed_010
+  Distribution:       mixed
+  Entities:           100000
+  World coverage:     10.00%
+  Visible entities:   10345
+  Rejected entities:  89655
+  Actual visibility:  10.35%
+  Tree nodes:         26683
+  Leaf nodes:         23071
+  Internal entities:  29263 (29.26%)
+  Avg. leaf occupancy: 3.07
+  Spatial depth:      8
+  Structural depth:   5
+  Tree payload:       1478.62 KiB
+[       OK ] static_tree.mixed_010 (mean 95.895us, confidence interval +- 0.621755%)
+[ RUN      ] brute_force.mixed_010
+  Distribution:       mixed
+  Entities:           100000
+  World coverage:     10.00%
+  Visible entities:   10345
+  Rejected entities:  89655
+  Actual visibility:  10.35%
+[       OK ] brute_force.mixed_010 (mean 560.631us, confidence interval +- 0.483813%)
+[ RUN      ] static_tree.mixed_001
+  Distribution:       mixed
+  Entities:           100000
+  World coverage:     1.00%
+  Visible entities:   1053
+  Rejected entities:  98947
+  Actual visibility:  1.05%
+  Tree nodes:         26683
+  Leaf nodes:         23071
+  Internal entities:  29263 (29.26%)
+  Avg. leaf occupancy: 3.07
+  Spatial depth:      8
+  Structural depth:   5
+  Tree payload:       1478.62 KiB
+[       OK ] static_tree.mixed_001 (mean 48.531us, confidence interval +- 0.612898%)
+[ RUN      ] brute_force.mixed_001
+  Distribution:       mixed
+  Entities:           100000
+  World coverage:     1.00%
+  Visible entities:   1053
+  Rejected entities:  98947
+  Actual visibility:  1.05%
+[       OK ] brute_force.mixed_001 (mean 389.835us, confidence interval +- 0.640670%)
+[ RUN      ] static_tree.mixed_000
+  Distribution:       mixed
+  Entities:           100000
+  World coverage:     0.00%
+  Visible entities:   0
+  Rejected entities:  100000
+  Actual visibility:  0.00%
+  Tree nodes:         26683
+  Leaf nodes:         23071
+  Internal entities:  29263 (29.26%)
+  Avg. leaf occupancy: 3.07
+  Spatial depth:      8
+  Structural depth:   5
+  Tree payload:       1478.62 KiB
+[       OK ] static_tree.mixed_000 (mean 0.033us, confidence interval +- 0.305136%)
+[ RUN      ] brute_force.mixed_000
+  Distribution:       mixed
+  Entities:           100000
+  World coverage:     0.00%
+  Visible entities:   0
+  Rejected entities:  100000
+  Actual visibility:  0.00%
+[       OK ] brute_force.mixed_000 (mean 154.161us, confidence interval +- 0.416722%)
+[ RUN      ] static_tree.clustered_100
+  Distribution:       clustered
+  Entities:           100000
+  World coverage:     100.00%
+  Visible entities:   100000
+  Rejected entities:  0
+  Actual visibility:  100.00%
+  Tree nodes:         15196
+  Leaf nodes:         12893
+  Internal entities:  72627 (72.63%)
+  Avg. leaf occupancy: 2.12
+  Spatial depth:      8
+  Structural depth:   5
+  Tree payload:       934.62 KiB
+[       OK ] static_tree.clustered_100 (mean 120.435us, confidence interval +- 0.654887%)
+[ RUN      ] brute_force.clustered_100
+  Distribution:       clustered
+  Entities:           100000
+  World coverage:     100.00%
+  Visible entities:   100000
+  Rejected entities:  0
+  Actual visibility:  100.00%
+[       OK ] brute_force.clustered_100 (mean 1.268ms, confidence interval +- 1.312099%)
+[ RUN      ] static_tree.clustered_090
+  Distribution:       clustered
+  Entities:           100000
+  World coverage:     90.00%
+  Visible entities:   100000
+  Rejected entities:  0
+  Actual visibility:  100.00%
+  Tree nodes:         15196
+  Leaf nodes:         12893
+  Internal entities:  72627 (72.63%)
+  Avg. leaf occupancy: 2.12
+  Spatial depth:      8
+  Structural depth:   5
+  Tree payload:       934.62 KiB
+[       OK ] static_tree.clustered_090 (mean 119.265us, confidence interval +- 0.295060%)
+[ RUN      ] brute_force.clustered_090
+  Distribution:       clustered
+  Entities:           100000
+  World coverage:     90.00%
+  Visible entities:   100000
+  Rejected entities:  0
+  Actual visibility:  100.00%
+[       OK ] brute_force.clustered_090 (mean 1.239ms, confidence interval +- 0.402882%)
+[ RUN      ] static_tree.clustered_050
+  Distribution:       clustered
+  Entities:           100000
+  World coverage:     50.00%
+  Visible entities:   50145
+  Rejected entities:  49855
+  Actual visibility:  50.15%
+  Tree nodes:         15196
+  Leaf nodes:         12893
+  Internal entities:  72627 (72.63%)
+  Avg. leaf occupancy: 2.12
+  Spatial depth:      8
+  Structural depth:   5
+  Tree payload:       934.62 KiB
+[       OK ] static_tree.clustered_050 (mean 52.567us, confidence interval +- 1.502065%)
+[ RUN      ] brute_force.clustered_050
+  Distribution:       clustered
+  Entities:           100000
+  World coverage:     50.00%
+  Visible entities:   50145
+  Rejected entities:  49855
+  Actual visibility:  50.15%
+[       OK ] brute_force.clustered_050 (mean 1.288ms, confidence interval +- 0.280782%)
+[ RUN      ] static_tree.clustered_025
+  Distribution:       clustered
+  Entities:           100000
+  World coverage:     25.00%
+  Visible entities:   26136
+  Rejected entities:  73864
+  Actual visibility:  26.14%
+  Tree nodes:         15196
+  Leaf nodes:         12893
+  Internal entities:  72627 (72.63%)
+  Avg. leaf occupancy: 2.12
+  Spatial depth:      8
+  Structural depth:   5
+  Tree payload:       934.62 KiB
+[       OK ] static_tree.clustered_025 (mean 49.453us, confidence interval +- 0.725502%)
+[ RUN      ] brute_force.clustered_025
+  Distribution:       clustered
+  Entities:           100000
+  World coverage:     25.00%
+  Visible entities:   26136
+  Rejected entities:  73864
+  Actual visibility:  26.14%
+[       OK ] brute_force.clustered_025 (mean 868.718us, confidence interval +- 1.344871%)
+[ RUN      ] static_tree.clustered_010
+  Distribution:       clustered
+  Entities:           100000
+  World coverage:     10.00%
+  Visible entities:   0
+  Rejected entities:  100000
+  Actual visibility:  0.00%
+  Tree nodes:         15196
+  Leaf nodes:         12893
+  Internal entities:  72627 (72.63%)
+  Avg. leaf occupancy: 2.12
+  Spatial depth:      8
+  Structural depth:   5
+  Tree payload:       934.62 KiB
+[       OK ] static_tree.clustered_010 (mean 0.034us, confidence interval +- 1.210150%)
+[ RUN      ] brute_force.clustered_010
+  Distribution:       clustered
+  Entities:           100000
+  World coverage:     10.00%
+  Visible entities:   0
+  Rejected entities:  100000
+  Actual visibility:  0.00%
+[       OK ] brute_force.clustered_010 (mean 370.976us, confidence interval +- 0.305163%)
+[ RUN      ] static_tree.clustered_001
+  Distribution:       clustered
+  Entities:           100000
+  World coverage:     1.00%
+  Visible entities:   0
+  Rejected entities:  100000
+  Actual visibility:  0.00%
+  Tree nodes:         15196
+  Leaf nodes:         12893
+  Internal entities:  72627 (72.63%)
+  Avg. leaf occupancy: 2.12
+  Spatial depth:      8
+  Structural depth:   5
+  Tree payload:       934.62 KiB
+[       OK ] static_tree.clustered_001 (mean 0.035us, confidence interval +- 0.389176%)
+[ RUN      ] brute_force.clustered_001
+  Distribution:       clustered
+  Entities:           100000
+  World coverage:     1.00%
+  Visible entities:   0
+  Rejected entities:  100000
+  Actual visibility:  0.00%
+[       OK ] brute_force.clustered_001 (mean 374.150us, confidence interval +- 0.889084%)
+[ RUN      ] static_tree.clustered_000
+  Distribution:       clustered
+  Entities:           100000
+  World coverage:     0.00%
+  Visible entities:   0
+  Rejected entities:  100000
+  Actual visibility:  0.00%
+  Tree nodes:         15196
+  Leaf nodes:         12893
+  Internal entities:  72627 (72.63%)
+  Avg. leaf occupancy: 2.12
+  Spatial depth:      8
+  Structural depth:   5
+  Tree payload:       934.62 KiB
+[       OK ] static_tree.clustered_000 (mean 0.032us, confidence interval +- 0.514697%)
+[ RUN      ] brute_force.clustered_000
+  Distribution:       clustered
+  Entities:           100000
+  World coverage:     0.00%
+  Visible entities:   0
+  Rejected entities:  100000
+  Actual visibility:  0.00%
+[       OK ] brute_force.clustered_000 (mean 151.747us, confidence interval +- 0.409912%)
+[ RUN      ] static_tree.uniform_100
+  Distribution:       uniform
+  Entities:           100000
+  World coverage:     100.00%
+  Visible entities:   100000
+  Rejected entities:  0
+  Actual visibility:  100.00%
+  Tree nodes:         30833
+  Leaf nodes:         26687
+  Internal entities:  22551 (22.55%)
+  Avg. leaf occupancy: 2.90
+  Spatial depth:      8
+  Structural depth:   5
+  Tree payload:       1478.62 KiB
+[       OK ] static_tree.uniform_100 (mean 255.622us, confidence interval +- 0.759902%)
+[ RUN      ] brute_force.uniform_100
+  Distribution:       uniform
+  Entities:           100000
+  World coverage:     100.00%
+  Visible entities:   100000
+  Rejected entities:  0
+  Actual visibility:  100.00%
+[       OK ] brute_force.uniform_100 (mean 1.252ms, confidence interval +- 1.831956%)
+[ RUN      ] static_tree.uniform_090
+  Distribution:       uniform
+  Entities:           100000
+  World coverage:     90.00%
+  Visible entities:   90372
+  Rejected entities:  9628
+  Actual visibility:  90.37%
+  Tree nodes:         30833
+  Leaf nodes:         26687
+  Internal entities:  22551 (22.55%)
+  Avg. leaf occupancy: 2.90
+  Spatial depth:      8
+  Structural depth:   5
+  Tree payload:       1478.62 KiB
+[       OK ] static_tree.uniform_090 (mean 293.069us, confidence interval +- 0.443348%)
+[ RUN      ] brute_force.uniform_090
+  Distribution:       uniform
+  Entities:           100000
+  World coverage:     90.00%
+  Visible entities:   90372
+  Rejected entities:  9628
+  Actual visibility:  90.37%
+[       OK ] brute_force.uniform_090 (mean 1.257ms, confidence interval +- 0.504916%)
+[ RUN      ] static_tree.uniform_050
+  Distribution:       uniform
+  Entities:           100000
+  World coverage:     50.00%
+  Visible entities:   50311
+  Rejected entities:  49689
+  Actual visibility:  50.31%
+  Tree nodes:         30833
+  Leaf nodes:         26687
+  Internal entities:  22551 (22.55%)
+  Avg. leaf occupancy: 2.90
+  Spatial depth:      8
+  Structural depth:   5
+  Tree payload:       1478.62 KiB
+[       OK ] static_tree.uniform_050 (mean 127.681us, confidence interval +- 0.640265%)
+[ RUN      ] brute_force.uniform_050
+  Distribution:       uniform
+  Entities:           100000
+  World coverage:     50.00%
+  Visible entities:   50311
+  Rejected entities:  49689
+  Actual visibility:  50.31%
+[       OK ] brute_force.uniform_050 (mean 1.294ms, confidence interval +- 0.852176%)
+[ RUN      ] static_tree.uniform_025
+  Distribution:       uniform
+  Entities:           100000
+  World coverage:     25.00%
+  Visible entities:   25035
+  Rejected entities:  74965
+  Actual visibility:  25.04%
+  Tree nodes:         30833
+  Leaf nodes:         26687
+  Internal entities:  22551 (22.55%)
+  Avg. leaf occupancy: 2.90
+  Spatial depth:      8
+  Structural depth:   5
+  Tree payload:       1478.62 KiB
+[       OK ] static_tree.uniform_025 (mean 64.033us, confidence interval +- 0.343598%)
+[ RUN      ] brute_force.uniform_025
+  Distribution:       uniform
+  Entities:           100000
+  World coverage:     25.00%
+  Visible entities:   25035
+  Rejected entities:  74965
+  Actual visibility:  25.04%
+[       OK ] brute_force.uniform_025 (mean 844.086us, confidence interval +- 0.928039%)
+[ RUN      ] static_tree.uniform_010
+  Distribution:       uniform
+  Entities:           100000
+  World coverage:     10.00%
+  Visible entities:   9966
+  Rejected entities:  90034
+  Actual visibility:  9.97%
+  Tree nodes:         30833
+  Leaf nodes:         26687
+  Internal entities:  22551 (22.55%)
+  Avg. leaf occupancy: 2.90
+  Spatial depth:      8
+  Structural depth:   5
+  Tree payload:       1478.62 KiB
+[       OK ] static_tree.uniform_010 (mean 65.931us, confidence interval +- 1.220572%)
+[ RUN      ] brute_force.uniform_010
+  Distribution:       uniform
+  Entities:           100000
+  World coverage:     10.00%
+  Visible entities:   9966
+  Rejected entities:  90034
+  Actual visibility:  9.97%
+[       OK ] brute_force.uniform_010 (mean 552.066us, confidence interval +- 0.812676%)
+[ RUN      ] static_tree.uniform_001
+  Distribution:       uniform
+  Entities:           100000
+  World coverage:     1.00%
+  Visible entities:   1007
+  Rejected entities:  98993
+  Actual visibility:  1.01%
+  Tree nodes:         30833
+  Leaf nodes:         26687
+  Internal entities:  22551 (22.55%)
+  Avg. leaf occupancy: 2.90
+  Spatial depth:      8
+  Structural depth:   5
+  Tree payload:       1478.62 KiB
+[       OK ] static_tree.uniform_001 (mean 33.180us, confidence interval +- 0.579904%)
+[ RUN      ] brute_force.uniform_001
+  Distribution:       uniform
+  Entities:           100000
+  World coverage:     1.00%
+  Visible entities:   1007
+  Rejected entities:  98993
+  Actual visibility:  1.01%
+[       OK ] brute_force.uniform_001 (mean 388.117us, confidence interval +- 0.717783%)
+[ RUN      ] static_tree.uniform_000
+  Distribution:       uniform
+  Entities:           100000
+  World coverage:     0.00%
+  Visible entities:   0
+  Rejected entities:  100000
+  Actual visibility:  0.00%
+  Tree nodes:         30833
+  Leaf nodes:         26687
+  Internal entities:  22551 (22.55%)
+  Avg. leaf occupancy: 2.90
+  Spatial depth:      8
+  Structural depth:   5
+  Tree payload:       1478.62 KiB
+[       OK ] static_tree.uniform_000 (mean 0.033us, confidence interval +- 1.868504%)
+[ RUN      ] brute_force.uniform_000
+  Distribution:       uniform
+  Entities:           100000
+  World coverage:     0.00%
+  Visible entities:   0
+  Rejected entities:  100000
+  Actual visibility:  0.00%
+[       OK ] brute_force.uniform_000 (mean 152.894us, confidence interval +- 0.705993%)
+[ RUN      ] static_tree.points_100
+  Distribution:       points
+  Entities:           100000
+  World coverage:     100.00%
+  Visible entities:   100000
+  Rejected entities:  0
+  Actual visibility:  100.00%
+  Tree nodes:         34404
+  Leaf nodes:         29930
+  Internal entities:  0 (0.00%)
+  Avg. leaf occupancy: 3.34
+  Spatial depth:      8
+  Structural depth:   5
+  Tree payload:       2534.62 KiB
+[       OK ] static_tree.points_100 (mean 263.724us, confidence interval +- 0.334668%)
+[ RUN      ] brute_force.points_100
+  Distribution:       points
+  Entities:           100000
+  World coverage:     100.00%
+  Visible entities:   100000
+  Rejected entities:  0
+  Actual visibility:  100.00%
+[       OK ] brute_force.points_100 (mean 1.240ms, confidence interval +- 0.459901%)
+[ RUN      ] static_tree.points_090
+  Distribution:       points
+  Entities:           100000
+  World coverage:     90.00%
+  Visible entities:   90127
+  Rejected entities:  9873
+  Actual visibility:  90.13%
+  Tree nodes:         34404
+  Leaf nodes:         29930
+  Internal entities:  0 (0.00%)
+  Avg. leaf occupancy: 3.34
+  Spatial depth:      8
+  Structural depth:   5
+  Tree payload:       2534.62 KiB
+[       OK ] static_tree.points_090 (mean 271.900us, confidence interval +- 0.257322%)
+[ RUN      ] brute_force.points_090
+  Distribution:       points
+  Entities:           100000
+  World coverage:     90.00%
+  Visible entities:   90127
+  Rejected entities:  9873
+  Actual visibility:  90.13%
+[       OK ] brute_force.points_090 (mean 1.260ms, confidence interval +- 0.686546%)
+[ RUN      ] static_tree.points_050
+  Distribution:       points
+  Entities:           100000
+  World coverage:     50.00%
+  Visible entities:   50160
+  Rejected entities:  49840
+  Actual visibility:  50.16%
+  Tree nodes:         34404
+  Leaf nodes:         29930
+  Internal entities:  0 (0.00%)
+  Avg. leaf occupancy: 3.34
+  Spatial depth:      8
+  Structural depth:   5
+  Tree payload:       2534.62 KiB
+[       OK ] static_tree.points_050 (mean 128.573us, confidence interval +- 0.364630%)
+[ RUN      ] brute_force.points_050
+  Distribution:       points
+  Entities:           100000
+  World coverage:     50.00%
+  Visible entities:   50160
+  Rejected entities:  49840
+  Actual visibility:  50.16%
+[       OK ] brute_force.points_050 (mean 1.289ms, confidence interval +- 0.460461%)
+[ RUN      ] static_tree.points_025
+  Distribution:       points
+  Entities:           100000
+  World coverage:     25.00%
+  Visible entities:   24966
+  Rejected entities:  75034
+  Actual visibility:  24.97%
+  Tree nodes:         34404
+  Leaf nodes:         29930
+  Internal entities:  0 (0.00%)
+  Avg. leaf occupancy: 3.34
+  Spatial depth:      8
+  Structural depth:   5
+  Tree payload:       2534.62 KiB
+[       OK ] static_tree.points_025 (mean 59.494us, confidence interval +- 0.273335%)
+[ RUN      ] brute_force.points_025
+  Distribution:       points
+  Entities:           100000
+  World coverage:     25.00%
+  Visible entities:   24966
+  Rejected entities:  75034
+  Actual visibility:  24.97%
+[       OK ] brute_force.points_025 (mean 854.548us, confidence interval +- 0.987074%)
+[ RUN      ] static_tree.points_010
+  Distribution:       points
+  Entities:           100000
+  World coverage:     10.00%
+  Visible entities:   9942
+  Rejected entities:  90058
+  Actual visibility:  9.94%
+  Tree nodes:         34404
+  Leaf nodes:         29930
+  Internal entities:  0 (0.00%)
+  Avg. leaf occupancy: 3.34
+  Spatial depth:      8
+  Structural depth:   5
+  Tree payload:       2534.62 KiB
+[       OK ] static_tree.points_010 (mean 48.176us, confidence interval +- 0.486319%)
+[ RUN      ] brute_force.points_010
+  Distribution:       points
+  Entities:           100000
+  World coverage:     10.00%
+  Visible entities:   9942
+  Rejected entities:  90058
+  Actual visibility:  9.94%
+[       OK ] brute_force.points_010 (mean 559.745us, confidence interval +- 0.495135%)
+[ RUN      ] static_tree.points_001
+  Distribution:       points
+  Entities:           100000
+  World coverage:     1.00%
+  Visible entities:   1004
+  Rejected entities:  98996
+  Actual visibility:  1.00%
+  Tree nodes:         34404
+  Leaf nodes:         29930
+  Internal entities:  0 (0.00%)
+  Avg. leaf occupancy: 3.34
+  Spatial depth:      8
+  Structural depth:   5
+  Tree payload:       2534.62 KiB
+[       OK ] static_tree.points_001 (mean 24.831us, confidence interval +- 0.765989%)
+[ RUN      ] brute_force.points_001
+  Distribution:       points
+  Entities:           100000
+  World coverage:     1.00%
+  Visible entities:   1004
+  Rejected entities:  98996
+  Actual visibility:  1.00%
+[       OK ] brute_force.points_001 (mean 389.932us, confidence interval +- 0.283024%)
+[ RUN      ] static_tree.points_000
+  Distribution:       points
+  Entities:           100000
+  World coverage:     0.00%
+  Visible entities:   0
+  Rejected entities:  100000
+  Actual visibility:  0.00%
+  Tree nodes:         34404
+  Leaf nodes:         29930
+  Internal entities:  0 (0.00%)
+  Avg. leaf occupancy: 3.34
+  Spatial depth:      8
+  Structural depth:   5
+  Tree payload:       2534.62 KiB
+[       OK ] static_tree.points_000 (mean 0.032us, confidence interval +- 0.444430%)
+[ RUN      ] brute_force.points_000
+  Distribution:       points
+  Entities:           100000
+  World coverage:     0.00%
+  Visible entities:   0
+  Rejected entities:  100000
+  Actual visibility:  0.00%
+[       OK ] brute_force.points_000 (mean 155.140us, confidence interval +- 0.623673%)
+[==========] 84 benchmarks ran.
+[  PASSED  ] 84 benchmarks.

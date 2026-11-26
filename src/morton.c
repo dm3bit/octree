@@ -202,26 +202,90 @@ bool ot_morton_child_id(
     return true;
 }
 
-bool ot_morton_is_ancestor(
-    ot_node_key_t ancestor,
-    ot_node_key_t descendant)
+/* Lowest common containing location accumulator */
+
+bool ot_morton_ancestor_init(
+    ot_morton_ancestor_accumulator_t* accumulator,
+    ot_morton_location_t location)
 {
-    const ot_depth_t ancestor_depth =
-        ot_morton_key_depth(ancestor);
-
-    const ot_depth_t descendant_depth =
-        ot_morton_key_depth(descendant);
-
-    if (ancestor_depth == OT_INVALID_DEPTH ||
-        descendant_depth == OT_INVALID_DEPTH ||
-        ancestor_depth >= descendant_depth) {
+    if (!accumulator ||
+        location.depth > OT_MORTON_MAX_DEPTH ||
+        !code_fits_depth(
+            location.code,
+            OT_MORTON_MAX_DEPTH)) {
         return false;
     }
 
-    const unsigned int shift =
-        3u * (descendant_depth - ancestor_depth);
+    *accumulator = (ot_morton_ancestor_accumulator_t) {
+        .base = location.code,
+        .difference = UINT64_C(0),
+        .min_depth = location.depth
+    };
 
-    return (descendant >> shift) == ancestor;
+    return true;
+}
+
+bool ot_morton_ancestor_add(
+    ot_morton_ancestor_accumulator_t* accumulator,
+    ot_morton_location_t location)
+{
+    if (!accumulator ||
+        accumulator->min_depth > OT_MORTON_MAX_DEPTH ||
+        location.depth > OT_MORTON_MAX_DEPTH ||
+        !code_fits_depth(
+            location.code,
+            OT_MORTON_MAX_DEPTH)) {
+        return false;
+    }
+
+    accumulator->difference |=
+        accumulator->base ^ location.code;
+
+    if (location.depth < accumulator->min_depth) {
+        accumulator->min_depth = location.depth;
+    }
+
+    return true;
+}
+
+bool ot_morton_ancestor_location(
+    const ot_morton_ancestor_accumulator_t* accumulator,
+    ot_depth_t max_depth,
+    ot_morton_location_t* result)
+{
+    if (!accumulator ||
+        !result ||
+        max_depth > OT_MORTON_MAX_DEPTH ||
+        accumulator->min_depth > max_depth ||
+        !code_fits_depth(
+            accumulator->base,
+            max_depth) ||
+        !code_fits_depth(
+            accumulator->difference,
+            max_depth)) {
+        return false;
+    }
+
+    const unsigned int different_levels =
+        (bit_width(accumulator->difference) + 2u) / 3u;
+
+    const unsigned int spatial_depth =
+        max_depth - different_levels;
+
+    const ot_depth_t depth =
+        accumulator->min_depth < spatial_depth
+            ? accumulator->min_depth
+            : (ot_depth_t)spatial_depth;
+
+    const unsigned int shift =
+        3u * (max_depth - depth);
+
+    *result = (ot_morton_location_t) {
+        .code = (accumulator->base >> shift) << shift,
+        .depth = depth
+    };
+
+    return true;
 }
 
 ot_node_key_t ot_morton_common_ancestor(
@@ -252,6 +316,28 @@ ot_node_key_t ot_morton_common_ancestor(
         (bit_width(difference) + 2u) / 3u;
 
     return a >> (3u * levels);
+}
+
+bool ot_morton_is_ancestor(
+    ot_node_key_t ancestor,
+    ot_node_key_t descendant)
+{
+    const ot_depth_t ancestor_depth =
+        ot_morton_key_depth(ancestor);
+
+    const ot_depth_t descendant_depth =
+        ot_morton_key_depth(descendant);
+
+    if (ancestor_depth == OT_INVALID_DEPTH ||
+        descendant_depth == OT_INVALID_DEPTH ||
+        ancestor_depth >= descendant_depth) {
+        return false;
+    }
+
+    const unsigned int shift =
+        3u * (descendant_depth - ancestor_depth);
+
+    return (descendant >> shift) == ancestor;
 }
 
 /* Grid range operations */

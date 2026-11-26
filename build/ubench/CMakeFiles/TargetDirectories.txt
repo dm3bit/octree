@@ -1,0 +1,10 @@
+/home/dm3/dev/octree_c/build/ubench/CMakeFiles/octree.dir
+/home/dm3/dev/octree_c/build/ubench/CMakeFiles/edit_cache.dir
+/home/dm3/dev/octree_c/build/ubench/CMakeFiles/rebuild_cache.dir
+/home/dm3/dev/octree_c/build/ubench/benchmarks/CMakeFiles/octree_benchmark_common.dir
+/home/dm3/dev/octree_c/build/ubench/benchmarks/CMakeFiles/bench_smoke.dir
+/home/dm3/dev/octree_c/build/ubench/benchmarks/CMakeFiles/bench_static_tree_builder.dir
+/home/dm3/dev/octree_c/build/ubench/benchmarks/CMakeFiles/bench_frustum_culling.dir
+/home/dm3/dev/octree_c/build/ubench/benchmarks/CMakeFiles/bench_upstream.dir
+/home/dm3/dev/octree_c/build/ubench/benchmarks/CMakeFiles/edit_cache.dir
+/home/dm3/dev/octree_c/build/ubench/benchmarks/CMakeFiles/rebuild_cache.dir
