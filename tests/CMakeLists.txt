@@ -86,3 +86,28 @@ octree_add_test(test_partition test_partition.c)
 octree_add_test(test_static_tree test_static_tree.c)
 octree_add_test(test_static_tree_builder test_static_tree_builder.c)
 octree_add_test(test_static_tree_query test_static_tree_query.c)
+
+
+add_executable(test_subtree_acceptance
+    test_subtree_acceptance.c
+    ${PROJECT_SOURCE_DIR}/benchmarks/experimental/static_tree_query_baseline.c
+)
+
+target_include_directories(test_subtree_acceptance PRIVATE
+    ${PROJECT_SOURCE_DIR}/src
+    ${PROJECT_SOURCE_DIR}/benchmarks
+    ${PROJECT_SOURCE_DIR}/benchmarks/experimental
+)
+
+target_link_libraries(test_subtree_acceptance PRIVATE
+    octree
+)
+
+target_compile_features(test_subtree_acceptance PRIVATE
+    c_std_17
+)
+
+add_test(
+    NAME test_subtree_acceptance
+    COMMAND test_subtree_acceptance
+)

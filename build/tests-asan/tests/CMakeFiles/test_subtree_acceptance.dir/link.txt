@@ -1,0 +1,1 @@
+/usr/bin/cc -fsanitize=address,undefined -fno-omit-frame-pointer -g -fsanitize=address,undefined CMakeFiles/test_subtree_acceptance.dir/test_subtree_acceptance.c.o CMakeFiles/test_subtree_acceptance.dir/__/benchmarks/experimental/static_tree_query_baseline.c.o -o test_subtree_acceptance  ../liboctree.a -lm 

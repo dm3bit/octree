@@ -204,6 +204,7 @@ void ot_static_tree_destroy(
     free(tree->entity_segments);
     free(tree->node_depths);
     free(tree->node_bounds);
+    free(tree->subtree_entity_counts);
 
     free(tree->child_segment_begins);
 
@@ -234,7 +235,10 @@ bool ot_static_tree_reserve_nodes(
             sizeof(ot_depth_t)) ||
         !allocation_fits(
             capacity,
-            sizeof(ot_aabb_t))) {
+            sizeof(ot_aabb_t)) ||
+        !allocation_fits(
+            capacity,
+            sizeof(uint32_t))) {
         return false;
     }
 
@@ -260,6 +264,17 @@ bool ot_static_tree_reserve_nodes(
     );
 
     if (!node_bounds) {
+        free(node_depths);
+        free(entity_segments);
+        return false;
+    }
+
+    uint32_t* subtree_entity_counts = malloc(
+        capacity * sizeof(*subtree_entity_counts)
+    );
+
+    if (!subtree_entity_counts) {
+        free(node_bounds);
         free(node_depths);
         free(entity_segments);
         return false;
@@ -291,6 +306,12 @@ bool ot_static_tree_reserve_nodes(
             tree->node_count *
                 sizeof(*node_bounds)
         );
+
+        memcpy(
+            subtree_entity_counts,
+            tree->subtree_entity_counts,
+            tree->node_count * sizeof(*subtree_entity_counts)
+        );
     }
 
     /*
@@ -301,10 +322,12 @@ bool ot_static_tree_reserve_nodes(
     free(tree->entity_segments);
     free(tree->node_depths);
     free(tree->node_bounds);
+    free(tree->subtree_entity_counts);
 
     tree->entity_segments = entity_segments;
     tree->node_depths = node_depths;
     tree->node_bounds = node_bounds;
+    tree->subtree_entity_counts = subtree_entity_counts;
 
     tree->node_capacity = capacity;
 
@@ -318,6 +341,7 @@ ot_node_id_t ot_static_tree_append_node(
     ot_depth_t depth,
     uint32_t entity_begin,
     uint32_t entity_count,
+    uint32_t subtree_entity_count,
     uint32_t child_count)
 {
     if (!tree ||
@@ -331,13 +355,17 @@ ot_node_id_t ot_static_tree_append_node(
     }
 
     /*
-     * Validate the entity segment.
+     * Validate the direct segment and complete subtree range.
      * Use subtraction to avoid overflow in begin + count.
      */
 
     if ((size_t)entity_begin > tree->entity_count ||
-        (size_t)entity_count >
-            tree->entity_count - (size_t)entity_begin) {
+        (size_t)subtree_entity_count >
+            tree->entity_count - (size_t)entity_begin ||
+        entity_count > subtree_entity_count ||
+        subtree_entity_count == 0u ||
+        (child_count == 0u && entity_count != subtree_entity_count) ||
+        child_count > subtree_entity_count - entity_count) {
         return OT_NODE_ID_INVALID;
     }
 
@@ -380,7 +408,8 @@ ot_node_id_t ot_static_tree_append_node(
 
     if (node_id == OT_NODE_ID_ROOT) {
 
-        if (depth != 0u) {
+        if (depth != 0u || entity_begin != 0u ||
+            (size_t)subtree_entity_count != tree->entity_count) {
             return OT_NODE_ID_INVALID;
         }
 
@@ -458,6 +487,7 @@ ot_node_id_t ot_static_tree_append_node(
         };
 
     tree->node_depths[node_id] = depth;
+    tree->subtree_entity_counts[node_id] = subtree_entity_count;
 
     /*
      * MBR geometry will be calculated after the

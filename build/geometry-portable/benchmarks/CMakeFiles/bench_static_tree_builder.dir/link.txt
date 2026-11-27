@@ -1,0 +1,1 @@
+/usr/bin/cc -O3 -DNDEBUG CMakeFiles/bench_static_tree_builder.dir/bench_static_tree_builder.c.o -o bench_static_tree_builder  liboctree_benchmark_common.a ../liboctree.a -lm 

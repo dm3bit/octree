@@ -1,0 +1,316 @@
+[  4%] Building C object CMakeFiles/octree.dir/src/partition.c.o
+[  8%] Building C object CMakeFiles/octree.dir/src/morton.c.o
+[ 12%] Building C object CMakeFiles/octree.dir/src/static_tree_builder.c.o
+[ 16%] Building C object CMakeFiles/octree.dir/src/geometry.c.o
+[ 20%] Building C object CMakeFiles/octree.dir/src/octree.c.o
+[ 24%] Building C object CMakeFiles/octree.dir/src/static_tree_query.c.o
+[ 28%] Building C object CMakeFiles/octree.dir/src/grid.c.o
+[ 32%] Building C object CMakeFiles/octree.dir/src/morton_grid.c.o
+[ 36%] Building C object CMakeFiles/octree.dir/src/static_tree.c.o
+[ 40%] Linking C static library liboctree.a
+[ 40%] Built target octree
+[ 44%] Building C object benchmarks/CMakeFiles/octree_geometry_experimental.dir/experimental/geometry_batch_aosoa.c.o
+[ 48%] Building C object benchmarks/CMakeFiles/octree_geometry_experimental.dir/experimental/geometry_batch.c.o
+[ 52%] Building C object benchmarks/CMakeFiles/octree_benchmark_common.dir/benchmark_common.c.o
+[ 56%] Building C object benchmarks/CMakeFiles/octree_geometry_experimental.dir/experimental/geometry_batch_indexed.c.o
+[ 60%] Building C object benchmarks/CMakeFiles/octree_geometry_experimental.dir/experimental/geometry_batch_selection.c.o
+[ 64%] Building C object benchmarks/CMakeFiles/octree_geometry_experimental.dir/experimental/geometry_batch_prepared.c.o
+[ 68%] Building C object benchmarks/CMakeFiles/octree_geometry_experimental.dir/experimental/geometry_batch_frustum.c.o
+[ 72%] Building C object benchmarks/CMakeFiles/octree_geometry_experimental.dir/experimental/geometry_compaction.c.o
+[ 80%] Building C object benchmarks/CMakeFiles/octree_geometry_experimental.dir/experimental/static_tree_query_prepared.c.o
+[ 80%] Building C object benchmarks/CMakeFiles/octree_geometry_experimental.dir/experimental/geometry_pipeline.c.o
+[ 84%] Building C object benchmarks/CMakeFiles/octree_geometry_experimental.dir/experimental/static_tree_query_hybrid.c.o
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch.c:38:27: missed: couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch.c:41:13: missed: statement clobbers memory: _3 = ot_aabb_frustum_intersects_masked (_2, &frustum, tolerance_16(D), 1);
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch.c:34:24: missed: not vectorized: more than one data ref in stmt: frustum.planes[0] = *plane_12(D);
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch.c:41:13: missed: statement clobbers memory: _3 = ot_aabb_frustum_intersects_masked (_2, &frustum, tolerance_16(D), 1);
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_selection.c:186:49: missed: couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_selection.c:186:49: missed: not vectorized: control flow in loop.
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch.c:88:27: missed: couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch.c:92:37: missed: not vectorized: no vectype for stmt: _116 = *_115.min.v[0];
+ scalar_type: const ot_scalar_t
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_prepared.c:24:12: missed: couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_prepared.c:35:43: missed: not vectorized: no vectype for stmt: _3 = MEM <const struct ot_frustum_t> [(const struct ot_plane_t *)frustum_20(D)].planes[i_31].normal.v[0];
+ scalar_type: const ot_scalar_t
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch.c:88:27: missed: couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch.c:92:37: missed: not vectorized: no vectype for stmt: _13 = *_15.min.v[0];
+ scalar_type: const ot_scalar_t
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch.c:88:27: missed: couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch.c:88:27: missed: not vectorized: control flow in loop.
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch.c:88:27: missed: couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch.c:88:27: missed: not vectorized: control flow in loop.
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_aosoa.c:221:1: missed: couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_aosoa.c:221:1: missed: not vectorized: control flow in loop.
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_prepared.c:33:22: optimized: basic block part vectorized using 32 byte vectors
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_prepared.c:33:22: optimized: basic block part vectorized using 32 byte vectors
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_prepared.c:33:22: optimized: basic block part vectorized using 32 byte vectors
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_prepared.c:33:22: optimized: basic block part vectorized using 32 byte vectors
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_prepared.c:33:22: optimized: basic block part vectorized using 32 byte vectors
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_prepared.c:33:22: optimized: basic block part vectorized using 32 byte vectors
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_aosoa.c:221:1: missed: couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_aosoa.c:221:1: missed: not vectorized: no vectype for stmt: _4 = *box_26.min.v[0];
+ scalar_type: const ot_scalar_t
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_pipeline.c:13:27: missed: couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_pipeline.c:13:27: missed: not vectorized: control flow in loop.
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_pipeline.c:14:13: missed: statement clobbers memory: _9 = ot_aabb_frustum_intersects_masked (_8, frustum_25(D), tolerance_26(D), _41);
+/usr/include/x86_64-linux-gnu/bits/string_fortified.h:29:10: missed: statement clobbers memory: __builtin_memcpy (out_29(D), ids_23(D), _1);
+/home/dm3/dev/octree_c/benchmarks/experimental/static_tree_query_pipeline.inc:164:24: missed: couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/static_tree_query_pipeline.inc:164:24: missed: not vectorized: control flow in loop.
+/home/dm3/dev/octree_c/benchmarks/experimental/static_tree_query_pipeline.inc:269:20: missed: couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/static_tree_query_pipeline.inc:45:6: missed: not vectorized: relevant phi not supported: child_152 = PHI <child_119(45), children$begin_35(37)>
+/home/dm3/dev/octree_c/benchmarks/experimental/static_tree_query_pipeline.inc:34:14: missed: couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/static_tree_query_pipeline.inc:34:14: missed: not vectorized: control flow in loop.
+/home/dm3/dev/octree_c/benchmarks/experimental/static_tree_query_pipeline.inc:34:14: missed: statement clobbers memory: _138 = ot_plane_is_normalized (_137, 9.999999974752427078783512115478515625e-7);
+/home/dm3/dev/octree_c/benchmarks/experimental/static_tree_query_pipeline.inc:138:5: missed: statement clobbers memory: ot_frustum_prepare (frustum_85(D), tolerance_87(D), &prepared);
+/home/dm3/dev/octree_c/benchmarks/experimental/static_tree_query_pipeline.inc:183:13: missed: statement clobbers memory: relation_105 = ot_aabb_frustum_relation_masked (_39, frustum_85(D), tolerance_87(D), &mask);
+/home/dm3/dev/octree_c/benchmarks/experimental/static_tree_query_pipeline.inc:227:26: missed: statement clobbers memory: _108 = ot_pipeline_prepared (entity_bounds_90(D), ids_106, _61, &prepared, _159, _12);
+/home/dm3/dev/octree_c/benchmarks/experimental/static_tree_query_pipeline.inc:221:26: missed: statement clobbers memory: _111 = ot_pipeline_trimmed8 (entity_bounds_90(D), ids_106, _61, &prepared, _159, &coordinates, &visibility, 256, _12);
+/home/dm3/dev/octree_c/benchmarks/experimental/static_tree_query_pipeline.inc:239:13: missed: statement clobbers memory: children = ot_static_tree_node_children (tree_84(D), entry$node_id_69);
+/usr/include/x86_64-linux-gnu/bits/string_fortified.h:29:10: missed: statement clobbers memory: __builtin_memcpy (_54, _52, _49);
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_indexed.c:69:27: missed: couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_indexed.c:70:25: missed: statement clobbers memory: _8 = ot_aabb_frustum_intersects_masked (_7, frustum_19(D), tolerance_20(D), _34);
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_indexed.c:70:25: missed: statement clobbers memory: _8 = ot_aabb_frustum_intersects_masked (_7, frustum_19(D), tolerance_20(D), _34);
+/usr/include/x86_64-linux-gnu/bits/string_fortified.h:59:10: missed: statement clobbers memory: __builtin_memset (visibility_22(D), 1, count_14(D));
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_compaction.c:9:27: missed: couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_compaction.c:4:8: missed: not vectorized: unsupported use in stmt.
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_selection.c:272:27: missed: couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_selection.c:272:27: missed: not vectorized: control flow in loop.
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_selection.c:186:49: missed: couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_selection.c:186:49: missed: not vectorized: control flow in loop.
+/usr/include/x86_64-linux-gnu/bits/string_fortified.h:59:10: missed: statement clobbers memory: __builtin_memset (visibility_14(D), 1, count_8(D));
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_prepared.c:107:19: missed: couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_prepared.c:107:19: missed: not vectorized: control flow in loop.
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_pipeline.c:28:27: missed: couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_pipeline.c:28:27: missed: not vectorized: control flow in loop.
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_pipeline.c:29:13: missed: statement clobbers memory: _9 = ot_aabb_frustum_intersects_prepared (_8, prepared_25(D), _40);
+/usr/include/x86_64-linux-gnu/bits/string_fortified.h:29:10: missed: statement clobbers memory: __builtin_memcpy (out_28(D), ids_23(D), _1);
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch.c:170:27: optimized: loop vectorized using 32 byte vectors
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch.c:170:27: optimized: loop vectorized using 16 byte vectors
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_compaction.c:20:27: missed: couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_compaction.c:22:17: missed: not vectorized: unsupported use in stmt.
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_aosoa.c:222:1: missed: couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_aosoa.c:222:1: missed: not vectorized: control flow in loop.
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_aosoa.c:222:1: missed: couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_aosoa.c:222:1: missed: not vectorized: no vectype for stmt: _4 = *box_26.min.v[0];
+ scalar_type: const ot_scalar_t
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_frustum.c:133:27: missed: couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_frustum.c:136:13: missed: statement clobbers memory: _4 = ot_aabb_frustum_intersects_masked (_3, frustum_14(D), tolerance_15(D), _20);
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_frustum.c:136:13: missed: statement clobbers memory: _4 = ot_aabb_frustum_intersects_masked (_3, frustum_14(D), tolerance_15(D), _20);
+/usr/include/x86_64-linux-gnu/bits/string_fortified.h:59:10: missed: statement clobbers memory: __builtin_memset (visibility_17(D), 1, count_10(D));
+/home/dm3/dev/octree_c/benchmarks/experimental/static_tree_query_pipeline.inc:164:24: missed: couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/static_tree_query_pipeline.inc:164:24: missed: not vectorized: control flow in loop.
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_prepared.c:191:27: missed: couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_prepared.c:191:27: missed: not vectorized: control flow in loop.
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_prepared.c:107:19: missed: couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_prepared.c:107:19: missed: not vectorized: control flow in loop.
+/usr/include/x86_64-linux-gnu/bits/string_fortified.h:59:10: missed: statement clobbers memory: __builtin_memset (visibility_15(D), 1, count_10(D));
+/home/dm3/dev/octree_c/benchmarks/experimental/static_tree_query_pipeline.inc:269:20: missed: couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/static_tree_query_pipeline.inc:45:6: missed: not vectorized: relevant phi not supported: child_142 = PHI <child_109(42), children$begin_32(34)>
+/home/dm3/dev/octree_c/benchmarks/experimental/static_tree_query_pipeline.inc:34:14: missed: couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/static_tree_query_pipeline.inc:34:14: missed: not vectorized: control flow in loop.
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_indexed.c:98:27: missed: couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_indexed.c:98:27: missed: not vectorized: control flow in loop.
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_indexed.c:24:19: missed: couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_indexed.c:24:19: missed: not vectorized: control flow in loop.
+/home/dm3/dev/octree_c/benchmarks/experimental/static_tree_query_pipeline.inc:34:14: missed: statement clobbers memory: _126 = ot_plane_is_normalized (_125, 9.999999974752427078783512115478515625e-7);
+/home/dm3/dev/octree_c/benchmarks/experimental/static_tree_query_pipeline.inc:138:5: missed: statement clobbers memory: ot_frustum_prepare (frustum_78(D), tolerance_80(D), &prepared);
+/home/dm3/dev/octree_c/benchmarks/experimental/static_tree_query_pipeline.inc:183:13: missed: statement clobbers memory: relation_98 = ot_aabb_frustum_relation_masked (_36, frustum_78(D), tolerance_80(D), &mask);
+/home/dm3/dev/octree_c/benchmarks/experimental/static_tree_query_pipeline.inc:227:26: missed: statement clobbers memory: _101 = ot_pipeline_prepared (entity_bounds_83(D), ids_99, _61, &prepared, _60, _59);
+/home/dm3/dev/octree_c/benchmarks/experimental/static_tree_query_pipeline.inc:239:13: missed: statement clobbers memory: children = ot_static_tree_node_children (tree_77(D), entry$node_id_63);
+/usr/include/x86_64-linux-gnu/bits/string_fortified.h:29:10: missed: statement clobbers memory: __builtin_memcpy (_51, _49, _46);
+/usr/include/x86_64-linux-gnu/bits/string_fortified.h:59:10: missed: statement clobbers memory: __builtin_memset (visibility_20(D), 1, count_14(D));
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_pipeline.c:57:1: missed: couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_pipeline.c:57:1: missed: not vectorized: number of iterations cannot be computed.
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_pipeline.c:57:1: missed: statement clobbers memory: view = ot_aabb_pack_indexed_soa (bounds_19(D), _4, n_17, storage_20(D)); [return slot optimization]
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_pipeline.c:57:1: missed: statement clobbers memory: ot_aabb_frustum_test_batch_soa_prepared (&view, n_17, prepared_22(D), _33, visibility_23(D));
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_pipeline.c:57:1: missed: statement clobbers memory: _27 = ot_compact_branching (_4, visibility_23(D), n_17, _7);
+/usr/include/x86_64-linux-gnu/bits/string_fortified.h:29:10: missed: statement clobbers memory: __builtin_memcpy (out_25(D), ids_18(D), _1);
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_compaction.c:45:14: missed: couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_compaction.c:27:8: missed: not vectorized: unsupported use in stmt.
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_compaction.c:32:22: missed: couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_compaction.c:32:22: missed: not vectorized: control flow in loop.
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_prepared.c:329:17: missed: couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_prepared.c:329:17: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_frustum.c:221:27: missed: couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_frustum.c:221:27: missed: not vectorized: control flow in loop.
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_frustum.c:157:27: missed: couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_frustum.c:157:27: missed: not vectorized: control flow in loop.
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_frustum.c:61:12: missed: couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_frustum.c:61:12: missed: not vectorized: control flow in loop.
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_prepared.c:224:27: optimized: loop vectorized using 32 byte vectors
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_indexed.c:118:27: missed: couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_indexed.c:119:19: missed: /home/dm3/dev/octree_c/benchmarks/experimental/geometry_pipeline.c:58:1: not vectorized: more than one data ref in stmt: missed: *_8 = *_6;
+couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_pipeline.c:58:1: missed: not vectorized: number of iterations cannot be computed.
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_pipeline.c:58:1: missed: statement clobbers memory: view = ot_aabb_pack_indexed_soa (bounds_19(D), _4, n_17, storage_20(D)); [return slot optimization]
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_pipeline.c:58:1: missed: statement clobbers memory: ot_aabb_frustum_test_batch_soa_prepared (&view, n_17, prepared_22(D), _33, visibility_23(D));
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_pipeline.c:58:1: missed: statement clobbers memory: _27 = ot_compact_block8 (_4, visibility_23(D), n_17, _7);
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_indexed.c:119:19: /usr/include/x86_64-linux-gnu/bits/string_fortified.h:29:10: missed: /home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_prepared.c:224:27: missed: not vectorized: more than one data ref in stmt: optimized: *_8 = *_6;
+loop vectorized using 16 byte vectors
+statement clobbers memory: __builtin_memcpy (out_25(D), ids_18(D), _1);
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_selection.c:457:27: missed: couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_selection.c:457:27: missed: not vectorized: control flow in loop.
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_selection.c:354:27: optimized: loop vectorized using 32 byte vectors
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_prepared.c:259:27: optimized: loop vectorized using 32 byte vectors
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_selection.c:354:27: optimized: loop vectorized using 16 byte vectors
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_prepared.c:259:27: optimized: /home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_frustum.c:91:12: loop vectorized using 16 byte vectors
+missed: not vectorized: more than one data ref in stmt: prepared = prepared;
+/usr/include/x86_64-linux-gnu/bits/string_fortified.h:59:10: missed: statement clobbers memory: __builtin_memset (visibility_25(D), 1, count_14(D));
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_selection.c:313:27: optimized: loop vectorized using 32 byte vectors
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_selection.c:313:27: optimized: loop vectorized using 16 byte vectors
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_aosoa.c:223:1: missed: couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_aosoa.c:223:1: missed: not vectorized: control flow in loop.
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_aosoa.c:223:1: missed: couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_aosoa.c:223:1: missed: not vectorized: no vectype for stmt: _4 = *box_26.min.v[0];
+ scalar_type: const ot_scalar_t
+/usr/include/x86_64-linux-gnu/bits/string_fortified.h:59:10: missed: statement clobbers memory: __builtin_memset (visibility_31(D), 1, count_17(D));
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_indexed.c:144:27: missed: couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_indexed.c:146:30: missed: not vectorized: no vectype for stmt: _23 = *box_21.min.v[0];
+ scalar_type: const ot_scalar_t
+/usr/include/x86_64-linux-gnu/bits/string_fortified.h:59:10: missed: statement clobbers memory: __builtin_memset (visibility_34(D), 1, count_21(D));
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_frustum.c:77:22: optimized: basic block part vectorized using 32 byte vectors
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_frustum.c:77:22: optimized: basic block part vectorized using 32 byte vectors
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_frustum.c:77:22: optimized: basic block part vectorized using 32 byte vectors
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_frustum.c:77:22: optimized: basic block part vectorized using 32 byte vectors
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_frustum.c:77:22: optimized: basic block part vectorized using 32 byte vectors
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_pipeline.c:59:1: missed: couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_pipeline.c:59:1: missed: not vectorized: number of iterations cannot be computed.
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_pipeline.c:59:1: missed: statement clobbers memory: view = ot_aabb_pack_indexed_soa (bounds_19(D), _4, n_17, storage_20(D)); [return slot optimization]
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_pipeline.c:59:1: missed: statement clobbers memory: ot_aabb_frustum_test_batch_soa_prepared (&view, n_17, prepared_22(D), _33, visibility_23(D));
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_pipeline.c:59:1: missed: statement clobbers memory: _27 = ot_compact_scratch (_4, visibility_23(D), n_17, _7);
+/usr/include/x86_64-linux-gnu/bits/string_fortified.h:29:10: missed: /home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_frustum.c:77:22: statement clobbers memory: optimized: __builtin_memcpy (out_25(D), ids_18(D), _1);
+basic block part vectorized using 32 byte vectors
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_indexed.c:154:12: missed: not vectorized: vectorization is not profitable.
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_indexed.c:154:12: optimized: basic block part vectorized using 32 byte vectors
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_compaction.c:57:27: missed: couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_compaction.c:57:27: missed: not vectorized: control flow in loop.
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_compaction.c:20:27: missed: couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_compaction.c:22:17: missed: not vectorized: unsupported use in stmt.
+/usr/include/x86_64-linux-gnu/bits/string_fortified.h:29:10: missed: statement clobbers memory: __builtin_memcpy (_4, &scratch, _2);
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_indexed.c:172:12: optimized: basic block part vectorized using 32 byte vectors
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_indexed.c:172:12: optimized: basic block part vectorized using 32 byte vectors
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_pipeline.c:60:1: missed: couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_pipeline.c:60:1: missed: not vectorized: number of iterations cannot be computed.
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_pipeline.c:60:1: missed: statement clobbers memory: view = ot_aabb_pack_indexed_soa (bounds_19(D), _4, n_17, storage_20(D)); [return slot optimization]
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_pipeline.c:60:1: missed: statement clobbers memory: ot_aabb_frustum_test_batch_soa_prepared (&view, n_17, prepared_22(D), _33, visibility_23(D));
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_pipeline.c:60:1: missed: statement clobbers memory: _27 = ot_compact_branchless_trimmed8 (_4, visibility_23(D), n_17, _7);
+/usr/include/x86_64-linux-gnu/bits/string_fortified.h:29:10: missed: statement clobbers memory: __builtin_memcpy (out_25(D), ids_18(D), _1);
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_indexed.c:210:19: missed: couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_indexed.c:210:19: missed: not vectorized: control flow in loop.
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_indexed.c:144:27: missed: couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_indexed.c:146:30: missed: not vectorized: no vectype for stmt: _41 = *box_39.min.v[0];
+ scalar_type: const ot_scalar_t
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_compaction.c:20:27: missed: couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_compaction.c:22:17: missed: not vectorized: unsupported use in stmt.
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_compaction.c:69:24: missed: couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_compaction.c:69:24: missed: not vectorized: control flow in loop.
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_indexed.c:218:9: missed: statement clobbers memory: ot_aabb_frustum_test_batch_soa_prepared (&view, lanes_13, prepared_18(D), _79, _3);
+/usr/include/x86_64-linux-gnu/bits/string_fortified.h:59:10: missed: statement clobbers memory: __builtin_memset (visibility_17(D), 1, count_8(D));
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_indexed.c:154:12: missed: not vectorized: vectorization is not profitable.
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_indexed.c:154:12: optimized: basic block part vectorized using 32 byte vectors
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_pipeline.c:61:1: missed: couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_pipeline.c:61:1: missed: not vectorized: number of iterations cannot be computed.
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_pipeline.c:61:1: missed: statement clobbers memory: view = ot_aabb_pack_indexed_soa (bounds_19(D), _4, n_17, storage_20(D)); [return slot optimization]
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_pipeline.c:61:1: missed: statement clobbers memory: ot_aabb_frustum_test_batch_soa_prepared (&view, n_17, prepared_22(D), _33, visibility_23(D));
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_pipeline.c:61:1: missed: statement clobbers memory: _27 = ot_compact_block8_branchless (_4, visibility_23(D), n_17, _7);
+/usr/include/x86_64-linux-gnu/bits/string_fortified.h:29:10: missed: statement clobbers memory: __builtin_memcpy (out_25(D), ids_18(D), _1);
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_compaction.c:20:27: missed: couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_compaction.c:22:17: missed: not vectorized: unsupported use in stmt.
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_compaction.c:69:24: missed: couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_compaction.c:69:24: missed: not vectorized: control flow in loop.
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_compaction.c:77:18: missed: couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_compaction.c:77:18: missed: not vectorized: control flow in loop.
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_compaction.c:122:14: missed: couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_compaction.c:124:17: missed: not vectorized: unsupported use in stmt.
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_compaction.c:108:22: missed: couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_compaction.c:108:22: missed: not vectorized: control flow in loop.
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_compaction.c:69:24: missed: couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_compaction.c:69:24: missed: not vectorized: control flow in loop.
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_compaction.c:77:18: missed: couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_compaction.c:77:18: missed: not vectorized: control flow in loop.
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_aosoa.c:224:1: missed: couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_aosoa.c:224:1: missed: not vectorized: control flow in loop.
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_aosoa.c:224:1: missed: couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_aosoa.c:224:1: missed: not vectorized: no vectype for stmt: _4 = *box_26.min.v[0];
+ scalar_type: const ot_scalar_t
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_frustum.c:385:12: missed: couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_frustum.c:385:12: missed: not vectorized: control flow in loop.
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_frustum.c:314:27: optimized: loop vectorized using 32 byte vectors
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_frustum.c:314:27: optimized: loop vectorized using 16 byte vectors
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_frustum.c:273:27: optimized: loop vectorized using 32 byte vectors
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_aosoa.c:226:1: missed: couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_aosoa.c:226:1: missed: not vectorized: no vectype for stmt: _120 = *_119;
+ scalar_type: const ot_scalar_t
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_aosoa.c:226:1: missed: couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_aosoa.c:226:1: missed: not vectorized: no vectype for stmt: _378 = MEM[(const ot_scalar_t *)_380];
+ scalar_type: const ot_scalar_t
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_frustum.c:273:27: optimized: loop vectorized using 16 byte vectors
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_aosoa.c:226:1: missed: couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_aosoa.c:226:1: missed: not vectorized: no vectype for stmt: _141 = MEM[(const ot_scalar_t *)_4 + 48B];
+ scalar_type: const ot_scalar_t
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_frustum.c:61:12: missed: couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_frustum.c:61:12: missed: not vectorized: control flow in loop.
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_frustum.c:91:12: missed: not vectorized: more than one data ref in stmt: prepared = prepared;
+/usr/include/x86_64-linux-gnu/bits/string_fortified.h:59:10: missed: statement clobbers memory: __builtin_memset (visibility_11(D), 1, count_4(D));
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_aosoa.c:226:1: optimized: basic block part vectorized using 8 byte vectors
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_aosoa.c:226:1: optimized: basic block part vectorized using 8 byte vectors
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_frustum.c:77:22: optimized: basic block part vectorized using 32 byte vectors
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_frustum.c:77:22: optimized: basic block part vectorized using 32 byte vectors
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_frustum.c:77:22: optimized: basic block part vectorized using 32 byte vectors
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_frustum.c:77:22: optimized: basic block part vectorized using 32 byte vectors
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_frustum.c:77:22: optimized: basic block part vectorized using 32 byte vectors
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_frustum.c:77:22: optimized: basic block part vectorized using 32 byte vectors
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_aosoa.c:227:1: missed: couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_aosoa.c:227:1: missed: not vectorized: no vectype for stmt: _120 = *_119;
+ scalar_type: const ot_scalar_t
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_aosoa.c:227:1: missed: couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_aosoa.c:227:1: missed: not vectorized: no vectype for stmt: _622 = MEM[(const ot_scalar_t *)_624];
+ scalar_type: const ot_scalar_t
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_aosoa.c:227:1: missed: couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_aosoa.c:227:1: missed: not vectorized: no vectype for stmt: _141 = MEM[(const ot_scalar_t *)_4 + 96B];
+ scalar_type: const ot_scalar_t
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_aosoa.c:227:1: optimized: basic block part vectorized using 8 byte vectors
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_aosoa.c:227:1: optimized: basic block part vectorized using 8 byte vectors
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_aosoa.c:228:1: missed: couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_aosoa.c:228:1: missed: not vectorized: no vectype for stmt: _120 = *_119;
+ scalar_type: const ot_scalar_t
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_aosoa.c:228:1: missed: couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_aosoa.c:228:1: missed: not vectorized: no vectype for stmt: _1110 = MEM[(const ot_scalar_t *)_1112];
+ scalar_type: const ot_scalar_t
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_aosoa.c:228:1: missed: couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_aosoa.c:228:1: missed: not vectorized: no vectype for stmt: _141 = MEM[(const ot_scalar_t *)_4 + 192B];
+ scalar_type: const ot_scalar_t
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_aosoa.c:228:1: missed: not vectorized: vectorization is not profitable.
+[ 88%] Linking C static library liboctree_benchmark_common.a
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_aosoa.c:228:1: optimized: basic block part vectorized using 8 byte vectors
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_aosoa.c:228:1: optimized: basic block part vectorized using 8 byte vectors
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_frustum.c:385:12: missed: couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_frustum.c:385:12: missed: not vectorized: control flow in loop.
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_frustum.c:314:27: optimized: loop vectorized using 16 byte vectors
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_frustum.c:273:27: optimized: loop vectorized using 16 byte vectors
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_frustum.c:564:12: missed: couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_frustum.c:564:12: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_frustum.c:385:12: missed: couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_frustum.c:385:12: missed: not vectorized: control flow in loop.
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_frustum.c:314:27: optimized: loop vectorized using 32 byte vectors
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_frustum.c:273:27: optimized: loop vectorized using 32 byte vectors
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_frustum.c:61:12: missed: couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_frustum.c:61:12: missed: not vectorized: control flow in loop.
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_frustum.c:91:12: missed: not vectorized: more than one data ref in stmt: prepared = prepared;
+/usr/include/x86_64-linux-gnu/bits/string_fortified.h:59:10: missed: statement clobbers memory: __builtin_memset (visibility_23(D), 1, count_15(D));
+[ 88%] Built target octree_benchmark_common
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_frustum.c:77:22: optimized: basic block part vectorized using 32 byte vectors
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_frustum.c:77:22: optimized: basic block part vectorized using 32 byte vectors
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_frustum.c:77:22: optimized: basic block part vectorized using 32 byte vectors
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_frustum.c:77:22: optimized: basic block part vectorized using 32 byte vectors
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_frustum.c:77:22: optimized: basic block part vectorized using 32 byte vectors
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_frustum.c:77:22: optimized: basic block part vectorized using 32 byte vectors
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_aosoa.c:229:1: optimized: loop vectorized using 16 byte vectors
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_aosoa.c:229:1: missed: couldn't vectorize loop
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_aosoa.c:229:1: missed: not vectorized: control flow in loop.
+/home/dm3/dev/octree_c/benchmarks/experimental/geometry_batch_aosoa.c:229:1: optimized: loop vectorized using 32 byte vectors
+[ 92%] Linking C static library liboctree_geometry_experimental.a
+[ 92%] Built target octree_geometry_experimental
+[ 96%] Building C object benchmarks/CMakeFiles/bench_static_tree_pipeline.dir/bench_static_tree_pipeline.c.o
+[100%] Linking C executable bench_static_tree_pipeline
+[100%] Built target bench_static_tree_pipeline

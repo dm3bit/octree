@@ -1,0 +1,34 @@
+[  9%] Building C object CMakeFiles/octree.dir/src/partition.c.o
+[  9%] Building C object CMakeFiles/octree.dir/src/static_tree.c.o
+[ 13%] Building C object CMakeFiles/octree.dir/src/morton_grid.c.o
+[ 18%] Building C object CMakeFiles/octree.dir/src/static_tree_builder.c.o
+[ 22%] Building C object CMakeFiles/octree.dir/src/octree.c.o
+[ 27%] Building C object CMakeFiles/octree.dir/src/geometry.c.o
+[ 31%] Building C object CMakeFiles/octree.dir/src/grid.c.o
+[ 36%] Building C object CMakeFiles/octree.dir/src/morton.c.o
+[ 40%] Building C object CMakeFiles/octree.dir/src/static_tree_query.c.o
+[ 45%] Linking C static library liboctree.a
+[ 45%] Built target octree
+[ 54%] Building C object benchmarks/CMakeFiles/octree_geometry_experimental.dir/experimental/geometry_batch_selection.c.o
+[ 54%] Building C object benchmarks/CMakeFiles/octree_geometry_experimental.dir/experimental/geometry_batch_indexed.c.o
+[ 59%] Building C object benchmarks/CMakeFiles/octree_geometry_experimental.dir/experimental/geometry_batch.c.o
+[ 63%] Building C object benchmarks/CMakeFiles/octree_geometry_experimental.dir/experimental/geometry_batch_prepared.c.o
+[ 68%] Building C object benchmarks/CMakeFiles/octree_benchmark_common.dir/benchmark_common.c.o
+[ 77%] Building C object benchmarks/CMakeFiles/octree_geometry_experimental.dir/experimental/geometry_batch_frustum.c.o
+[ 77%] Building C object benchmarks/CMakeFiles/octree_geometry_experimental.dir/experimental/geometry_batch_aosoa.c.o
+[ 81%] Building C object benchmarks/CMakeFiles/octree_geometry_experimental.dir/experimental/geometry_compaction.c.o
+[ 86%] Linking C static library liboctree_geometry_experimental.a
+[ 90%] Linking C static library liboctree_benchmark_common.a
+[ 90%] Built target octree_benchmark_common
+[ 90%] Built target octree_geometry_experimental
+[ 95%] Building C object benchmarks/CMakeFiles/bench_geometry.dir/bench_geometry.c.o
+In file included from /home/dm3/dev/octree_c/benchmarks/bench_geometry.c:1:
+/home/dm3/dev/octree_c/benchmarks/bench_geometry.c: In function ‘run_soa_benchmark’:
+/home/dm3/dev/octree_c/benchmarks/bench_geometry.c:437:27: warning: passing argument 1 of ‘ubench_do_nothing’ discards ‘const’ qualifier from pointer target type [-Wdiscarded-qualifiers]
+  437 |         UBENCH_DO_NOTHING(&soa);
+      |                           ^~~~
+/home/dm3/dev/octree_c/vendors/ubench/ubench.h:944:54: note: expected ‘void * const’ but argument is of type ‘const ot_aabb_soa_t *’ {aka ‘const struct ot_aabb_soa *’}
+  944 | UBENCH_C_FUNC UBENCH_NOINLINE void ubench_do_nothing(void *const);
+      |                                                      ^~~~~~~~~~~
+[100%] Linking C executable bench_geometry
+[100%] Built target bench_geometry

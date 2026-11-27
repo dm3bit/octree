@@ -1,0 +1,1927 @@
+[==========] Running 640 benchmarks.
+[ RUN      ] branching.random_1_v00
+Compaction correctness: exhaustive small masks and boundary sizes passed
+  1 IDs, 256 batches/sample, actual visibility 0.00%
+[       OK ] branching.random_1_v00 (mean 0.324us, confidence interval +- 0.104016%)
+[ RUN      ] branchless.random_1_v00
+  1 IDs, 256 batches/sample, actual visibility 0.00%
+[       OK ] branchless.random_1_v00 (mean 0.340us, confidence interval +- 0.211805%)
+[ RUN      ] block8.random_1_v00
+  1 IDs, 256 batches/sample, actual visibility 0.00%
+[       OK ] block8.random_1_v00 (mean 0.379us, confidence interval +- 0.041744%)
+[ RUN      ] scratch.random_1_v00
+  1 IDs, 256 batches/sample, actual visibility 0.00%
+[       OK ] scratch.random_1_v00 (mean 0.716us, confidence interval +- 0.021187%)
+[ RUN      ] branching.random_1_v01
+  1 IDs, 256 batches/sample, actual visibility 0.00%
+[       OK ] branching.random_1_v01 (mean 0.399us, confidence interval +- 1.380120%)
+[ RUN      ] branchless.random_1_v01
+  1 IDs, 256 batches/sample, actual visibility 0.00%
+[       OK ] branchless.random_1_v01 (mean 0.351us, confidence interval +- 2.223765%)
+[ RUN      ] block8.random_1_v01
+  1 IDs, 256 batches/sample, actual visibility 0.00%
+[       OK ] block8.random_1_v01 (mean 0.411us, confidence interval +- 0.127213%)
+[ RUN      ] scratch.random_1_v01
+  1 IDs, 256 batches/sample, actual visibility 0.00%
+[       OK ] scratch.random_1_v01 (mean 0.758us, confidence interval +- 0.064384%)
+[ RUN      ] branching.random_1_v10
+  1 IDs, 256 batches/sample, actual visibility 10.16%
+[       OK ] branching.random_1_v10 (mean 0.515us, confidence interval +- 0.161246%)
+[ RUN      ] branchless.random_1_v10
+  1 IDs, 256 batches/sample, actual visibility 10.16%
+[       OK ] branchless.random_1_v10 (mean 0.322us, confidence interval +- 0.189902%)
+[ RUN      ] block8.random_1_v10
+  1 IDs, 256 batches/sample, actual visibility 10.16%
+[       OK ] block8.random_1_v10 (mean 0.623us, confidence interval +- 1.475012%)
+[ RUN      ] scratch.random_1_v10
+  1 IDs, 256 batches/sample, actual visibility 10.16%
+[       OK ] scratch.random_1_v10 (mean 0.984us, confidence interval +- 2.188869%)
+[ RUN      ] branching.random_1_v25
+  1 IDs, 256 batches/sample, actual visibility 25.78%
+[       OK ] branching.random_1_v25 (mean 0.677us, confidence interval +- 0.508016%)
+[ RUN      ] branchless.random_1_v25
+  1 IDs, 256 batches/sample, actual visibility 25.78%
+[       OK ] branchless.random_1_v25 (mean 0.374us, confidence interval +- 2.081670%)
+[ RUN      ] block8.random_1_v25
+  1 IDs, 256 batches/sample, actual visibility 25.78%
+[       OK ] block8.random_1_v25 (mean 0.637us, confidence interval +- 1.980293%)
+[ RUN      ] scratch.random_1_v25
+  1 IDs, 256 batches/sample, actual visibility 25.78%
+[       OK ] scratch.random_1_v25 (mean 0.989us, confidence interval +- 0.264068%)
+[ RUN      ] branching.random_1_v50
+  1 IDs, 256 batches/sample, actual visibility 50.78%
+[       OK ] branching.random_1_v50 (mean 0.579us, confidence interval +- 1.231006%)
+[ RUN      ] branchless.random_1_v50
+  1 IDs, 256 batches/sample, actual visibility 50.78%
+[       OK ] branchless.random_1_v50 (mean 0.372us, confidence interval +- 0.198134%)
+[ RUN      ] block8.random_1_v50
+  1 IDs, 256 batches/sample, actual visibility 50.78%
+[       OK ] block8.random_1_v50 (mean 0.564us, confidence interval +- 0.613347%)
+[ RUN      ] scratch.random_1_v50
+  1 IDs, 256 batches/sample, actual visibility 50.78%
+[       OK ] scratch.random_1_v50 (mean 1.086us, confidence interval +- 2.452876%)
+[ RUN      ] branching.random_1_v75
+  1 IDs, 256 batches/sample, actual visibility 76.95%
+[       OK ] branching.random_1_v75 (mean 0.629us, confidence interval +- 0.527412%)
+[ RUN      ] branchless.random_1_v75
+  1 IDs, 256 batches/sample, actual visibility 76.95%
+[       OK ] branchless.random_1_v75 (mean 0.380us, confidence interval +- 0.216175%)
+[ RUN      ] block8.random_1_v75
+  1 IDs, 256 batches/sample, actual visibility 76.95%
+[       OK ] block8.random_1_v75 (mean 0.702us, confidence interval +- 1.849907%)
+[ RUN      ] scratch.random_1_v75
+  1 IDs, 256 batches/sample, actual visibility 76.95%
+[       OK ] scratch.random_1_v75 (mean 1.296us, confidence interval +- 1.647323%)
+[ RUN      ] branching.random_1_v90
+  1 IDs, 256 batches/sample, actual visibility 92.58%
+[       OK ] branching.random_1_v90 (mean 0.554us, confidence interval +- 0.262499%)
+[ RUN      ] branchless.random_1_v90
+  1 IDs, 256 batches/sample, actual visibility 92.58%
+[       OK ] branchless.random_1_v90 (mean 0.383us, confidence interval +- 0.296408%)
+[ RUN      ] block8.random_1_v90
+  1 IDs, 256 batches/sample, actual visibility 92.58%
+[       OK ] block8.random_1_v90 (mean 0.586us, confidence interval +- 1.205900%)
+[ RUN      ] scratch.random_1_v90
+  1 IDs, 256 batches/sample, actual visibility 92.58%
+[       OK ] scratch.random_1_v90 (mean 1.135us, confidence interval +- 1.280203%)
+[ RUN      ] branching.random_1_v100
+  1 IDs, 256 batches/sample, actual visibility 100.00%
+[       OK ] branching.random_1_v100 (mean 0.445us, confidence interval +- 0.679595%)
+[ RUN      ] branchless.random_1_v100
+  1 IDs, 256 batches/sample, actual visibility 100.00%
+[       OK ] branchless.random_1_v100 (mean 0.444us, confidence interval +- 1.486283%)
+[ RUN      ] block8.random_1_v100
+  1 IDs, 256 batches/sample, actual visibility 100.00%
+[       OK ] block8.random_1_v100 (mean 0.529us, confidence interval +- 1.944362%)
+[ RUN      ] scratch.random_1_v100
+  1 IDs, 256 batches/sample, actual visibility 100.00%
+[       OK ] scratch.random_1_v100 (mean 1.255us, confidence interval +- 1.903938%)
+[ RUN      ] branching.random_2_v00
+  2 IDs, 256 batches/sample, actual visibility 0.00%
+[       OK ] branching.random_2_v00 (mean 0.491us, confidence interval +- 0.080645%)
+[ RUN      ] branchless.random_2_v00
+  2 IDs, 256 batches/sample, actual visibility 0.00%
+[       OK ] branchless.random_2_v00 (mean 0.475us, confidence interval +- 0.089375%)
+[ RUN      ] block8.random_2_v00
+  2 IDs, 256 batches/sample, actual visibility 0.00%
+[       OK ] block8.random_2_v00 (mean 0.547us, confidence interval +- 0.730974%)
+[ RUN      ] scratch.random_2_v00
+  2 IDs, 256 batches/sample, actual visibility 0.00%
+[       OK ] scratch.random_2_v00 (mean 0.952us, confidence interval +- 0.739686%)
+[ RUN      ] branching.random_2_v01
+  2 IDs, 256 batches/sample, actual visibility 1.17%
+[       OK ] branching.random_2_v01 (mean 0.536us, confidence interval +- 0.876518%)
+[ RUN      ] branchless.random_2_v01
+  2 IDs, 256 batches/sample, actual visibility 1.17%
+[       OK ] branchless.random_2_v01 (mean 0.459us, confidence interval +- 0.054586%)
+[ RUN      ] block8.random_2_v01
+  2 IDs, 256 batches/sample, actual visibility 1.17%
+[       OK ] block8.random_2_v01 (mean 0.661us, confidence interval +- 0.052915%)
+[ RUN      ] scratch.random_2_v01
+  2 IDs, 256 batches/sample, actual visibility 1.17%
+[       OK ] scratch.random_2_v01 (mean 1.037us, confidence interval +- 1.513153%)
+[ RUN      ] branching.random_2_v10
+  2 IDs, 256 batches/sample, actual visibility 10.74%
+[       OK ] branching.random_2_v10 (mean 0.872us, confidence interval +- 0.879779%)
+[ RUN      ] branchless.random_2_v10
+  2 IDs, 256 batches/sample, actual visibility 10.74%
+[       OK ] branchless.random_2_v10 (mean 0.451us, confidence interval +- 0.053957%)
+[ RUN      ] block8.random_2_v10
+  2 IDs, 256 batches/sample, actual visibility 10.74%
+[       OK ] block8.random_2_v10 (mean 0.933us, confidence interval +- 1.439880%)
+[ RUN      ] scratch.random_2_v10
+  2 IDs, 256 batches/sample, actual visibility 10.74%
+[       OK ] scratch.random_2_v10 (mean 1.214us, confidence interval +- 0.296989%)
+[ RUN      ] branching.random_2_v25
+  2 IDs, 256 batches/sample, actual visibility 26.56%
+[       OK ] branching.random_2_v25 (mean 0.782us, confidence interval +- 0.794846%)
+[ RUN      ] branchless.random_2_v25
+  2 IDs, 256 batches/sample, actual visibility 26.56%
+[       OK ] branchless.random_2_v25 (mean 0.440us, confidence interval +- 0.106011%)
+[ RUN      ] block8.random_2_v25
+  2 IDs, 256 batches/sample, actual visibility 26.56%
+[       OK ] block8.random_2_v25 (mean 0.825us, confidence interval +- 0.029251%)
+[ RUN      ] scratch.random_2_v25
+  2 IDs, 256 batches/sample, actual visibility 26.56%
+[       OK ] scratch.random_2_v25 (mean 1.254us, confidence interval +- 1.204084%)
+[ RUN      ] branching.random_2_v50
+  2 IDs, 256 batches/sample, actual visibility 50.98%
+[       OK ] branching.random_2_v50 (mean 0.799us, confidence interval +- 0.523935%)
+[ RUN      ] branchless.random_2_v50
+  2 IDs, 256 batches/sample, actual visibility 50.98%
+[       OK ] branchless.random_2_v50 (mean 0.428us, confidence interval +- 0.081286%)
+[ RUN      ] block8.random_2_v50
+  2 IDs, 256 batches/sample, actual visibility 50.98%
+[       OK ] block8.random_2_v50 (mean 0.828us, confidence interval +- 0.031776%)
+[ RUN      ] scratch.random_2_v50
+  2 IDs, 256 batches/sample, actual visibility 50.98%
+[       OK ] scratch.random_2_v50 (mean 1.305us, confidence interval +- 2.454173%)
+[ RUN      ] branching.random_2_v75
+  2 IDs, 256 batches/sample, actual visibility 75.20%
+[       OK ] branching.random_2_v75 (mean 0.652us, confidence interval +- 0.372953%)
+[ RUN      ] branchless.random_2_v75
+  2 IDs, 256 batches/sample, actual visibility 75.20%
+[       OK ] branchless.random_2_v75 (mean 0.429us, confidence interval +- 0.068358%)
+[ RUN      ] block8.random_2_v75
+  2 IDs, 256 batches/sample, actual visibility 75.20%
+[       OK ] block8.random_2_v75 (mean 0.640us, confidence interval +- 0.043567%)
+[ RUN      ] scratch.random_2_v75
+  2 IDs, 256 batches/sample, actual visibility 75.20%
+[       OK ] scratch.random_2_v75 (mean 1.518us, confidence interval +- 1.178856%)
+[ RUN      ] branching.random_2_v90
+  2 IDs, 256 batches/sample, actual visibility 90.62%
+[       OK ] branching.random_2_v90 (mean 0.787us, confidence interval +- 0.340307%)
+[ RUN      ] branchless.random_2_v90
+  2 IDs, 256 batches/sample, actual visibility 90.62%
+[       OK ] branchless.random_2_v90 (mean 0.429us, confidence interval +- 0.065800%)
+[ RUN      ] block8.random_2_v90
+  2 IDs, 256 batches/sample, actual visibility 90.62%
+[       OK ] block8.random_2_v90 (mean 0.847us, confidence interval +- 1.461285%)
+[ RUN      ] scratch.random_2_v90
+  2 IDs, 256 batches/sample, actual visibility 90.62%
+[       OK ] scratch.random_2_v90 (mean 1.990us, confidence interval +- 1.283233%)
+[ RUN      ] branching.random_2_v100
+  2 IDs, 256 batches/sample, actual visibility 100.00%
+[       OK ] branching.random_2_v100 (mean 0.496us, confidence interval +- 2.080928%)
+[ RUN      ] branchless.random_2_v100
+  2 IDs, 256 batches/sample, actual visibility 100.00%
+[       OK ] branchless.random_2_v100 (mean 0.431us, confidence interval +- 0.173903%)
+[ RUN      ] block8.random_2_v100
+  2 IDs, 256 batches/sample, actual visibility 100.00%
+[       OK ] block8.random_2_v100 (mean 0.554us, confidence interval +- 0.030703%)
+[ RUN      ] scratch.random_2_v100
+  2 IDs, 256 batches/sample, actual visibility 100.00%
+[       OK ] scratch.random_2_v100 (mean 1.922us, confidence interval +- 1.359386%)
+[ RUN      ] branching.random_4_v00
+  4 IDs, 256 batches/sample, actual visibility 0.00%
+[       OK ] branching.random_4_v00 (mean 0.564us, confidence interval +- 2.345303%)
+[ RUN      ] branchless.random_4_v00
+  4 IDs, 256 batches/sample, actual visibility 0.00%
+[       OK ] branchless.random_4_v00 (mean 0.564us, confidence interval +- 0.317443%)
+[ RUN      ] block8.random_4_v00
+  4 IDs, 256 batches/sample, actual visibility 0.00%
+[       OK ] block8.random_4_v00 (mean 0.649us, confidence interval +- 0.065187%)
+[ RUN      ] scratch.random_4_v00
+  4 IDs, 256 batches/sample, actual visibility 0.00%
+[       OK ] scratch.random_4_v00 (mean 1.031us, confidence interval +- 1.127592%)
+[ RUN      ] branching.random_4_v01
+  4 IDs, 256 batches/sample, actual visibility 0.68%
+[       OK ] branching.random_4_v01 (mean 0.748us, confidence interval +- 2.209927%)
+[ RUN      ] branchless.random_4_v01
+  4 IDs, 256 batches/sample, actual visibility 0.68%
+[       OK ] branchless.random_4_v01 (mean 0.556us, confidence interval +- 0.188199%)
+[ RUN      ] block8.random_4_v01
+  4 IDs, 256 batches/sample, actual visibility 0.68%
+[       OK ] block8.random_4_v01 (mean 0.818us, confidence interval +- 2.468880%)
+[ RUN      ] scratch.random_4_v01
+  4 IDs, 256 batches/sample, actual visibility 0.68%
+[       OK ] scratch.random_4_v01 (mean 1.155us, confidence interval +- 1.053459%)
+[ RUN      ] branching.random_4_v10
+  4 IDs, 256 batches/sample, actual visibility 10.45%
+[       OK ] branching.random_4_v10 (mean 1.058us, confidence interval +- 1.457423%)
+[ RUN      ] branchless.random_4_v10
+  4 IDs, 256 batches/sample, actual visibility 10.45%
+[       OK ] branchless.random_4_v10 (mean 0.573us, confidence interval +- 1.775889%)
+[ RUN      ] block8.random_4_v10
+  4 IDs, 256 batches/sample, actual visibility 10.45%
+[       OK ] block8.random_4_v10 (mean 1.190us, confidence interval +- 1.454372%)
+[ RUN      ] scratch.random_4_v10
+  4 IDs, 256 batches/sample, actual visibility 10.45%
+[       OK ] scratch.random_4_v10 (mean 1.384us, confidence interval +- 1.467768%)
+[ RUN      ] branching.random_4_v25
+  4 IDs, 256 batches/sample, actual visibility 25.98%
+[       OK ] branching.random_4_v25 (mean 1.000us, confidence interval +- 2.070473%)
+[ RUN      ] branchless.random_4_v25
+  4 IDs, 256 batches/sample, actual visibility 25.98%
+[       OK ] branchless.random_4_v25 (mean 0.574us, confidence interval +- 0.442651%)
+[ RUN      ] block8.random_4_v25
+  4 IDs, 256 batches/sample, actual visibility 25.98%
+[       OK ] block8.random_4_v25 (mean 1.077us, confidence interval +- 2.066896%)
+[ RUN      ] scratch.random_4_v25
+  4 IDs, 256 batches/sample, actual visibility 25.98%
+[       OK ] scratch.random_4_v25 (mean 1.402us, confidence interval +- 1.223596%)
+[ RUN      ] branching.random_4_v50
+  4 IDs, 256 batches/sample, actual visibility 50.78%
+[       OK ] branching.random_4_v50 (mean 1.064us, confidence interval +- 1.081843%)
+[ RUN      ] branchless.random_4_v50
+  4 IDs, 256 batches/sample, actual visibility 50.78%
+[       OK ] branchless.random_4_v50 (mean 0.578us, confidence interval +- 0.565787%)
+[ RUN      ] block8.random_4_v50
+  4 IDs, 256 batches/sample, actual visibility 50.78%
+[       OK ] block8.random_4_v50 (mean 1.149us, confidence interval +- 1.691650%)
+[ RUN      ] scratch.random_4_v50
+  4 IDs, 256 batches/sample, actual visibility 50.78%
+[       OK ] scratch.random_4_v50 (mean 1.737us, confidence interval +- 1.770205%)
+[ RUN      ] branching.random_4_v75
+  4 IDs, 256 batches/sample, actual visibility 75.98%
+[       OK ] branching.random_4_v75 (mean 0.898us, confidence interval +- 0.702565%)
+[ RUN      ] branchless.random_4_v75
+  4 IDs, 256 batches/sample, actual visibility 75.98%
+[       OK ] branchless.random_4_v75 (mean 0.582us, confidence interval +- 0.548978%)
+[ RUN      ] block8.random_4_v75
+  4 IDs, 256 batches/sample, actual visibility 75.98%
+[       OK ] block8.random_4_v75 (mean 0.965us, confidence interval +- 1.634886%)
+[ RUN      ] scratch.random_4_v75
+  4 IDs, 256 batches/sample, actual visibility 75.98%
+[       OK ] scratch.random_4_v75 (mean 1.976us, confidence interval +- 1.010485%)
+[ RUN      ] branching.random_4_v90
+  4 IDs, 256 batches/sample, actual visibility 91.02%
+[       OK ] branching.random_4_v90 (mean 0.893us, confidence interval +- 0.485709%)
+[ RUN      ] branchless.random_4_v90
+  4 IDs, 256 batches/sample, actual visibility 91.02%
+[       OK ] branchless.random_4_v90 (mean 0.571us, confidence interval +- 0.746656%)
+[ RUN      ] block8.random_4_v90
+  4 IDs, 256 batches/sample, actual visibility 91.02%
+[       OK ] block8.random_4_v90 (mean 0.970us, confidence interval +- 2.155596%)
+[ RUN      ] scratch.random_4_v90
+  4 IDs, 256 batches/sample, actual visibility 91.02%
+[       OK ] scratch.random_4_v90 (mean 2.094us, confidence interval +- 1.687144%)
+[ RUN      ] branching.random_4_v100
+  4 IDs, 256 batches/sample, actual visibility 100.00%
+[       OK ] branching.random_4_v100 (mean 0.685us, confidence interval +- 1.907275%)
+[ RUN      ] branchless.random_4_v100
+  4 IDs, 256 batches/sample, actual visibility 100.00%
+[       OK ] branchless.random_4_v100 (mean 0.564us, confidence interval +- 0.379507%)
+[ RUN      ] block8.random_4_v100
+  4 IDs, 256 batches/sample, actual visibility 100.00%
+[       OK ] block8.random_4_v100 (mean 0.757us, confidence interval +- 0.230939%)
+[ RUN      ] scratch.random_4_v100
+  4 IDs, 256 batches/sample, actual visibility 100.00%
+[       OK ] scratch.random_4_v100 (mean 2.121us, confidence interval +- 1.478660%)
+[ RUN      ] branching.random_8_v00
+  8 IDs, 256 batches/sample, actual visibility 0.00%
+[       OK ] branching.random_8_v00 (mean 1.537us, confidence interval +- 1.541713%)
+[ RUN      ] branchless.random_8_v00
+  8 IDs, 256 batches/sample, actual visibility 0.00%
+[       OK ] branchless.random_8_v00 (mean 0.853us, confidence interval +- 1.856188%)
+[ RUN      ] block8.random_8_v00
+  8 IDs, 256 batches/sample, actual visibility 0.00%
+[       OK ] block8.random_8_v00 (mean 0.623us, confidence interval +- 2.379156%)
+[ RUN      ] scratch.random_8_v00
+  8 IDs, 256 batches/sample, actual visibility 0.00%
+[       OK ] scratch.random_8_v00 (mean 1.365us, confidence interval +- 0.109468%)
+[ RUN      ] branching.random_8_v01
+  8 IDs, 256 batches/sample, actual visibility 0.98%
+[       OK ] branching.random_8_v01 (mean 1.757us, confidence interval +- 0.876497%)
+[ RUN      ] branchless.random_8_v01
+  8 IDs, 256 batches/sample, actual visibility 0.98%
+[       OK ] branchless.random_8_v01 (mean 0.851us, confidence interval +- 0.263714%)
+[ RUN      ] block8.random_8_v01
+  8 IDs, 256 batches/sample, actual visibility 0.98%
+[       OK ] block8.random_8_v01 (mean 0.936us, confidence interval +- 0.066189%)
+[ RUN      ] scratch.random_8_v01
+  8 IDs, 256 batches/sample, actual visibility 0.98%
+[       OK ] scratch.random_8_v01 (mean 1.546us, confidence interval +- 1.022981%)
+[ RUN      ] branching.random_8_v10
+  8 IDs, 256 batches/sample, actual visibility 9.62%
+[       OK ] branching.random_8_v10 (mean 1.565us, confidence interval +- 1.323763%)
+[ RUN      ] branchless.random_8_v10
+  8 IDs, 256 batches/sample, actual visibility 9.62%
+[       OK ] branchless.random_8_v10 (mean 0.846us, confidence interval +- 1.650902%)
+[ RUN      ] block8.random_8_v10
+  8 IDs, 256 batches/sample, actual visibility 9.62%
+[       OK ] block8.random_8_v10 (mean 1.237us, confidence interval +- 1.549550%)
+[ RUN      ] scratch.random_8_v10
+  8 IDs, 256 batches/sample, actual visibility 9.62%
+[       OK ] scratch.random_8_v10 (mean 1.654us, confidence interval +- 1.399460%)
+[ RUN      ] branching.random_8_v25
+  8 IDs, 256 batches/sample, actual visibility 24.46%
+[       OK ] branching.random_8_v25 (mean 1.775us, confidence interval +- 1.599666%)
+[ RUN      ] branchless.random_8_v25
+  8 IDs, 256 batches/sample, actual visibility 24.46%
+[       OK ] branchless.random_8_v25 (mean 0.847us, confidence interval +- 0.382055%)
+[ RUN      ] block8.random_8_v25
+  8 IDs, 256 batches/sample, actual visibility 24.46%
+[       OK ] block8.random_8_v25 (mean 1.490us, confidence interval +- 1.656811%)
+[ RUN      ] scratch.random_8_v25
+  8 IDs, 256 batches/sample, actual visibility 24.46%
+[       OK ] scratch.random_8_v25 (mean 1.880us, confidence interval +- 1.835407%)
+[ RUN      ] branching.random_8_v50
+  8 IDs, 256 batches/sample, actual visibility 50.54%
+[       OK ] branching.random_8_v50 (mean 1.956us, confidence interval +- 2.300480%)
+[ RUN      ] branchless.random_8_v50
+  8 IDs, 256 batches/sample, actual visibility 50.54%
+[       OK ] branchless.random_8_v50 (mean 0.939us, confidence interval +- 1.121166%)
+[ RUN      ] block8.random_8_v50
+  8 IDs, 256 batches/sample, actual visibility 50.54%
+[       OK ] block8.random_8_v50 (mean 1.643us, confidence interval +- 2.033556%)
+[ RUN      ] scratch.random_8_v50
+  8 IDs, 256 batches/sample, actual visibility 50.54%
+[       OK ] scratch.random_8_v50 (mean 2.210us, confidence interval +- 1.977419%)
+[ RUN      ] branching.random_8_v75
+  8 IDs, 256 batches/sample, actual visibility 74.85%
+[       OK ] branching.random_8_v75 (mean 1.439us, confidence interval +- 1.849347%)
+[ RUN      ] branchless.random_8_v75
+  8 IDs, 256 batches/sample, actual visibility 74.85%
+[       OK ] branchless.random_8_v75 (mean 0.980us, confidence interval +- 2.496818%)
+[ RUN      ] block8.random_8_v75
+  8 IDs, 256 batches/sample, actual visibility 74.85%
+[       OK ] block8.random_8_v75 (mean 1.293us, confidence interval +- 1.127852%)
+[ RUN      ] scratch.random_8_v75
+  8 IDs, 256 batches/sample, actual visibility 74.85%
+[       OK ] scratch.random_8_v75 (mean 2.323us, confidence interval +- 1.710994%)
+[ RUN      ] branching.random_8_v90
+  8 IDs, 256 batches/sample, actual visibility 89.84%
+[       OK ] branching.random_8_v90 (mean 1.316us, confidence interval +- 1.015048%)
+[ RUN      ] branchless.random_8_v90
+  8 IDs, 256 batches/sample, actual visibility 89.84%
+[       OK ] branchless.random_8_v90 (mean 0.978us, confidence interval +- 1.851777%)
+[ RUN      ] block8.random_8_v90
+  8 IDs, 256 batches/sample, actual visibility 89.84%
+[       OK ] block8.random_8_v90 (mean 1.063us, confidence interval +- 0.469388%)
+[ RUN      ] scratch.random_8_v90
+  8 IDs, 256 batches/sample, actual visibility 89.84%
+[       OK ] scratch.random_8_v90 (mean 2.355us, confidence interval +- 1.412524%)
+[ RUN      ] branching.random_8_v100
+  8 IDs, 256 batches/sample, actual visibility 100.00%
+[       OK ] branching.random_8_v100 (mean 1.109us, confidence interval +- 1.162002%)
+[ RUN      ] branchless.random_8_v100
+  8 IDs, 256 batches/sample, actual visibility 100.00%
+[       OK ] branchless.random_8_v100 (mean 0.971us, confidence interval +- 2.231989%)
+[ RUN      ] block8.random_8_v100
+  8 IDs, 256 batches/sample, actual visibility 100.00%
+[       OK ] block8.random_8_v100 (mean 0.695us, confidence interval +- 0.040057%)
+[ RUN      ] scratch.random_8_v100
+  8 IDs, 256 batches/sample, actual visibility 100.00%
+[       OK ] scratch.random_8_v100 (mean 2.289us, confidence interval +- 1.027898%)
+[ RUN      ] branching.random_16_v00
+  16 IDs, 256 batches/sample, actual visibility 0.00%
+[       OK ] branching.random_16_v00 (mean 2.570us, confidence interval +- 1.717779%)
+[ RUN      ] branchless.random_16_v00
+  16 IDs, 256 batches/sample, actual visibility 0.00%
+[       OK ] branchless.random_16_v00 (mean 1.502us, confidence interval +- 0.747655%)
+[ RUN      ] block8.random_16_v00
+  16 IDs, 256 batches/sample, actual visibility 0.00%
+[       OK ] block8.random_16_v00 (mean 0.694us, confidence interval +- 0.096693%)
+[ RUN      ] scratch.random_16_v00
+  16 IDs, 256 batches/sample, actual visibility 0.00%
+[       OK ] scratch.random_16_v00 (mean 2.346us, confidence interval +- 0.945891%)
+[ RUN      ] branching.random_16_v01
+  16 IDs, 256 batches/sample, actual visibility 0.93%
+[       OK ] branching.random_16_v01 (mean 2.932us, confidence interval +- 1.398712%)
+[ RUN      ] branchless.random_16_v01
+  16 IDs, 256 batches/sample, actual visibility 0.93%
+[       OK ] branchless.random_16_v01 (mean 1.537us, confidence interval +- 2.109615%)
+[ RUN      ] block8.random_16_v01
+  16 IDs, 256 batches/sample, actual visibility 0.93%
+[       OK ] block8.random_16_v01 (mean 1.251us, confidence interval +- 1.309122%)
+[ RUN      ] scratch.random_16_v01
+  16 IDs, 256 batches/sample, actual visibility 0.93%
+[       OK ] scratch.random_16_v01 (mean 2.321us, confidence interval +- 1.278966%)
+[ RUN      ] branching.random_16_v10
+  16 IDs, 256 batches/sample, actual visibility 9.45%
+[       OK ] branching.random_16_v10 (mean 2.849us, confidence interval +- 1.799861%)
+[ RUN      ] branchless.random_16_v10
+  16 IDs, 256 batches/sample, actual visibility 9.45%
+[       OK ] branchless.random_16_v10 (mean 1.507us, confidence interval +- 1.772728%)
+[ RUN      ] block8.random_16_v10
+  16 IDs, 256 batches/sample, actual visibility 9.45%
+[       OK ] block8.random_16_v10 (mean 1.725us, confidence interval +- 1.444932%)
+[ RUN      ] scratch.random_16_v10
+  16 IDs, 256 batches/sample, actual visibility 9.45%
+[       OK ] scratch.random_16_v10 (mean 2.658us, confidence interval +- 1.669903%)
+[ RUN      ] branching.random_16_v25
+  16 IDs, 256 batches/sample, actual visibility 24.51%
+[       OK ] branching.random_16_v25 (mean 3.415us, confidence interval +- 2.175417%)
+[ RUN      ] branchless.random_16_v25
+  16 IDs, 256 batches/sample, actual visibility 24.51%
+[       OK ] branchless.random_16_v25 (mean 1.515us, confidence interval +- 1.213684%)
+[ RUN      ] block8.random_16_v25
+  16 IDs, 256 batches/sample, actual visibility 24.51%
+[       OK ] block8.random_16_v25 (mean 2.405us, confidence interval +- 1.961905%)
+[ RUN      ] scratch.random_16_v25
+  16 IDs, 256 batches/sample, actual visibility 24.51%
+[       OK ] scratch.random_16_v25 (mean 2.851us, confidence interval +- 1.758137%)
+[ RUN      ] branching.random_16_v50
+  16 IDs, 256 batches/sample, actual visibility 49.93%
+[       OK ] branching.random_16_v50 (mean 3.311us, confidence interval +- 2.321865%)
+[ RUN      ] branchless.random_16_v50
+  16 IDs, 256 batches/sample, actual visibility 49.93%
+[       OK ] branchless.random_16_v50 (mean 1.540us, confidence interval +- 2.218228%)
+[ RUN      ] block8.random_16_v50
+  16 IDs, 256 batches/sample, actual visibility 49.93%
+[       OK ] block8.random_16_v50 (mean 2.702us, confidence interval +- 2.135852%)
+[ RUN      ] scratch.random_16_v50
+  16 IDs, 256 batches/sample, actual visibility 49.93%
+[       OK ] scratch.random_16_v50 (mean 3.255us, confidence interval +- 2.222173%)
+[ RUN      ] branching.random_16_v75
+  16 IDs, 256 batches/sample, actual visibility 73.97%
+[       OK ] branching.random_16_v75 (mean 2.469us, confidence interval +- 1.436396%)
+[ RUN      ] branchless.random_16_v75
+  16 IDs, 256 batches/sample, actual visibility 73.97%
+[       OK ] branchless.random_16_v75 (mean 1.552us, confidence interval +- 1.946943%)
+[ RUN      ] block8.random_16_v75
+  16 IDs, 256 batches/sample, actual visibility 73.97%
+[       OK ] block8.random_16_v75 (mean 2.118us, confidence interval +- 2.225235%)
+[ RUN      ] scratch.random_16_v75
+  16 IDs, 256 batches/sample, actual visibility 73.97%
+[       OK ] scratch.random_16_v75 (mean 2.804us, confidence interval +- 0.896745%)
+[ RUN      ] branching.random_16_v90
+  16 IDs, 256 batches/sample, actual visibility 89.48%
+[       OK ] branching.random_16_v90 (mean 1.989us, confidence interval +- 1.974228%)
+[ RUN      ] branchless.random_16_v90
+  16 IDs, 256 batches/sample, actual visibility 89.48%
+[       OK ] branchless.random_16_v90 (mean 1.646us, confidence interval +- 2.320176%)
+[ RUN      ] block8.random_16_v90
+  16 IDs, 256 batches/sample, actual visibility 89.48%
+[       OK ] block8.random_16_v90 (mean 1.506us, confidence interval +- 1.320501%)
+[ RUN      ] scratch.random_16_v90
+  16 IDs, 256 batches/sample, actual visibility 89.48%
+[       OK ] scratch.random_16_v90 (mean 2.853us, confidence interval +- 0.846978%)
+[ RUN      ] branching.random_16_v100
+  16 IDs, 256 batches/sample, actual visibility 100.00%
+[       OK ] branching.random_16_v100 (mean 1.905us, confidence interval +- 1.030441%)
+[ RUN      ] branchless.random_16_v100
+  16 IDs, 256 batches/sample, actual visibility 100.00%
+[       OK ] branchless.random_16_v100 (mean 1.604us, confidence interval +- 1.734016%)
+[ RUN      ] block8.random_16_v100
+  16 IDs, 256 batches/sample, actual visibility 100.00%
+[       OK ] block8.random_16_v100 (mean 0.828us, confidence interval +- 2.059557%)
+[ RUN      ] scratch.random_16_v100
+  16 IDs, 256 batches/sample, actual visibility 100.00%
+[       OK ] scratch.random_16_v100 (mean 2.916us, confidence interval +- 0.947820%)
+[ RUN      ] branching.random_32_v00
+  32 IDs, 256 batches/sample, actual visibility 0.00%
+[       OK ] branching.random_32_v00 (mean 5.954us, confidence interval +- 0.624511%)
+[ RUN      ] branchless.random_32_v00
+  32 IDs, 256 batches/sample, actual visibility 0.00%
+[       OK ] branchless.random_32_v00 (mean 2.907us, confidence interval +- 1.938426%)
+[ RUN      ] block8.random_32_v00
+  32 IDs, 256 batches/sample, actual visibility 0.00%
+[       OK ] block8.random_32_v00 (mean 0.795us, confidence interval +- 0.022524%)
+[ RUN      ] scratch.random_32_v00
+  32 IDs, 256 batches/sample, actual visibility 0.00%
+[       OK ] scratch.random_32_v00 (mean 3.338us, confidence interval +- 1.597901%)
+[ RUN      ] branching.random_32_v01
+  32 IDs, 256 batches/sample, actual visibility 1.10%
+[       OK ] branching.random_32_v01 (mean 5.931us, confidence interval +- 0.876839%)
+[ RUN      ] branchless.random_32_v01
+  32 IDs, 256 batches/sample, actual visibility 1.10%
+[       OK ] branchless.random_32_v01 (mean 3.820us, confidence interval +- 0.923761%)
+[ RUN      ] block8.random_32_v01
+  32 IDs, 256 batches/sample, actual visibility 1.10%
+[       OK ] block8.random_32_v01 (mean 1.521us, confidence interval +- 1.105842%)
+[ RUN      ] scratch.random_32_v01
+  32 IDs, 256 batches/sample, actual visibility 1.10%
+[       OK ] scratch.random_32_v01 (mean 4.329us, confidence interval +- 1.547430%)
+[ RUN      ] branching.random_32_v10
+  32 IDs, 256 batches/sample, actual visibility 10.08%
+[       OK ] branching.random_32_v10 (mean 6.512us, confidence interval +- 1.921508%)
+[ RUN      ] branchless.random_32_v10
+  32 IDs, 256 batches/sample, actual visibility 10.08%
+[       OK ] branchless.random_32_v10 (mean 3.182us, confidence interval +- 2.280223%)
+[ RUN      ] block8.random_32_v10
+  32 IDs, 256 batches/sample, actual visibility 10.08%
+[       OK ] block8.random_32_v10 (mean 2.804us, confidence interval +- 1.496043%)
+[ RUN      ] scratch.random_32_v10
+  32 IDs, 256 batches/sample, actual visibility 10.08%
+[       OK ] scratch.random_32_v10 (mean 5.511us, confidence interval +- 2.450102%)
+[ RUN      ] branching.random_32_v25
+  32 IDs, 256 batches/sample, actual visibility 25.90%
+[       OK ] branching.random_32_v25 (mean 8.512us, confidence interval +- 2.316521%)
+[ RUN      ] branchless.random_32_v25
+  32 IDs, 256 batches/sample, actual visibility 25.90%
+[       OK ] branchless.random_32_v25 (mean 5.013us, confidence interval +- 0.692556%)
+[ RUN      ] block8.random_32_v25
+  32 IDs, 256 batches/sample, actual visibility 25.90%
+[       OK ] block8.random_32_v25 (mean 6.130us, confidence interval +- 1.924515%)
+[ RUN      ] scratch.random_32_v25
+  32 IDs, 256 batches/sample, actual visibility 25.90%
+[       OK ] scratch.random_32_v25 (mean 4.248us, confidence interval +- 1.625182%)
+[ RUN      ] branching.random_32_v50
+  32 IDs, 256 batches/sample, actual visibility 50.67%
+[       OK ] branching.random_32_v50 (mean 15.352us, confidence interval +- 1.729535%)
+[ RUN      ] branchless.random_32_v50
+  32 IDs, 256 batches/sample, actual visibility 50.67%
+[       OK ] branchless.random_32_v50 (mean 3.119us, confidence interval +- 1.745343%)
+[ RUN      ] block8.random_32_v50
+  32 IDs, 256 batches/sample, actual visibility 50.67%
+[       OK ] block8.random_32_v50 (mean 4.485us, confidence interval +- 2.458190%)
+[ RUN      ] scratch.random_32_v50
+  32 IDs, 256 batches/sample, actual visibility 50.67%
+[       OK ] scratch.random_32_v50 (mean 4.252us, confidence interval +- 0.591185%)
+[ RUN      ] branching.random_32_v75
+  32 IDs, 256 batches/sample, actual visibility 75.28%
+[       OK ] branching.random_32_v75 (mean 3.944us, confidence interval +- 1.986218%)
+[ RUN      ] branchless.random_32_v75
+  32 IDs, 256 batches/sample, actual visibility 75.28%
+[       OK ] branchless.random_32_v75 (mean 3.150us, confidence interval +- 1.725945%)
+[ RUN      ] block8.random_32_v75
+  32 IDs, 256 batches/sample, actual visibility 75.28%
+[       OK ] block8.random_32_v75 (mean 2.961us, confidence interval +- 0.767310%)
+[ RUN      ] scratch.random_32_v75
+  32 IDs, 256 batches/sample, actual visibility 75.28%
+[       OK ] scratch.random_32_v75 (mean 4.923us, confidence interval +- 0.191857%)
+[ RUN      ] branching.random_32_v90
+  32 IDs, 256 batches/sample, actual visibility 90.11%
+[       OK ] branching.random_32_v90 (mean 3.322us, confidence interval +- 2.248240%)
+[ RUN      ] branchless.random_32_v90
+  32 IDs, 256 batches/sample, actual visibility 90.11%
+[       OK ] branchless.random_32_v90 (mean 3.359us, confidence interval +- 1.417522%)
+[ RUN      ] block8.random_32_v90
+  32 IDs, 256 batches/sample, actual visibility 90.11%
+[       OK ] block8.random_32_v90 (mean 2.201us, confidence interval +- 1.701106%)
+[ RUN      ] scratch.random_32_v90
+  32 IDs, 256 batches/sample, actual visibility 90.11%
+[       OK ] scratch.random_32_v90 (mean 3.875us, confidence interval +- 1.161493%)
+[ RUN      ] branching.random_32_v100
+  32 IDs, 256 batches/sample, actual visibility 100.00%
+[       OK ] branching.random_32_v100 (mean 4.360us, confidence interval +- 2.160328%)
+[ RUN      ] branchless.random_32_v100
+  32 IDs, 256 batches/sample, actual visibility 100.00%
+[       OK ] branchless.random_32_v100 (mean 3.381us, confidence interval +- 1.804466%)
+[ RUN      ] block8.random_32_v100
+  32 IDs, 256 batches/sample, actual visibility 100.00%
+[       OK ] block8.random_32_v100 (mean 1.013us, confidence interval +- 0.335839%)
+[ RUN      ] scratch.random_32_v100
+  32 IDs, 256 batches/sample, actual visibility 100.00%
+[       OK ] scratch.random_32_v100 (mean 3.639us, confidence interval +- 0.796735%)
+[ RUN      ] branching.random_64_v00
+  64 IDs, 1 batches/sample, actual visibility 0.00%
+[       OK ] branching.random_64_v00 (mean 0.040us, confidence interval +- 0.358101%)
+[ RUN      ] branchless.random_64_v00
+  64 IDs, 1 batches/sample, actual visibility 0.00%
+[       OK ] branchless.random_64_v00 (mean 0.034us, confidence interval +- 1.231311%)
+[ RUN      ] block8.random_64_v00
+  64 IDs, 1 batches/sample, actual visibility 0.00%
+[       OK ] block8.random_64_v00 (mean 0.016us, confidence interval +- 0.807572%)
+[ RUN      ] scratch.random_64_v00
+  64 IDs, 1 batches/sample, actual visibility 0.00%
+[       OK ] scratch.random_64_v00 (mean 0.036us, confidence interval +- 0.539094%)
+[ RUN      ] branching.random_64_v01
+  64 IDs, 1 batches/sample, actual visibility 1.56%
+[       OK ] branching.random_64_v01 (mean 0.037us, confidence interval +- 0.542334%)
+[ RUN      ] branchless.random_64_v01
+  64 IDs, 1 batches/sample, actual visibility 1.56%
+[       OK ] branchless.random_64_v01 (mean 0.034us, confidence interval +- 0.255362%)
+[ RUN      ] block8.random_64_v01
+  64 IDs, 1 batches/sample, actual visibility 1.56%
+[       OK ] block8.random_64_v01 (mean 0.018us, confidence interval +- 0.773330%)
+[ RUN      ] scratch.random_64_v01
+  64 IDs, 1 batches/sample, actual visibility 1.56%
+[       OK ] scratch.random_64_v01 (mean 0.037us, confidence interval +- 0.448614%)
+[ RUN      ] branching.random_64_v10
+  64 IDs, 1 batches/sample, actual visibility 9.38%
+[       OK ] branching.random_64_v10 (mean 0.041us, confidence interval +- 0.416952%)
+[ RUN      ] branchless.random_64_v10
+  64 IDs, 1 batches/sample, actual visibility 9.38%
+[       OK ] branchless.random_64_v10 (mean 0.034us, confidence interval +- 0.343541%)
+[ RUN      ] block8.random_64_v10
+  64 IDs, 1 batches/sample, actual visibility 9.38%
+[       OK ] block8.random_64_v10 (mean 0.028us, confidence interval +- 0.382437%)
+[ RUN      ] scratch.random_64_v10
+  64 IDs, 1 batches/sample, actual visibility 9.38%
+[       OK ] scratch.random_64_v10 (mean 0.036us, confidence interval +- 0.435726%)
+[ RUN      ] branching.random_64_v25
+  64 IDs, 1 batches/sample, actual visibility 25.00%
+[       OK ] branching.random_64_v25 (mean 0.041us, confidence interval +- 0.463576%)
+[ RUN      ] branchless.random_64_v25
+  64 IDs, 1 batches/sample, actual visibility 25.00%
+[       OK ] branchless.random_64_v25 (mean 0.032us, confidence interval +- 0.369249%)
+[ RUN      ] block8.random_64_v25
+  64 IDs, 1 batches/sample, actual visibility 25.00%
+[       OK ] block8.random_64_v25 (mean 0.031us, confidence interval +- 0.453620%)
+[ RUN      ] scratch.random_64_v25
+  64 IDs, 1 batches/sample, actual visibility 25.00%
+[       OK ] scratch.random_64_v25 (mean 0.034us, confidence interval +- 0.925819%)
+[ RUN      ] branching.random_64_v50
+  64 IDs, 1 batches/sample, actual visibility 50.00%
+[       OK ] branching.random_64_v50 (mean 0.040us, confidence interval +- 0.486891%)
+[ RUN      ] branchless.random_64_v50
+  64 IDs, 1 batches/sample, actual visibility 50.00%
+[       OK ] branchless.random_64_v50 (mean 0.032us, confidence interval +- 0.333857%)
+[ RUN      ] block8.random_64_v50
+  64 IDs, 1 batches/sample, actual visibility 50.00%
+[       OK ] block8.random_64_v50 (mean 0.030us, confidence interval +- 1.207885%)
+[ RUN      ] scratch.random_64_v50
+  64 IDs, 1 batches/sample, actual visibility 50.00%
+[       OK ] scratch.random_64_v50 (mean 0.035us, confidence interval +- 0.496350%)
+[ RUN      ] branching.random_64_v75
+  64 IDs, 1 batches/sample, actual visibility 75.00%
+[       OK ] branching.random_64_v75 (mean 0.034us, confidence interval +- 1.003875%)
+[ RUN      ] branchless.random_64_v75
+  64 IDs, 1 batches/sample, actual visibility 75.00%
+[       OK ] branchless.random_64_v75 (mean 0.032us, confidence interval +- 0.281635%)
+[ RUN      ] block8.random_64_v75
+  64 IDs, 1 batches/sample, actual visibility 75.00%
+[       OK ] block8.random_64_v75 (mean 0.027us, confidence interval +- 0.626501%)
+[ RUN      ] scratch.random_64_v75
+  64 IDs, 1 batches/sample, actual visibility 75.00%
+[       OK ] scratch.random_64_v75 (mean 0.035us, confidence interval +- 0.480828%)
+[ RUN      ] branching.random_64_v90
+  64 IDs, 1 batches/sample, actual visibility 90.62%
+[       OK ] branching.random_64_v90 (mean 0.032us, confidence interval +- 0.448783%)
+[ RUN      ] branchless.random_64_v90
+  64 IDs, 1 batches/sample, actual visibility 90.62%
+[       OK ] branchless.random_64_v90 (mean 0.032us, confidence interval +- 0.307590%)
+[ RUN      ] block8.random_64_v90
+  64 IDs, 1 batches/sample, actual visibility 90.62%
+[       OK ] block8.random_64_v90 (mean 0.026us, confidence interval +- 0.730755%)
+[ RUN      ] scratch.random_64_v90
+  64 IDs, 1 batches/sample, actual visibility 90.62%
+[       OK ] scratch.random_64_v90 (mean 0.041us, confidence interval +- 0.770319%)
+[ RUN      ] branching.random_64_v100
+  64 IDs, 1 batches/sample, actual visibility 100.00%
+[       OK ] branching.random_64_v100 (mean 0.040us, confidence interval +- 0.316806%)
+[ RUN      ] branchless.random_64_v100
+  64 IDs, 1 batches/sample, actual visibility 100.00%
+[       OK ] branchless.random_64_v100 (mean 0.032us, confidence interval +- 0.346805%)
+[ RUN      ] block8.random_64_v100
+  64 IDs, 1 batches/sample, actual visibility 100.00%
+[       OK ] block8.random_64_v100 (mean 0.017us, confidence interval +- 0.758858%)
+[ RUN      ] scratch.random_64_v100
+  64 IDs, 1 batches/sample, actual visibility 100.00%
+[       OK ] scratch.random_64_v100 (mean 0.036us, confidence interval +- 0.473566%)
+[ RUN      ] branching.random_128_v00
+  128 IDs, 1 batches/sample, actual visibility 0.00%
+[       OK ] branching.random_128_v00 (mean 0.050us, confidence interval +- 0.363426%)
+[ RUN      ] branchless.random_128_v00
+  128 IDs, 1 batches/sample, actual visibility 0.00%
+[       OK ] branchless.random_128_v00 (mean 0.046us, confidence interval +- 0.206821%)
+[ RUN      ] block8.random_128_v00
+  128 IDs, 1 batches/sample, actual visibility 0.00%
+[       OK ] block8.random_128_v00 (mean 0.018us, confidence interval +- 0.841805%)
+[ RUN      ] scratch.random_128_v00
+  128 IDs, 1 batches/sample, actual visibility 0.00%
+[       OK ] scratch.random_128_v00 (mean 0.047us, confidence interval +- 0.302392%)
+[ RUN      ] branching.random_128_v01
+  128 IDs, 1 batches/sample, actual visibility 0.78%
+[       OK ] branching.random_128_v01 (mean 0.061us, confidence interval +- 0.317930%)
+[ RUN      ] branchless.random_128_v01
+  128 IDs, 1 batches/sample, actual visibility 0.78%
+[       OK ] branchless.random_128_v01 (mean 0.046us, confidence interval +- 0.277525%)
+[ RUN      ] block8.random_128_v01
+  128 IDs, 1 batches/sample, actual visibility 0.78%
+[       OK ] block8.random_128_v01 (mean 0.021us, confidence interval +- 0.643035%)
+[ RUN      ] scratch.random_128_v01
+  128 IDs, 1 batches/sample, actual visibility 0.78%
+[       OK ] scratch.random_128_v01 (mean 0.051us, confidence interval +- 0.215955%)
+[ RUN      ] branching.random_128_v10
+  128 IDs, 1 batches/sample, actual visibility 10.16%
+[       OK ] branching.random_128_v10 (mean 0.073us, confidence interval +- 0.653079%)
+[ RUN      ] branchless.random_128_v10
+  128 IDs, 1 batches/sample, actual visibility 10.16%
+[       OK ] branchless.random_128_v10 (mean 0.046us, confidence interval +- 0.248680%)
+[ RUN      ] block8.random_128_v10
+  128 IDs, 1 batches/sample, actual visibility 10.16%
+[       OK ] block8.random_128_v10 (mean 0.037us, confidence interval +- 0.366292%)
+[ RUN      ] scratch.random_128_v10
+  128 IDs, 1 batches/sample, actual visibility 10.16%
+[       OK ] scratch.random_128_v10 (mean 0.049us, confidence interval +- 0.339401%)
+[ RUN      ] branching.random_128_v25
+  128 IDs, 1 batches/sample, actual visibility 25.00%
+[       OK ] branching.random_128_v25 (mean 0.074us, confidence interval +- 0.188622%)
+[ RUN      ] branchless.random_128_v25
+  128 IDs, 1 batches/sample, actual visibility 25.00%
+[       OK ] branchless.random_128_v25 (mean 0.046us, confidence interval +- 0.231165%)
+[ RUN      ] block8.random_128_v25
+  128 IDs, 1 batches/sample, actual visibility 25.00%
+[       OK ] block8.random_128_v25 (mean 0.049us, confidence interval +- 0.369050%)
+[ RUN      ] scratch.random_128_v25
+  128 IDs, 1 batches/sample, actual visibility 25.00%
+[       OK ] scratch.random_128_v25 (mean 0.050us, confidence interval +- 0.378733%)
+[ RUN      ] branching.random_128_v50
+  128 IDs, 1 batches/sample, actual visibility 50.00%
+[       OK ] branching.random_128_v50 (mean 0.077us, confidence interval +- 0.271374%)
+[ RUN      ] branchless.random_128_v50
+  128 IDs, 1 batches/sample, actual visibility 50.00%
+[       OK ] branchless.random_128_v50 (mean 0.046us, confidence interval +- 0.196240%)
+[ RUN      ] block8.random_128_v50
+  128 IDs, 1 batches/sample, actual visibility 50.00%
+[       OK ] block8.random_128_v50 (mean 0.046us, confidence interval +- 0.699440%)
+[ RUN      ] scratch.random_128_v50
+  128 IDs, 1 batches/sample, actual visibility 50.00%
+[       OK ] scratch.random_128_v50 (mean 0.050us, confidence interval +- 0.270468%)
+[ RUN      ] branching.random_128_v75
+  128 IDs, 1 batches/sample, actual visibility 75.00%
+[       OK ] branching.random_128_v75 (mean 0.061us, confidence interval +- 0.237989%)
+[ RUN      ] branchless.random_128_v75
+  128 IDs, 1 batches/sample, actual visibility 75.00%
+[       OK ] branchless.random_128_v75 (mean 0.046us, confidence interval +- 0.200038%)
+[ RUN      ] block8.random_128_v75
+  128 IDs, 1 batches/sample, actual visibility 75.00%
+[       OK ] block8.random_128_v75 (mean 0.037us, confidence interval +- 1.255276%)
+[ RUN      ] scratch.random_128_v75
+  128 IDs, 1 batches/sample, actual visibility 75.00%
+[       OK ] scratch.random_128_v75 (mean 0.051us, confidence interval +- 0.306741%)
+[ RUN      ] branching.random_128_v90
+  128 IDs, 1 batches/sample, actual visibility 89.84%
+[       OK ] branching.random_128_v90 (mean 0.052us, confidence interval +- 0.373876%)
+[ RUN      ] branchless.random_128_v90
+  128 IDs, 1 batches/sample, actual visibility 89.84%
+[       OK ] branchless.random_128_v90 (mean 0.046us, confidence interval +- 0.241515%)
+[ RUN      ] block8.random_128_v90
+  128 IDs, 1 batches/sample, actual visibility 89.84%
+[       OK ] block8.random_128_v90 (mean 0.031us, confidence interval +- 0.566523%)
+[ RUN      ] scratch.random_128_v90
+  128 IDs, 1 batches/sample, actual visibility 89.84%
+[       OK ] scratch.random_128_v90 (mean 0.052us, confidence interval +- 0.287835%)
+[ RUN      ] branching.random_128_v100
+  128 IDs, 1 batches/sample, actual visibility 100.00%
+[       OK ] branching.random_128_v100 (mean 0.061us, confidence interval +- 0.191109%)
+[ RUN      ] branchless.random_128_v100
+  128 IDs, 1 batches/sample, actual visibility 100.00%
+[       OK ] branchless.random_128_v100 (mean 0.046us, confidence interval +- 0.231165%)
+[ RUN      ] block8.random_128_v100
+  128 IDs, 1 batches/sample, actual visibility 100.00%
+[       OK ] block8.random_128_v100 (mean 0.020us, confidence interval +- 0.800635%)
+[ RUN      ] scratch.random_128_v100
+  128 IDs, 1 batches/sample, actual visibility 100.00%
+[       OK ] scratch.random_128_v100 (mean 0.053us, confidence interval +- 0.262100%)
+[ RUN      ] branching.random_256_v00
+  256 IDs, 1 batches/sample, actual visibility 0.00%
+[       OK ] branching.random_256_v00 (mean 0.078us, confidence interval +- 0.222231%)
+[ RUN      ] branchless.random_256_v00
+  256 IDs, 1 batches/sample, actual visibility 0.00%
+[       OK ] branchless.random_256_v00 (mean 0.074us, confidence interval +- 0.110081%)
+[ RUN      ] block8.random_256_v00
+  256 IDs, 1 batches/sample, actual visibility 0.00%
+[       OK ] block8.random_256_v00 (mean 0.022us, confidence interval +- 1.564292%)
+[ RUN      ] scratch.random_256_v00
+  256 IDs, 1 batches/sample, actual visibility 0.00%
+[       OK ] scratch.random_256_v00 (mean 0.075us, confidence interval +- 0.179130%)
+[ RUN      ] branching.random_256_v01
+  256 IDs, 1 batches/sample, actual visibility 1.17%
+[       OK ] branching.random_256_v01 (mean 0.102us, confidence interval +- 0.329942%)
+[ RUN      ] branchless.random_256_v01
+  256 IDs, 1 batches/sample, actual visibility 1.17%
+[       OK ] branchless.random_256_v01 (mean 0.074us, confidence interval +- 0.123370%)
+[ RUN      ] block8.random_256_v01
+  256 IDs, 1 batches/sample, actual visibility 1.17%
+[       OK ] block8.random_256_v01 (mean 0.028us, confidence interval +- 0.395493%)
+[ RUN      ] scratch.random_256_v01
+  256 IDs, 1 batches/sample, actual visibility 1.17%
+[       OK ] scratch.random_256_v01 (mean 0.077us, confidence interval +- 0.267469%)
+[ RUN      ] branching.random_256_v10
+  256 IDs, 1 batches/sample, actual visibility 10.16%
+[       OK ] branching.random_256_v10 (mean 0.150us, confidence interval +- 0.746319%)
+[ RUN      ] branchless.random_256_v10
+  256 IDs, 1 batches/sample, actual visibility 10.16%
+[       OK ] branchless.random_256_v10 (mean 0.074us, confidence interval +- 0.129504%)
+[ RUN      ] block8.random_256_v10
+  256 IDs, 1 batches/sample, actual visibility 10.16%
+[       OK ] block8.random_256_v10 (mean 0.065us, confidence interval +- 0.366408%)
+[ RUN      ] scratch.random_256_v10
+  256 IDs, 1 batches/sample, actual visibility 10.16%
+[       OK ] scratch.random_256_v10 (mean 0.078us, confidence interval +- 0.228522%)
+[ RUN      ] branching.random_256_v25
+  256 IDs, 1 batches/sample, actual visibility 25.00%
+[       OK ] branching.random_256_v25 (mean 0.139us, confidence interval +- 0.268329%)
+[ RUN      ] branchless.random_256_v25
+  256 IDs, 1 batches/sample, actual visibility 25.00%
+[       OK ] branchless.random_256_v25 (mean 0.074us, confidence interval +- 0.117535%)
+[ RUN      ] block8.random_256_v25
+  256 IDs, 1 batches/sample, actual visibility 25.00%
+[       OK ] block8.random_256_v25 (mean 0.080us, confidence interval +- 0.480028%)
+[ RUN      ] scratch.random_256_v25
+  256 IDs, 1 batches/sample, actual visibility 25.00%
+[       OK ] scratch.random_256_v25 (mean 0.077us, confidence interval +- 0.214005%)
+[ RUN      ] branching.random_256_v50
+  256 IDs, 1 batches/sample, actual visibility 50.00%
+[       OK ] branching.random_256_v50 (mean 0.154us, confidence interval +- 0.330032%)
+[ RUN      ] branchless.random_256_v50
+  256 IDs, 1 batches/sample, actual visibility 50.00%
+[       OK ] branchless.random_256_v50 (mean 0.074us, confidence interval +- 0.128187%)
+[ RUN      ] block8.random_256_v50
+  256 IDs, 1 batches/sample, actual visibility 50.00%
+[       OK ] block8.random_256_v50 (mean 0.091us, confidence interval +- 0.637068%)
+[ RUN      ] scratch.random_256_v50
+  256 IDs, 1 batches/sample, actual visibility 50.00%
+[       OK ] scratch.random_256_v50 (mean 0.080us, confidence interval +- 0.237757%)
+[ RUN      ] branching.random_256_v75
+  256 IDs, 1 batches/sample, actual visibility 75.00%
+[       OK ] branching.random_256_v75 (mean 0.110us, confidence interval +- 0.271530%)
+[ RUN      ] branchless.random_256_v75
+  256 IDs, 1 batches/sample, actual visibility 75.00%
+[       OK ] branchless.random_256_v75 (mean 0.074us, confidence interval +- 0.127428%)
+[ RUN      ] block8.random_256_v75
+  256 IDs, 1 batches/sample, actual visibility 75.00%
+[       OK ] block8.random_256_v75 (mean 0.069us, confidence interval +- 0.395945%)
+[ RUN      ] scratch.random_256_v75
+  256 IDs, 1 batches/sample, actual visibility 75.00%
+[       OK ] scratch.random_256_v75 (mean 0.087us, confidence interval +- 0.153397%)
+[ RUN      ] branching.random_256_v90
+  256 IDs, 1 batches/sample, actual visibility 89.84%
+[       OK ] branching.random_256_v90 (mean 0.100us, confidence interval +- 0.195640%)
+[ RUN      ] branchless.random_256_v90
+  256 IDs, 1 batches/sample, actual visibility 89.84%
+[       OK ] branchless.random_256_v90 (mean 0.074us, confidence interval +- 0.161336%)
+[ RUN      ] block8.random_256_v90
+  256 IDs, 1 batches/sample, actual visibility 89.84%
+[       OK ] block8.random_256_v90 (mean 0.051us, confidence interval +- 0.739309%)
+[ RUN      ] scratch.random_256_v90
+  256 IDs, 1 batches/sample, actual visibility 89.84%
+[       OK ] scratch.random_256_v90 (mean 0.085us, confidence interval +- 0.422764%)
+[ RUN      ] branching.random_256_v100
+  256 IDs, 1 batches/sample, actual visibility 100.00%
+[       OK ] branching.random_256_v100 (mean 0.106us, confidence interval +- 0.145324%)
+[ RUN      ] branchless.random_256_v100
+  256 IDs, 1 batches/sample, actual visibility 100.00%
+[       OK ] branchless.random_256_v100 (mean 0.076us, confidence interval +- 0.119740%)
+[ RUN      ] block8.random_256_v100
+  256 IDs, 1 batches/sample, actual visibility 100.00%
+[       OK ] block8.random_256_v100 (mean 0.034us, confidence interval +- 0.396590%)
+[ RUN      ] scratch.random_256_v100
+  256 IDs, 1 batches/sample, actual visibility 100.00%
+[       OK ] scratch.random_256_v100 (mean 0.085us, confidence interval +- 0.160364%)
+[ RUN      ] branching.random_1k_v00
+  1024 IDs, 1 batches/sample, actual visibility 0.00%
+[       OK ] branching.random_1k_v00 (mean 0.258us, confidence interval +- 2.385503%)
+[ RUN      ] branchless.random_1k_v00
+  1024 IDs, 1 batches/sample, actual visibility 0.00%
+[       OK ] branchless.random_1k_v00 (mean 0.247us, confidence interval +- 0.038743%)
+[ RUN      ] block8.random_1k_v00
+  1024 IDs, 1 batches/sample, actual visibility 0.00%
+[       OK ] block8.random_1k_v00 (mean 0.052us, confidence interval +- 0.305215%)
+[ RUN      ] scratch.random_1k_v00
+  1024 IDs, 1 batches/sample, actual visibility 0.00%
+[       OK ] scratch.random_1k_v00 (mean 0.277us, confidence interval +- 0.051443%)
+[ RUN      ] branching.random_1k_v01
+  1024 IDs, 1 batches/sample, actual visibility 0.98%
+[       OK ] branching.random_1k_v01 (mean 0.354us, confidence interval +- 0.230284%)
+[ RUN      ] branchless.random_1k_v01
+  1024 IDs, 1 batches/sample, actual visibility 0.98%
+[       OK ] branchless.random_1k_v01 (mean 0.245us, confidence interval +- 0.141315%)
+[ RUN      ] block8.random_1k_v01
+  1024 IDs, 1 batches/sample, actual visibility 0.98%
+[       OK ] block8.random_1k_v01 (mean 0.080us, confidence interval +- 0.317460%)
+[ RUN      ] scratch.random_1k_v01
+  1024 IDs, 1 batches/sample, actual visibility 0.98%
+[       OK ] scratch.random_1k_v01 (mean 0.284us, confidence interval +- 0.063906%)
+[ RUN      ] branching.random_1k_v10
+  1024 IDs, 1 batches/sample, actual visibility 9.96%
+[       OK ] branching.random_1k_v10 (mean 0.583us, confidence interval +- 1.398421%)
+[ RUN      ] branchless.random_1k_v10
+  1024 IDs, 1 batches/sample, actual visibility 9.96%
+[       OK ] branchless.random_1k_v10 (mean 0.246us, confidence interval +- 0.058228%)
+[ RUN      ] block8.random_1k_v10
+  1024 IDs, 1 batches/sample, actual visibility 9.96%
+[       OK ] block8.random_1k_v10 (mean 0.242us, confidence interval +- 0.055065%)
+[ RUN      ] scratch.random_1k_v10
+  1024 IDs, 1 batches/sample, actual visibility 9.96%
+[       OK ] scratch.random_1k_v10 (mean 0.281us, confidence interval +- 0.116608%)
+[ RUN      ] branching.random_1k_v25
+  1024 IDs, 1 batches/sample, actual visibility 25.00%
+[       OK ] branching.random_1k_v25 (mean 0.626us, confidence interval +- 0.292005%)
+[ RUN      ] branchless.random_1k_v25
+  1024 IDs, 1 batches/sample, actual visibility 25.00%
+[       OK ] branchless.random_1k_v25 (mean 0.255us, confidence interval +- 0.663557%)
+[ RUN      ] block8.random_1k_v25
+  1024 IDs, 1 batches/sample, actual visibility 25.00%
+[       OK ] block8.random_1k_v25 (mean 0.369us, confidence interval +- 1.785753%)
+[ RUN      ] scratch.random_1k_v25
+  1024 IDs, 1 batches/sample, actual visibility 25.00%
+[       OK ] scratch.random_1k_v25 (mean 0.305us, confidence interval +- 0.112733%)
+[ RUN      ] branching.random_1k_v50
+  1024 IDs, 1 batches/sample, actual visibility 50.00%
+[       OK ] branching.random_1k_v50 (mean 0.660us, confidence interval +- 1.548895%)
+[ RUN      ] branchless.random_1k_v50
+  1024 IDs, 1 batches/sample, actual visibility 50.00%
+[       OK ] branchless.random_1k_v50 (mean 0.243us, confidence interval +- 0.145135%)
+[ RUN      ] block8.random_1k_v50
+  1024 IDs, 1 batches/sample, actual visibility 50.00%
+[       OK ] block8.random_1k_v50 (mean 0.344us, confidence interval +- 0.340450%)
+[ RUN      ] scratch.random_1k_v50
+  1024 IDs, 1 batches/sample, actual visibility 50.00%
+[       OK ] scratch.random_1k_v50 (mean 0.309us, confidence interval +- 0.075986%)
+[ RUN      ] branching.random_1k_v75
+  1024 IDs, 1 batches/sample, actual visibility 75.00%
+[       OK ] branching.random_1k_v75 (mean 0.452us, confidence interval +- 0.369535%)
+[ RUN      ] branchless.random_1k_v75
+  1024 IDs, 1 batches/sample, actual visibility 75.00%
+[       OK ] branchless.random_1k_v75 (mean 0.258us, confidence interval +- 0.315497%)
+[ RUN      ] block8.random_1k_v75
+  1024 IDs, 1 batches/sample, actual visibility 75.00%
+[       OK ] block8.random_1k_v75 (mean 0.255us, confidence interval +- 0.370079%)
+[ RUN      ] scratch.random_1k_v75
+  1024 IDs, 1 batches/sample, actual visibility 75.00%
+[       OK ] scratch.random_1k_v75 (mean 0.307us, confidence interval +- 0.083606%)
+[ RUN      ] branching.random_1k_v90
+  1024 IDs, 1 batches/sample, actual visibility 90.04%
+[       OK ] branching.random_1k_v90 (mean 0.392us, confidence interval +- 0.865881%)
+[ RUN      ] branchless.random_1k_v90
+  1024 IDs, 1 batches/sample, actual visibility 90.04%
+[       OK ] branchless.random_1k_v90 (mean 0.263us, confidence interval +- 0.156972%)
+[ RUN      ] block8.random_1k_v90
+  1024 IDs, 1 batches/sample, actual visibility 90.04%
+[       OK ] block8.random_1k_v90 (mean 0.187us, confidence interval +- 0.237880%)
+[ RUN      ] scratch.random_1k_v90
+  1024 IDs, 1 batches/sample, actual visibility 90.04%
+[       OK ] scratch.random_1k_v90 (mean 0.317us, confidence interval +- 0.067501%)
+[ RUN      ] branching.random_1k_v100
+  1024 IDs, 1 batches/sample, actual visibility 100.00%
+[       OK ] branching.random_1k_v100 (mean 0.397us, confidence interval +- 0.107312%)
+[ RUN      ] branchless.random_1k_v100
+  1024 IDs, 1 batches/sample, actual visibility 100.00%
+[       OK ] branchless.random_1k_v100 (mean 0.265us, confidence interval +- 0.038786%)
+[ RUN      ] block8.random_1k_v100
+  1024 IDs, 1 batches/sample, actual visibility 100.00%
+[       OK ] block8.random_1k_v100 (mean 0.080us, confidence interval +- 0.293850%)
+[ RUN      ] scratch.random_1k_v100
+  1024 IDs, 1 batches/sample, actual visibility 100.00%
+[       OK ] scratch.random_1k_v100 (mean 0.326us, confidence interval +- 0.061269%)
+[ RUN      ] branching.random_16k_v00
+  16384 IDs, 1 batches/sample, actual visibility 0.00%
+[       OK ] branching.random_16k_v00 (mean 4.076us, confidence interval +- 1.265818%)
+[ RUN      ] branchless.random_16k_v00
+  16384 IDs, 1 batches/sample, actual visibility 0.00%
+[       OK ] branchless.random_16k_v00 (mean 3.918us, confidence interval +- 1.157955%)
+[ RUN      ] block8.random_16k_v00
+  16384 IDs, 1 batches/sample, actual visibility 0.00%
+[       OK ] block8.random_16k_v00 (mean 0.490us, confidence interval +- 0.052255%)
+[ RUN      ] scratch.random_16k_v00
+  16384 IDs, 1 batches/sample, actual visibility 0.00%
+[       OK ] scratch.random_16k_v00 (mean 4.458us, confidence interval +- 1.070788%)
+[ RUN      ] branching.random_16k_v01
+  16384 IDs, 1 batches/sample, actual visibility 1.00%
+[       OK ] branching.random_16k_v01 (mean 5.958us, confidence interval +- 1.636127%)
+[ RUN      ] branchless.random_16k_v01
+  16384 IDs, 1 batches/sample, actual visibility 1.00%
+[       OK ] branchless.random_16k_v01 (mean 3.974us, confidence interval +- 1.185527%)
+[ RUN      ] block8.random_16k_v01
+  16384 IDs, 1 batches/sample, actual visibility 1.00%
+[       OK ] block8.random_16k_v01 (mean 1.083us, confidence interval +- 0.143265%)
+[ RUN      ] scratch.random_16k_v01
+  16384 IDs, 1 batches/sample, actual visibility 1.00%
+[       OK ] scratch.random_16k_v01 (mean 4.734us, confidence interval +- 1.101870%)
+[ RUN      ] branching.random_16k_v10
+  16384 IDs, 1 batches/sample, actual visibility 10.00%
+[       OK ] branching.random_16k_v10 (mean 19.345us, confidence interval +- 0.539039%)
+[ RUN      ] branchless.random_16k_v10
+  16384 IDs, 1 batches/sample, actual visibility 10.00%
+[       OK ] branchless.random_16k_v10 (mean 3.923us, confidence interval +- 1.111634%)
+[ RUN      ] block8.random_16k_v10
+  16384 IDs, 1 batches/sample, actual visibility 10.00%
+[       OK ] block8.random_16k_v10 (mean 4.660us, confidence interval +- 1.600396%)
+[ RUN      ] scratch.random_16k_v10
+  16384 IDs, 1 batches/sample, actual visibility 10.00%
+[       OK ] scratch.random_16k_v10 (mean 4.763us, confidence interval +- 0.603423%)
+[ RUN      ] branching.random_16k_v25
+  16384 IDs, 1 batches/sample, actual visibility 25.00%
+[       OK ] branching.random_16k_v25 (mean 29.483us, confidence interval +- 0.737374%)
+[ RUN      ] branchless.random_16k_v25
+  16384 IDs, 1 batches/sample, actual visibility 25.00%
+[       OK ] branchless.random_16k_v25 (mean 3.959us, confidence interval +- 0.902116%)
+[ RUN      ] block8.random_16k_v25
+  16384 IDs, 1 batches/sample, actual visibility 25.00%
+[       OK ] block8.random_16k_v25 (mean 5.947us, confidence interval +- 0.751025%)
+[ RUN      ] scratch.random_16k_v25
+  16384 IDs, 1 batches/sample, actual visibility 25.00%
+[       OK ] scratch.random_16k_v25 (mean 4.947us, confidence interval +- 0.781748%)
+[ RUN      ] branching.random_16k_v50
+  16384 IDs, 1 batches/sample, actual visibility 50.00%
+[       OK ] branching.random_16k_v50 (mean 48.139us, confidence interval +- 0.573329%)
+[ RUN      ] branchless.random_16k_v50
+  16384 IDs, 1 batches/sample, actual visibility 50.00%
+[       OK ] branchless.random_16k_v50 (mean 3.969us, confidence interval +- 0.690902%)
+[ RUN      ] block8.random_16k_v50
+  16384 IDs, 1 batches/sample, actual visibility 50.00%
+confidence interval 2.769275% exceeds maximum permitted 2.500000%
+[  FAILED  ] block8.random_16k_v50 (mean 8.265us, confidence interval +- 2.769275%)
+[ RUN      ] scratch.random_16k_v50
+  16384 IDs, 1 batches/sample, actual visibility 50.00%
+[       OK ] scratch.random_16k_v50 (mean 5.095us, confidence interval +- 0.651789%)
+[ RUN      ] branching.random_16k_v75
+  16384 IDs, 1 batches/sample, actual visibility 75.00%
+[       OK ] branching.random_16k_v75 (mean 28.519us, confidence interval +- 0.711033%)
+[ RUN      ] branchless.random_16k_v75
+  16384 IDs, 1 batches/sample, actual visibility 75.00%
+[       OK ] branchless.random_16k_v75 (mean 3.986us, confidence interval +- 0.623745%)
+[ RUN      ] block8.random_16k_v75
+  16384 IDs, 1 batches/sample, actual visibility 75.00%
+[       OK ] block8.random_16k_v75 (mean 13.639us, confidence interval +- 0.396896%)
+[ RUN      ] scratch.random_16k_v75
+  16384 IDs, 1 batches/sample, actual visibility 75.00%
+[       OK ] scratch.random_16k_v75 (mean 5.206us, confidence interval +- 0.483966%)
+[ RUN      ] branching.random_16k_v90
+  16384 IDs, 1 batches/sample, actual visibility 90.00%
+[       OK ] branching.random_16k_v90 (mean 15.373us, confidence interval +- 1.414373%)
+[ RUN      ] branchless.random_16k_v90
+  16384 IDs, 1 batches/sample, actual visibility 90.00%
+[       OK ] branchless.random_16k_v90 (mean 4.006us, confidence interval +- 0.675417%)
+[ RUN      ] block8.random_16k_v90
+  16384 IDs, 1 batches/sample, actual visibility 90.00%
+[       OK ] block8.random_16k_v90 (mean 3.328us, confidence interval +- 1.009235%)
+[ RUN      ] scratch.random_16k_v90
+  16384 IDs, 1 batches/sample, actual visibility 90.00%
+[       OK ] scratch.random_16k_v90 (mean 5.221us, confidence interval +- 0.646805%)
+[ RUN      ] branching.random_16k_v100
+  16384 IDs, 1 batches/sample, actual visibility 100.00%
+[       OK ] branching.random_16k_v100 (mean 6.248us, confidence interval +- 0.508616%)
+[ RUN      ] branchless.random_16k_v100
+  16384 IDs, 1 batches/sample, actual visibility 100.00%
+[       OK ] branchless.random_16k_v100 (mean 3.977us, confidence interval +- 1.047893%)
+[ RUN      ] block8.random_16k_v100
+  16384 IDs, 1 batches/sample, actual visibility 100.00%
+[       OK ] block8.random_16k_v100 (mean 1.700us, confidence interval +- 1.688815%)
+[ RUN      ] scratch.random_16k_v100
+  16384 IDs, 1 batches/sample, actual visibility 100.00%
+[       OK ] scratch.random_16k_v100 (mean 4.728us, confidence interval +- 0.713899%)
+[ RUN      ] branching.random_100k_v00
+  100000 IDs, 1 batches/sample, actual visibility 0.00%
+[       OK ] branching.random_100k_v00 (mean 23.016us, confidence interval +- 0.329411%)
+[ RUN      ] branchless.random_100k_v00
+  100000 IDs, 1 batches/sample, actual visibility 0.00%
+[       OK ] branchless.random_100k_v00 (mean 24.020us, confidence interval +- 1.479526%)
+[ RUN      ] block8.random_100k_v00
+  100000 IDs, 1 batches/sample, actual visibility 0.00%
+[       OK ] block8.random_100k_v00 (mean 3.058us, confidence interval +- 1.320172%)
+[ RUN      ] scratch.random_100k_v00
+  100000 IDs, 1 batches/sample, actual visibility 0.00%
+[       OK ] scratch.random_100k_v00 (mean 27.324us, confidence interval +- 0.373155%)
+[ RUN      ] branching.random_100k_v01
+  100000 IDs, 1 batches/sample, actual visibility 1.00%
+[       OK ] branching.random_100k_v01 (mean 36.508us, confidence interval +- 0.364003%)
+[ RUN      ] branchless.random_100k_v01
+  100000 IDs, 1 batches/sample, actual visibility 1.00%
+[       OK ] branchless.random_100k_v01 (mean 24.361us, confidence interval +- 1.356546%)
+[ RUN      ] block8.random_100k_v01
+  100000 IDs, 1 batches/sample, actual visibility 1.00%
+[       OK ] block8.random_100k_v01 (mean 6.939us, confidence interval +- 1.273142%)
+[ RUN      ] scratch.random_100k_v01
+  100000 IDs, 1 batches/sample, actual visibility 1.00%
+[       OK ] scratch.random_100k_v01 (mean 29.005us, confidence interval +- 0.745851%)
+[ RUN      ] branching.random_100k_v10
+  100000 IDs, 1 batches/sample, actual visibility 10.00%
+[       OK ] branching.random_100k_v10 (mean 135.690us, confidence interval +- 0.265612%)
+[ RUN      ] branchless.random_100k_v10
+  100000 IDs, 1 batches/sample, actual visibility 10.00%
+[       OK ] branchless.random_100k_v10 (mean 24.383us, confidence interval +- 1.068302%)
+[ RUN      ] block8.random_100k_v10
+  100000 IDs, 1 batches/sample, actual visibility 10.00%
+[       OK ] block8.random_100k_v10 (mean 87.530us, confidence interval +- 0.267303%)
+[ RUN      ] scratch.random_100k_v10
+  100000 IDs, 1 batches/sample, actual visibility 10.00%
+[       OK ] scratch.random_100k_v10 (mean 28.723us, confidence interval +- 0.355557%)
+[ RUN      ] branching.random_100k_v25
+  100000 IDs, 1 batches/sample, actual visibility 25.00%
+[       OK ] branching.random_100k_v25 (mean 237.471us, confidence interval +- 0.449612%)
+[ RUN      ] branchless.random_100k_v25
+  100000 IDs, 1 batches/sample, actual visibility 25.00%
+[       OK ] branchless.random_100k_v25 (mean 24.160us, confidence interval +- 0.359674%)
+[ RUN      ] block8.random_100k_v25
+  100000 IDs, 1 batches/sample, actual visibility 25.00%
+[       OK ] block8.random_100k_v25 (mean 159.700us, confidence interval +- 0.620403%)
+[ RUN      ] scratch.random_100k_v25
+  100000 IDs, 1 batches/sample, actual visibility 25.00%
+[       OK ] scratch.random_100k_v25 (mean 29.922us, confidence interval +- 0.285353%)
+[ RUN      ] branching.random_100k_v50
+  100000 IDs, 1 batches/sample, actual visibility 50.00%
+[       OK ] branching.random_100k_v50 (mean 340.197us, confidence interval +- 0.480125%)
+[ RUN      ] branchless.random_100k_v50
+  100000 IDs, 1 batches/sample, actual visibility 50.00%
+[       OK ] branchless.random_100k_v50 (mean 24.082us, confidence interval +- 0.296471%)
+[ RUN      ] block8.random_100k_v50
+  100000 IDs, 1 batches/sample, actual visibility 50.00%
+[       OK ] block8.random_100k_v50 (mean 276.698us, confidence interval +- 0.410638%)
+[ RUN      ] scratch.random_100k_v50
+  100000 IDs, 1 batches/sample, actual visibility 50.00%
+[       OK ] scratch.random_100k_v50 (mean 30.916us, confidence interval +- 0.346083%)
+[ RUN      ] branching.random_100k_v75
+  100000 IDs, 1 batches/sample, actual visibility 75.00%
+[       OK ] branching.random_100k_v75 (mean 246.202us, confidence interval +- 0.603634%)
+[ RUN      ] branchless.random_100k_v75
+  100000 IDs, 1 batches/sample, actual visibility 75.00%
+[       OK ] branchless.random_100k_v75 (mean 25.955us, confidence interval +- 2.413000%)
+[ RUN      ] block8.random_100k_v75
+  100000 IDs, 1 batches/sample, actual visibility 75.00%
+[       OK ] block8.random_100k_v75 (mean 171.975us, confidence interval +- 0.521297%)
+[ RUN      ] scratch.random_100k_v75
+  100000 IDs, 1 batches/sample, actual visibility 75.00%
+[       OK ] scratch.random_100k_v75 (mean 31.906us, confidence interval +- 0.296734%)
+[ RUN      ] branching.random_100k_v90
+  100000 IDs, 1 batches/sample, actual visibility 90.00%
+[       OK ] branching.random_100k_v90 (mean 145.473us, confidence interval +- 0.507928%)
+[ RUN      ] branchless.random_100k_v90
+  100000 IDs, 1 batches/sample, actual visibility 90.00%
+[       OK ] branchless.random_100k_v90 (mean 25.411us, confidence interval +- 0.289950%)
+[ RUN      ] block8.random_100k_v90
+  100000 IDs, 1 batches/sample, actual visibility 90.00%
+[       OK ] block8.random_100k_v90 (mean 99.708us, confidence interval +- 0.336169%)
+[ RUN      ] scratch.random_100k_v90
+  100000 IDs, 1 batches/sample, actual visibility 90.00%
+[       OK ] scratch.random_100k_v90 (mean 33.722us, confidence interval +- 1.007007%)
+[ RUN      ] branching.random_100k_v100
+  100000 IDs, 1 batches/sample, actual visibility 100.00%
+[       OK ] branching.random_100k_v100 (mean 39.860us, confidence interval +- 0.725441%)
+[ RUN      ] branchless.random_100k_v100
+  100000 IDs, 1 batches/sample, actual visibility 100.00%
+[       OK ] branchless.random_100k_v100 (mean 25.640us, confidence interval +- 0.293347%)
+[ RUN      ] block8.random_100k_v100
+  100000 IDs, 1 batches/sample, actual visibility 100.00%
+[       OK ] block8.random_100k_v100 (mean 10.250us, confidence interval +- 0.323980%)
+[ RUN      ] scratch.random_100k_v100
+  100000 IDs, 1 batches/sample, actual visibility 100.00%
+[       OK ] scratch.random_100k_v100 (mean 32.838us, confidence interval +- 0.269108%)
+[ RUN      ] branching.clustered_256_v00
+  256 IDs, 1 batches/sample, actual visibility 0.00%
+[       OK ] branching.clustered_256_v00 (mean 0.086us, confidence interval +- 0.199320%)
+[ RUN      ] branchless.clustered_256_v00
+  256 IDs, 1 batches/sample, actual visibility 0.00%
+[       OK ] branchless.clustered_256_v00 (mean 0.081us, confidence interval +- 0.141798%)
+[ RUN      ] block8.clustered_256_v00
+  256 IDs, 1 batches/sample, actual visibility 0.00%
+[       OK ] block8.clustered_256_v00 (mean 0.024us, confidence interval +- 0.826397%)
+[ RUN      ] scratch.clustered_256_v00
+  256 IDs, 1 batches/sample, actual visibility 0.00%
+[       OK ] scratch.clustered_256_v00 (mean 0.085us, confidence interval +- 0.417518%)
+[ RUN      ] branching.clustered_256_v01
+  256 IDs, 1 batches/sample, actual visibility 1.56%
+[       OK ] branching.clustered_256_v01 (mean 0.125us, confidence interval +- 0.147171%)
+[ RUN      ] branchless.clustered_256_v01
+  256 IDs, 1 batches/sample, actual visibility 1.56%
+[       OK ] branchless.clustered_256_v01 (mean 0.083us, confidence interval +- 0.128116%)
+[ RUN      ] block8.clustered_256_v01
+  256 IDs, 1 batches/sample, actual visibility 1.56%
+[       OK ] block8.clustered_256_v01 (mean 0.037us, confidence interval +- 0.638852%)
+[ RUN      ] scratch.clustered_256_v01
+  256 IDs, 1 batches/sample, actual visibility 1.56%
+[       OK ] scratch.clustered_256_v01 (mean 0.086us, confidence interval +- 0.227094%)
+[ RUN      ] branching.clustered_256_v10
+  256 IDs, 1 batches/sample, actual visibility 9.38%
+[       OK ] branching.clustered_256_v10 (mean 0.131us, confidence interval +- 0.266128%)
+[ RUN      ] branchless.clustered_256_v10
+  256 IDs, 1 batches/sample, actual visibility 9.38%
+[       OK ] branchless.clustered_256_v10 (mean 0.083us, confidence interval +- 0.118589%)
+[ RUN      ] block8.clustered_256_v10
+  256 IDs, 1 batches/sample, actual visibility 9.38%
+[       OK ] block8.clustered_256_v10 (mean 0.028us, confidence interval +- 0.502222%)
+[ RUN      ] scratch.clustered_256_v10
+  256 IDs, 1 batches/sample, actual visibility 9.38%
+[       OK ] scratch.clustered_256_v10 (mean 0.088us, confidence interval +- 0.166623%)
+[ RUN      ] branching.clustered_256_v25
+  256 IDs, 1 batches/sample, actual visibility 25.00%
+[       OK ] branching.clustered_256_v25 (mean 0.145us, confidence interval +- 0.218740%)
+[ RUN      ] branchless.clustered_256_v25
+  256 IDs, 1 batches/sample, actual visibility 25.00%
+[       OK ] branchless.clustered_256_v25 (mean 0.083us, confidence interval +- 0.151411%)
+[ RUN      ] block8.clustered_256_v25
+  256 IDs, 1 batches/sample, actual visibility 25.00%
+[       OK ] block8.clustered_256_v25 (mean 0.026us, confidence interval +- 0.669044%)
+[ RUN      ] scratch.clustered_256_v25
+  256 IDs, 1 batches/sample, actual visibility 25.00%
+[       OK ] scratch.clustered_256_v25 (mean 0.087us, confidence interval +- 0.174167%)
+[ RUN      ] branching.clustered_256_v50
+  256 IDs, 1 batches/sample, actual visibility 50.00%
+[       OK ] branching.clustered_256_v50 (mean 0.168us, confidence interval +- 0.336370%)
+[ RUN      ] branchless.clustered_256_v50
+  256 IDs, 1 batches/sample, actual visibility 50.00%
+[       OK ] branchless.clustered_256_v50 (mean 0.083us, confidence interval +- 0.133564%)
+[ RUN      ] block8.clustered_256_v50
+  256 IDs, 1 batches/sample, actual visibility 50.00%
+[       OK ] block8.clustered_256_v50 (mean 0.030us, confidence interval +- 0.696103%)
+[ RUN      ] scratch.clustered_256_v50
+  256 IDs, 1 batches/sample, actual visibility 50.00%
+[       OK ] scratch.clustered_256_v50 (mean 0.090us, confidence interval +- 0.274773%)
+[ RUN      ] branching.clustered_256_v75
+  256 IDs, 1 batches/sample, actual visibility 75.00%
+[       OK ] branching.clustered_256_v75 (mean 0.168us, confidence interval +- 0.114785%)
+[ RUN      ] branchless.clustered_256_v75
+  256 IDs, 1 batches/sample, actual visibility 75.00%
+[       OK ] branchless.clustered_256_v75 (mean 0.083us, confidence interval +- 0.128716%)
+[ RUN      ] block8.clustered_256_v75
+  256 IDs, 1 batches/sample, actual visibility 75.00%
+[       OK ] block8.clustered_256_v75 (mean 0.031us, confidence interval +- 0.795822%)
+[ RUN      ] scratch.clustered_256_v75
+  256 IDs, 1 batches/sample, actual visibility 75.00%
+[       OK ] scratch.clustered_256_v75 (mean 0.093us, confidence interval +- 0.197732%)
+[ RUN      ] branching.clustered_256_v90
+  256 IDs, 1 batches/sample, actual visibility 90.62%
+[       OK ] branching.clustered_256_v90 (mean 0.157us, confidence interval +- 0.090108%)
+[ RUN      ] branchless.clustered_256_v90
+  256 IDs, 1 batches/sample, actual visibility 90.62%
+[       OK ] branchless.clustered_256_v90 (mean 0.081us, confidence interval +- 0.143781%)
+[ RUN      ] block8.clustered_256_v90
+  256 IDs, 1 batches/sample, actual visibility 90.62%
+[       OK ] block8.clustered_256_v90 (mean 0.038us, confidence interval +- 0.399671%)
+[ RUN      ] scratch.clustered_256_v90
+  256 IDs, 1 batches/sample, actual visibility 90.62%
+[       OK ] scratch.clustered_256_v90 (mean 0.091us, confidence interval +- 0.198477%)
+[ RUN      ] branching.clustered_256_v100
+  256 IDs, 1 batches/sample, actual visibility 100.00%
+[       OK ] branching.clustered_256_v100 (mean 0.120us, confidence interval +- 0.298934%)
+[ RUN      ] branchless.clustered_256_v100
+  256 IDs, 1 batches/sample, actual visibility 100.00%
+[       OK ] branchless.clustered_256_v100 (mean 0.083us, confidence interval +- 0.110517%)
+[ RUN      ] block8.clustered_256_v100
+  256 IDs, 1 batches/sample, actual visibility 100.00%
+[       OK ] block8.clustered_256_v100 (mean 0.037us, confidence interval +- 0.337647%)
+[ RUN      ] scratch.clustered_256_v100
+  256 IDs, 1 batches/sample, actual visibility 100.00%
+[       OK ] scratch.clustered_256_v100 (mean 0.094us, confidence interval +- 0.112056%)
+[ RUN      ] branching.alternating_256_v00
+  256 IDs, 1 batches/sample, actual visibility 0.00%
+[       OK ] branching.alternating_256_v00 (mean 0.088us, confidence interval +- 0.230494%)
+[ RUN      ] branchless.alternating_256_v00
+  256 IDs, 1 batches/sample, actual visibility 0.00%
+[       OK ] branchless.alternating_256_v00 (mean 0.083us, confidence interval +- 0.215383%)
+[ RUN      ] block8.alternating_256_v00
+  256 IDs, 1 batches/sample, actual visibility 0.00%
+[       OK ] block8.alternating_256_v00 (mean 0.024us, confidence interval +- 0.914540%)
+[ RUN      ] scratch.alternating_256_v00
+  256 IDs, 1 batches/sample, actual visibility 0.00%
+[       OK ] scratch.alternating_256_v00 (mean 0.085us, confidence interval +- 0.128862%)
+[ RUN      ] branching.alternating_256_v01
+  256 IDs, 1 batches/sample, actual visibility 0.78%
+[       OK ] branching.alternating_256_v01 (mean 0.112us, confidence interval +- 0.215072%)
+[ RUN      ] branchless.alternating_256_v01
+  256 IDs, 1 batches/sample, actual visibility 0.78%
+[       OK ] branchless.alternating_256_v01 (mean 0.083us, confidence interval +- 0.113611%)
+[ RUN      ] block8.alternating_256_v01
+  256 IDs, 1 batches/sample, actual visibility 0.78%
+[       OK ] block8.alternating_256_v01 (mean 0.030us, confidence interval +- 0.756991%)
+[ RUN      ] scratch.alternating_256_v01
+  256 IDs, 1 batches/sample, actual visibility 0.78%
+[       OK ] scratch.alternating_256_v01 (mean 0.087us, confidence interval +- 0.204282%)
+[ RUN      ] branching.alternating_256_v10
+  256 IDs, 1 batches/sample, actual visibility 9.77%
+[       OK ] branching.alternating_256_v10 (mean 0.151us, confidence interval +- 0.505298%)
+[ RUN      ] branchless.alternating_256_v10
+  256 IDs, 1 batches/sample, actual visibility 9.77%
+[       OK ] branchless.alternating_256_v10 (mean 0.083us, confidence interval +- 0.154808%)
+[ RUN      ] block8.alternating_256_v10
+  256 IDs, 1 batches/sample, actual visibility 9.77%
+[       OK ] block8.alternating_256_v10 (mean 0.095us, confidence interval +- 0.209126%)
+[ RUN      ] scratch.alternating_256_v10
+  256 IDs, 1 batches/sample, actual visibility 9.77%
+[       OK ] scratch.alternating_256_v10 (mean 0.087us, confidence interval +- 0.143963%)
+[ RUN      ] branching.alternating_256_v25
+  256 IDs, 1 batches/sample, actual visibility 25.00%
+[       OK ] branching.alternating_256_v25 (mean 0.089us, confidence interval +- 0.092981%)
+[ RUN      ] branchless.alternating_256_v25
+  256 IDs, 1 batches/sample, actual visibility 25.00%
+[       OK ] branchless.alternating_256_v25 (mean 0.083us, confidence interval +- 0.135852%)
+[ RUN      ] block8.alternating_256_v25
+  256 IDs, 1 batches/sample, actual visibility 25.00%
+[       OK ] block8.alternating_256_v25 (mean 0.078us, confidence interval +- 0.258530%)
+[ RUN      ] scratch.alternating_256_v25
+  256 IDs, 1 batches/sample, actual visibility 25.00%
+[       OK ] scratch.alternating_256_v25 (mean 0.088us, confidence interval +- 0.145542%)
+[ RUN      ] branching.alternating_256_v50
+  256 IDs, 1 batches/sample, actual visibility 50.00%
+[       OK ] branching.alternating_256_v50 (mean 0.101us, confidence interval +- 0.134477%)
+[ RUN      ] branchless.alternating_256_v50
+  256 IDs, 1 batches/sample, actual visibility 50.00%
+[       OK ] branchless.alternating_256_v50 (mean 0.083us, confidence interval +- 0.151283%)
+[ RUN      ] block8.alternating_256_v50
+  256 IDs, 1 batches/sample, actual visibility 50.00%
+[       OK ] block8.alternating_256_v50 (mean 0.078us, confidence interval +- 0.330190%)
+[ RUN      ] scratch.alternating_256_v50
+  256 IDs, 1 batches/sample, actual visibility 50.00%
+[       OK ] scratch.alternating_256_v50 (mean 0.091us, confidence interval +- 0.159832%)
+[ RUN      ] branching.alternating_256_v75
+  256 IDs, 1 batches/sample, actual visibility 75.00%
+[       OK ] branching.alternating_256_v75 (mean 0.109us, confidence interval +- 0.166441%)
+[ RUN      ] branchless.alternating_256_v75
+  256 IDs, 1 batches/sample, actual visibility 75.00%
+[       OK ] branchless.alternating_256_v75 (mean 0.083us, confidence interval +- 0.119075%)
+[ RUN      ] block8.alternating_256_v75
+  256 IDs, 1 batches/sample, actual visibility 75.00%
+[       OK ] block8.alternating_256_v75 (mean 0.084us, confidence interval +- 0.264801%)
+[ RUN      ] scratch.alternating_256_v75
+  256 IDs, 1 batches/sample, actual visibility 75.00%
+[       OK ] scratch.alternating_256_v75 (mean 0.093us, confidence interval +- 0.177792%)
+[ RUN      ] branching.alternating_256_v90
+  256 IDs, 1 batches/sample, actual visibility 89.84%
+[       OK ] branching.alternating_256_v90 (mean 0.111us, confidence interval +- 0.173481%)
+[ RUN      ] branchless.alternating_256_v90
+  256 IDs, 1 batches/sample, actual visibility 89.84%
+[       OK ] branchless.alternating_256_v90 (mean 0.083us, confidence interval +- 0.149361%)
+[ RUN      ] block8.alternating_256_v90
+  256 IDs, 1 batches/sample, actual visibility 89.84%
+[       OK ] block8.alternating_256_v90 (mean 0.076us, confidence interval +- 0.404016%)
+[ RUN      ] scratch.alternating_256_v90
+  256 IDs, 1 batches/sample, actual visibility 89.84%
+[       OK ] scratch.alternating_256_v90 (mean 0.096us, confidence interval +- 0.142495%)
+[ RUN      ] branching.alternating_256_v100
+  256 IDs, 1 batches/sample, actual visibility 100.00%
+[       OK ] branching.alternating_256_v100 (mean 0.114us, confidence interval +- 0.166908%)
+[ RUN      ] branchless.alternating_256_v100
+  256 IDs, 1 batches/sample, actual visibility 100.00%
+[       OK ] branchless.alternating_256_v100 (mean 0.083us, confidence interval +- 0.128716%)
+[ RUN      ] block8.alternating_256_v100
+  256 IDs, 1 batches/sample, actual visibility 100.00%
+[       OK ] block8.alternating_256_v100 (mean 0.037us, confidence interval +- 0.346433%)
+[ RUN      ] scratch.alternating_256_v100
+  256 IDs, 1 batches/sample, actual visibility 100.00%
+[       OK ] scratch.alternating_256_v100 (mean 0.093us, confidence interval +- 0.161226%)
+[ RUN      ] branching.contiguous_256_v00
+  256 IDs, 1 batches/sample, actual visibility 0.00%
+[       OK ] branching.contiguous_256_v00 (mean 0.087us, confidence interval +- 0.362589%)
+[ RUN      ] branchless.contiguous_256_v00
+  256 IDs, 1 batches/sample, actual visibility 0.00%
+[       OK ] branchless.contiguous_256_v00 (mean 0.083us, confidence interval +- 0.144243%)
+[ RUN      ] block8.contiguous_256_v00
+  256 IDs, 1 batches/sample, actual visibility 0.00%
+[       OK ] block8.contiguous_256_v00 (mean 0.024us, confidence interval +- 0.787274%)
+[ RUN      ] scratch.contiguous_256_v00
+  256 IDs, 1 batches/sample, actual visibility 0.00%
+[       OK ] scratch.contiguous_256_v00 (mean 0.085us, confidence interval +- 0.094095%)
+[ RUN      ] branching.contiguous_256_v01
+  256 IDs, 1 batches/sample, actual visibility 1.17%
+[       OK ] branching.contiguous_256_v01 (mean 0.086us, confidence interval +- 0.490945%)
+[ RUN      ] branchless.contiguous_256_v01
+  256 IDs, 1 batches/sample, actual visibility 1.17%
+[       OK ] branchless.contiguous_256_v01 (mean 0.083us, confidence interval +- 0.119721%)
+[ RUN      ] block8.contiguous_256_v01
+  256 IDs, 1 batches/sample, actual visibility 1.17%
+[       OK ] block8.contiguous_256_v01 (mean 0.036us, confidence interval +- 0.468129%)
+[ RUN      ] scratch.contiguous_256_v01
+  256 IDs, 1 batches/sample, actual visibility 1.17%
+[       OK ] scratch.contiguous_256_v01 (mean 0.086us, confidence interval +- 0.205001%)
+[ RUN      ] branching.contiguous_256_v10
+  256 IDs, 1 batches/sample, actual visibility 10.16%
+[       OK ] branching.contiguous_256_v10 (mean 0.092us, confidence interval +- 0.249687%)
+[ RUN      ] branchless.contiguous_256_v10
+  256 IDs, 1 batches/sample, actual visibility 10.16%
+[       OK ] branchless.contiguous_256_v10 (mean 0.083us, confidence interval +- 0.132985%)
+[ RUN      ] block8.contiguous_256_v10
+  256 IDs, 1 batches/sample, actual visibility 10.16%
+[       OK ] block8.contiguous_256_v10 (mean 0.028us, confidence interval +- 1.799911%)
+[ RUN      ] scratch.contiguous_256_v10
+  256 IDs, 1 batches/sample, actual visibility 10.16%
+[       OK ] scratch.contiguous_256_v10 (mean 0.087us, confidence interval +- 0.150978%)
+[ RUN      ] branching.contiguous_256_v25
+  256 IDs, 1 batches/sample, actual visibility 25.00%
+[       OK ] branching.contiguous_256_v25 (mean 0.111us, confidence interval +- 0.107657%)
+[ RUN      ] branchless.contiguous_256_v25
+  256 IDs, 1 batches/sample, actual visibility 25.00%
+[       OK ] branchless.contiguous_256_v25 (mean 0.083us, confidence interval +- 0.126451%)
+[ RUN      ] block8.contiguous_256_v25
+  256 IDs, 1 batches/sample, actual visibility 25.00%
+[       OK ] block8.contiguous_256_v25 (mean 0.026us, confidence interval +- 0.717744%)
+[ RUN      ] scratch.contiguous_256_v25
+  256 IDs, 1 batches/sample, actual visibility 25.00%
+[       OK ] scratch.contiguous_256_v25 (mean 0.088us, confidence interval +- 0.158181%)
+[ RUN      ] branching.contiguous_256_v50
+  256 IDs, 1 batches/sample, actual visibility 50.00%
+[       OK ] branching.contiguous_256_v50 (mean 0.118us, confidence interval +- 0.084999%)
+[ RUN      ] branchless.contiguous_256_v50
+  256 IDs, 1 batches/sample, actual visibility 50.00%
+[       OK ] branchless.contiguous_256_v50 (mean 0.083us, confidence interval +- 0.359645%)
+[ RUN      ] block8.contiguous_256_v50
+  256 IDs, 1 batches/sample, actual visibility 50.00%
+[       OK ] block8.contiguous_256_v50 (mean 0.033us, confidence interval +- 0.559210%)
+[ RUN      ] scratch.contiguous_256_v50
+  256 IDs, 1 batches/sample, actual visibility 50.00%
+[       OK ] scratch.contiguous_256_v50 (mean 0.091us, confidence interval +- 0.251859%)
+[ RUN      ] branching.contiguous_256_v75
+  256 IDs, 1 batches/sample, actual visibility 75.00%
+[       OK ] branching.contiguous_256_v75 (mean 0.126us, confidence interval +- 0.089490%)
+[ RUN      ] branchless.contiguous_256_v75
+  256 IDs, 1 batches/sample, actual visibility 75.00%
+[       OK ] branchless.contiguous_256_v75 (mean 0.083us, confidence interval +- 0.111902%)
+[ RUN      ] block8.contiguous_256_v75
+  256 IDs, 1 batches/sample, actual visibility 75.00%
+[       OK ] block8.contiguous_256_v75 (mean 0.029us, confidence interval +- 0.531483%)
+[ RUN      ] scratch.contiguous_256_v75
+  256 IDs, 1 batches/sample, actual visibility 75.00%
+[       OK ] scratch.contiguous_256_v75 (mean 0.092us, confidence interval +- 0.152850%)
+[ RUN      ] branching.contiguous_256_v90
+  256 IDs, 1 batches/sample, actual visibility 89.84%
+[       OK ] branching.contiguous_256_v90 (mean 0.130us, confidence interval +- 0.085183%)
+[ RUN      ] branchless.contiguous_256_v90
+  256 IDs, 1 batches/sample, actual visibility 89.84%
+[       OK ] branchless.contiguous_256_v90 (mean 0.083us, confidence interval +- 0.271845%)
+[ RUN      ] block8.contiguous_256_v90
+  256 IDs, 1 batches/sample, actual visibility 89.84%
+[       OK ] block8.contiguous_256_v90 (mean 0.039us, confidence interval +- 0.538875%)
+[ RUN      ] scratch.contiguous_256_v90
+  256 IDs, 1 batches/sample, actual visibility 89.84%
+[       OK ] scratch.contiguous_256_v90 (mean 0.095us, confidence interval +- 0.112457%)
+[ RUN      ] branching.contiguous_256_v100
+  256 IDs, 1 batches/sample, actual visibility 100.00%
+[       OK ] branching.contiguous_256_v100 (mean 0.116us, confidence interval +- 0.091561%)
+[ RUN      ] branchless.contiguous_256_v100
+  256 IDs, 1 batches/sample, actual visibility 100.00%
+[       OK ] branchless.contiguous_256_v100 (mean 0.083us, confidence interval +- 0.127513%)
+[ RUN      ] block8.contiguous_256_v100
+  256 IDs, 1 batches/sample, actual visibility 100.00%
+[       OK ] block8.contiguous_256_v100 (mean 0.037us, confidence interval +- 0.251024%)
+[ RUN      ] scratch.contiguous_256_v100
+  256 IDs, 1 batches/sample, actual visibility 100.00%
+[       OK ] scratch.contiguous_256_v100 (mean 0.094us, confidence interval +- 0.088546%)
+[ RUN      ] branching.sequential_256_v00
+  256 IDs, 1 batches/sample, actual visibility 0.00%
+[       OK ] branching.sequential_256_v00 (mean 0.087us, confidence interval +- 0.222286%)
+[ RUN      ] branchless.sequential_256_v00
+  256 IDs, 1 batches/sample, actual visibility 0.00%
+[       OK ] branchless.sequential_256_v00 (mean 0.083us, confidence interval +- 0.095155%)
+[ RUN      ] block8.sequential_256_v00
+  256 IDs, 1 batches/sample, actual visibility 0.00%
+[       OK ] block8.sequential_256_v00 (mean 0.024us, confidence interval +- 0.841592%)
+[ RUN      ] scratch.sequential_256_v00
+  256 IDs, 1 batches/sample, actual visibility 0.00%
+[       OK ] scratch.sequential_256_v00 (mean 0.085us, confidence interval +- 0.146224%)
+[ RUN      ] branching.sequential_256_v01
+  256 IDs, 1 batches/sample, actual visibility 1.17%
+[       OK ] branching.sequential_256_v01 (mean 0.117us, confidence interval +- 0.423484%)
+[ RUN      ] branchless.sequential_256_v01
+  256 IDs, 1 batches/sample, actual visibility 1.17%
+[       OK ] branchless.sequential_256_v01 (mean 0.083us, confidence interval +- 0.137543%)
+[ RUN      ] block8.sequential_256_v01
+  256 IDs, 1 batches/sample, actual visibility 1.17%
+[       OK ] block8.sequential_256_v01 (mean 0.032us, confidence interval +- 0.565566%)
+[ RUN      ] scratch.sequential_256_v01
+  256 IDs, 1 batches/sample, actual visibility 1.17%
+[       OK ] scratch.sequential_256_v01 (mean 0.086us, confidence interval +- 0.121302%)
+[ RUN      ] branching.sequential_256_v10
+  256 IDs, 1 batches/sample, actual visibility 10.16%
+[       OK ] branching.sequential_256_v10 (mean 0.164us, confidence interval +- 1.075189%)
+[ RUN      ] branchless.sequential_256_v10
+  256 IDs, 1 batches/sample, actual visibility 10.16%
+[       OK ] branchless.sequential_256_v10 (mean 0.083us, confidence interval +- 0.127210%)
+[ RUN      ] block8.sequential_256_v10
+  256 IDs, 1 batches/sample, actual visibility 10.16%
+[       OK ] block8.sequential_256_v10 (mean 0.081us, confidence interval +- 0.305370%)
+[ RUN      ] scratch.sequential_256_v10
+  256 IDs, 1 batches/sample, actual visibility 10.16%
+[       OK ] scratch.sequential_256_v10 (mean 0.087us, confidence interval +- 0.145417%)
+[ RUN      ] branching.sequential_256_v25
+  256 IDs, 1 batches/sample, actual visibility 25.00%
+[       OK ] branching.sequential_256_v25 (mean 0.153us, confidence interval +- 0.074234%)
+[ RUN      ] branchless.sequential_256_v25
+  256 IDs, 1 batches/sample, actual visibility 25.00%
+[       OK ] branchless.sequential_256_v25 (mean 0.083us, confidence interval +- 0.149361%)
+[ RUN      ] block8.sequential_256_v25
+  256 IDs, 1 batches/sample, actual visibility 25.00%
+[       OK ] block8.sequential_256_v25 (mean 0.089us, confidence interval +- 0.124828%)
+[ RUN      ] scratch.sequential_256_v25
+  256 IDs, 1 batches/sample, actual visibility 25.00%
+[       OK ] scratch.sequential_256_v25 (mean 0.087us, confidence interval +- 0.163469%)
+[ RUN      ] branching.sequential_256_v50
+  256 IDs, 1 batches/sample, actual visibility 50.00%
+[       OK ] branching.sequential_256_v50 (mean 0.174us, confidence interval +- 0.362020%)
+[ RUN      ] branchless.sequential_256_v50
+  256 IDs, 1 batches/sample, actual visibility 50.00%
+[       OK ] branchless.sequential_256_v50 (mean 0.083us, confidence interval +- 0.125380%)
+[ RUN      ] block8.sequential_256_v50
+  256 IDs, 1 batches/sample, actual visibility 50.00%
+[       OK ] block8.sequential_256_v50 (mean 0.105us, confidence interval +- 0.940507%)
+[ RUN      ] scratch.sequential_256_v50
+  256 IDs, 1 batches/sample, actual visibility 50.00%
+[       OK ] scratch.sequential_256_v50 (mean 0.090us, confidence interval +- 0.221189%)
+[ RUN      ] branching.sequential_256_v75
+  256 IDs, 1 batches/sample, actual visibility 75.00%
+[       OK ] branching.sequential_256_v75 (mean 0.133us, confidence interval +- 0.372599%)
+[ RUN      ] branchless.sequential_256_v75
+  256 IDs, 1 batches/sample, actual visibility 75.00%
+[       OK ] branchless.sequential_256_v75 (mean 0.083us, confidence interval +- 0.144643%)
+[ RUN      ] block8.sequential_256_v75
+  256 IDs, 1 batches/sample, actual visibility 75.00%
+[       OK ] block8.sequential_256_v75 (mean 0.077us, confidence interval +- 0.422270%)
+[ RUN      ] scratch.sequential_256_v75
+  256 IDs, 1 batches/sample, actual visibility 75.00%
+[       OK ] scratch.sequential_256_v75 (mean 0.093us, confidence interval +- 0.120864%)
+[ RUN      ] branching.sequential_256_v90
+  256 IDs, 1 batches/sample, actual visibility 89.84%
+[       OK ] branching.sequential_256_v90 (mean 0.112us, confidence interval +- 0.510185%)
+[ RUN      ] branchless.sequential_256_v90
+  256 IDs, 1 batches/sample, actual visibility 89.84%
+[       OK ] branchless.sequential_256_v90 (mean 0.083us, confidence interval +- 0.100473%)
+[ RUN      ] block8.sequential_256_v90
+  256 IDs, 1 batches/sample, actual visibility 89.84%
+[       OK ] block8.sequential_256_v90 (mean 0.057us, confidence interval +- 0.564677%)
+[ RUN      ] scratch.sequential_256_v90
+  256 IDs, 1 batches/sample, actual visibility 89.84%
+[       OK ] scratch.sequential_256_v90 (mean 0.095us, confidence interval +- 0.112979%)
+[ RUN      ] branching.sequential_256_v100
+  256 IDs, 1 batches/sample, actual visibility 100.00%
+[       OK ] branching.sequential_256_v100 (mean 0.114us, confidence interval +- 0.252151%)
+[ RUN      ] branchless.sequential_256_v100
+  256 IDs, 1 batches/sample, actual visibility 100.00%
+[       OK ] branchless.sequential_256_v100 (mean 0.083us, confidence interval +- 0.125993%)
+[ RUN      ] block8.sequential_256_v100
+  256 IDs, 1 batches/sample, actual visibility 100.00%
+[       OK ] block8.sequential_256_v100 (mean 0.037us, confidence interval +- 0.245558%)
+[ RUN      ] scratch.sequential_256_v100
+  256 IDs, 1 batches/sample, actual visibility 100.00%
+[       OK ] scratch.sequential_256_v100 (mean 0.094us, confidence interval +- 0.101507%)
+[ RUN      ] branching.clustered_100k_v00
+  100000 IDs, 1 batches/sample, actual visibility 0.00%
+[       OK ] branching.clustered_100k_v00 (mean 23.444us, confidence interval +- 0.332157%)
+[ RUN      ] branchless.clustered_100k_v00
+  100000 IDs, 1 batches/sample, actual visibility 0.00%
+[       OK ] branchless.clustered_100k_v00 (mean 24.073us, confidence interval +- 0.384972%)
+[ RUN      ] block8.clustered_100k_v00
+  100000 IDs, 1 batches/sample, actual visibility 0.00%
+[       OK ] block8.clustered_100k_v00 (mean 3.174us, confidence interval +- 0.966228%)
+[ RUN      ] scratch.clustered_100k_v00
+  100000 IDs, 1 batches/sample, actual visibility 0.00%
+[       OK ] scratch.clustered_100k_v00 (mean 28.018us, confidence interval +- 0.315271%)
+[ RUN      ] branching.clustered_100k_v01
+  100000 IDs, 1 batches/sample, actual visibility 1.56%
+[       OK ] branching.clustered_100k_v01 (mean 44.284us, confidence interval +- 1.659226%)
+[ RUN      ] branchless.clustered_100k_v01
+  100000 IDs, 1 batches/sample, actual visibility 1.56%
+[       OK ] branchless.clustered_100k_v01 (mean 24.055us, confidence interval +- 0.384076%)
+[ RUN      ] block8.clustered_100k_v01
+  100000 IDs, 1 batches/sample, actual visibility 1.56%
+[       OK ] block8.clustered_100k_v01 (mean 4.867us, confidence interval +- 0.440677%)
+[ RUN      ] scratch.clustered_100k_v01
+  100000 IDs, 1 batches/sample, actual visibility 1.56%
+[       OK ] scratch.clustered_100k_v01 (mean 29.131us, confidence interval +- 1.089817%)
+[ RUN      ] branching.clustered_100k_v10
+  100000 IDs, 1 batches/sample, actual visibility 9.38%
+[       OK ] branching.clustered_100k_v10 (mean 49.451us, confidence interval +- 0.282740%)
+[ RUN      ] branchless.clustered_100k_v10
+  100000 IDs, 1 batches/sample, actual visibility 9.38%
+[       OK ] branchless.clustered_100k_v10 (mean 25.353us, confidence interval +- 0.252319%)
+[ RUN      ] block8.clustered_100k_v10
+  100000 IDs, 1 batches/sample, actual visibility 9.38%
+[       OK ] block8.clustered_100k_v10 (mean 6.216us, confidence interval +- 1.848561%)
+[ RUN      ] scratch.clustered_100k_v10
+  100000 IDs, 1 batches/sample, actual visibility 9.38%
+[       OK ] scratch.clustered_100k_v10 (mean 29.839us, confidence interval +- 1.246868%)
+[ RUN      ] branching.clustered_100k_v25
+  100000 IDs, 1 batches/sample, actual visibility 25.01%
+[       OK ] branching.clustered_100k_v25 (mean 52.730us, confidence interval +- 0.349778%)
+[ RUN      ] branchless.clustered_100k_v25
+  100000 IDs, 1 batches/sample, actual visibility 25.01%
+[       OK ] branchless.clustered_100k_v25 (mean 24.338us, confidence interval +- 0.286359%)
+[ RUN      ] block8.clustered_100k_v25
+  100000 IDs, 1 batches/sample, actual visibility 25.01%
+[       OK ] block8.clustered_100k_v25 (mean 3.961us, confidence interval +- 2.393351%)
+[ RUN      ] scratch.clustered_100k_v25
+  100000 IDs, 1 batches/sample, actual visibility 25.01%
+[       OK ] scratch.clustered_100k_v25 (mean 30.189us, confidence interval +- 0.848686%)
+[ RUN      ] branching.clustered_100k_v50
+  100000 IDs, 1 batches/sample, actual visibility 50.02%
+[       OK ] branching.clustered_100k_v50 (mean 59.330us, confidence interval +- 0.442793%)
+[ RUN      ] branchless.clustered_100k_v50
+  100000 IDs, 1 batches/sample, actual visibility 50.02%
+[       OK ] branchless.clustered_100k_v50 (mean 25.524us, confidence interval +- 1.684592%)
+[ RUN      ] block8.clustered_100k_v50
+  100000 IDs, 1 batches/sample, actual visibility 50.02%
+[       OK ] block8.clustered_100k_v50 (mean 6.474us, confidence interval +- 1.487514%)
+[ RUN      ] scratch.clustered_100k_v50
+  100000 IDs, 1 batches/sample, actual visibility 50.02%
+[       OK ] scratch.clustered_100k_v50 (mean 31.558us, confidence interval +- 0.468373%)
+[ RUN      ] branching.clustered_100k_v75
+  100000 IDs, 1 batches/sample, actual visibility 75.01%
+[       OK ] branching.clustered_100k_v75 (mean 62.972us, confidence interval +- 1.324543%)
+[ RUN      ] branchless.clustered_100k_v75
+  100000 IDs, 1 batches/sample, actual visibility 75.01%
+[       OK ] branchless.clustered_100k_v75 (mean 25.498us, confidence interval +- 0.344773%)
+[ RUN      ] block8.clustered_100k_v75
+  100000 IDs, 1 batches/sample, actual visibility 75.01%
+[       OK ] block8.clustered_100k_v75 (mean 8.912us, confidence interval +- 0.586628%)
+[ RUN      ] scratch.clustered_100k_v75
+  100000 IDs, 1 batches/sample, actual visibility 75.01%
+[       OK ] scratch.clustered_100k_v75 (mean 32.203us, confidence interval +- 0.411846%)
+[ RUN      ] branching.clustered_100k_v90
+  100000 IDs, 1 batches/sample, actual visibility 90.63%
+[       OK ] branching.clustered_100k_v90 (mean 56.050us, confidence interval +- 0.341782%)
+[ RUN      ] branchless.clustered_100k_v90
+  100000 IDs, 1 batches/sample, actual visibility 90.63%
+[       OK ] branchless.clustered_100k_v90 (mean 26.416us, confidence interval +- 0.501976%)
+[ RUN      ] block8.clustered_100k_v90
+  100000 IDs, 1 batches/sample, actual visibility 90.63%
+[       OK ] block8.clustered_100k_v90 (mean 11.434us, confidence interval +- 0.704808%)
+[ RUN      ] scratch.clustered_100k_v90
+  100000 IDs, 1 batches/sample, actual visibility 90.63%
+[       OK ] scratch.clustered_100k_v90 (mean 33.515us, confidence interval +- 0.813684%)
+[ RUN      ] branching.clustered_100k_v100
+  100000 IDs, 1 batches/sample, actual visibility 100.00%
+[       OK ] branching.clustered_100k_v100 (mean 41.156us, confidence interval +- 0.986093%)
+[ RUN      ] branchless.clustered_100k_v100
+  100000 IDs, 1 batches/sample, actual visibility 100.00%
+[       OK ] branchless.clustered_100k_v100 (mean 26.577us, confidence interval +- 1.389817%)
+[ RUN      ] block8.clustered_100k_v100
+  100000 IDs, 1 batches/sample, actual visibility 100.00%
+[       OK ] block8.clustered_100k_v100 (mean 10.778us, confidence interval +- 0.954519%)
+[ RUN      ] scratch.clustered_100k_v100
+  100000 IDs, 1 batches/sample, actual visibility 100.00%
+[       OK ] scratch.clustered_100k_v100 (mean 33.948us, confidence interval +- 1.179401%)
+[ RUN      ] branching.alternating_100k_v00
+  100000 IDs, 1 batches/sample, actual visibility 0.00%
+[       OK ] branching.alternating_100k_v00 (mean 25.733us, confidence interval +- 1.252590%)
+[ RUN      ] branchless.alternating_100k_v00
+  100000 IDs, 1 batches/sample, actual visibility 0.00%
+[       OK ] branchless.alternating_100k_v00 (mean 24.713us, confidence interval +- 0.461689%)
+[ RUN      ] block8.alternating_100k_v00
+  100000 IDs, 1 batches/sample, actual visibility 0.00%
+[       OK ] block8.alternating_100k_v00 (mean 3.215us, confidence interval +- 1.746266%)
+[ RUN      ] scratch.alternating_100k_v00
+  100000 IDs, 1 batches/sample, actual visibility 0.00%
+[       OK ] scratch.alternating_100k_v00 (mean 28.779us, confidence interval +- 1.057335%)
+[ RUN      ] branching.alternating_100k_v01
+  100000 IDs, 1 batches/sample, actual visibility 1.00%
+[       OK ] branching.alternating_100k_v01 (mean 36.375us, confidence interval +- 0.331533%)
+[ RUN      ] branchless.alternating_100k_v01
+  100000 IDs, 1 batches/sample, actual visibility 1.00%
+[       OK ] branchless.alternating_100k_v01 (mean 24.830us, confidence interval +- 0.661149%)
+[ RUN      ] block8.alternating_100k_v01
+  100000 IDs, 1 batches/sample, actual visibility 1.00%
+[       OK ] block8.alternating_100k_v01 (mean 7.223us, confidence interval +- 0.782539%)
+[ RUN      ] scratch.alternating_100k_v01
+  100000 IDs, 1 batches/sample, actual visibility 1.00%
+[       OK ] scratch.alternating_100k_v01 (mean 29.876us, confidence interval +- 1.489821%)
+[ RUN      ] branching.alternating_100k_v10
+  100000 IDs, 1 batches/sample, actual visibility 10.00%
+[       OK ] branching.alternating_100k_v10 (mean 56.427us, confidence interval +- 1.093752%)
+[ RUN      ] branchless.alternating_100k_v10
+  100000 IDs, 1 batches/sample, actual visibility 10.00%
+[       OK ] branchless.alternating_100k_v10 (mean 25.037us, confidence interval +- 1.257133%)
+[ RUN      ] block8.alternating_100k_v10
+  100000 IDs, 1 batches/sample, actual visibility 10.00%
+[       OK ] block8.alternating_100k_v10 (mean 29.307us, confidence interval +- 1.563592%)
+[ RUN      ] scratch.alternating_100k_v10
+  100000 IDs, 1 batches/sample, actual visibility 10.00%
+[       OK ] scratch.alternating_100k_v10 (mean 29.363us, confidence interval +- 0.381093%)
+[ RUN      ] branching.alternating_100k_v25
+  100000 IDs, 1 batches/sample, actual visibility 25.00%
+[       OK ] branching.alternating_100k_v25 (mean 26.422us, confidence interval +- 1.221469%)
+[ RUN      ] branchless.alternating_100k_v25
+  100000 IDs, 1 batches/sample, actual visibility 25.00%
+[       OK ] branchless.alternating_100k_v25 (mean 24.485us, confidence interval +- 0.419905%)
+[ RUN      ] block8.alternating_100k_v25
+  100000 IDs, 1 batches/sample, actual visibility 25.00%
+[       OK ] block8.alternating_100k_v25 (mean 20.148us, confidence interval +- 1.724481%)
+[ RUN      ] scratch.alternating_100k_v25
+  100000 IDs, 1 batches/sample, actual visibility 25.00%
+[       OK ] scratch.alternating_100k_v25 (mean 29.987us, confidence interval +- 1.182248%)
+[ RUN      ] branching.alternating_100k_v50
+  100000 IDs, 1 batches/sample, actual visibility 50.00%
+[       OK ] branching.alternating_100k_v50 (mean 33.528us, confidence interval +- 1.739943%)
+[ RUN      ] branchless.alternating_100k_v50
+  100000 IDs, 1 batches/sample, actual visibility 50.00%
+[       OK ] branchless.alternating_100k_v50 (mean 24.634us, confidence interval +- 0.305857%)
+[ RUN      ] block8.alternating_100k_v50
+  100000 IDs, 1 batches/sample, actual visibility 50.00%
+[       OK ] block8.alternating_100k_v50 (mean 23.338us, confidence interval +- 0.409329%)
+[ RUN      ] scratch.alternating_100k_v50
+  100000 IDs, 1 batches/sample, actual visibility 50.00%
+[       OK ] scratch.alternating_100k_v50 (mean 31.530us, confidence interval +- 0.613839%)
+[ RUN      ] branching.alternating_100k_v75
+  100000 IDs, 1 batches/sample, actual visibility 75.00%
+[       OK ] branching.alternating_100k_v75 (mean 38.184us, confidence interval +- 0.377347%)
+[ RUN      ] branchless.alternating_100k_v75
+  100000 IDs, 1 batches/sample, actual visibility 75.00%
+[       OK ] branchless.alternating_100k_v75 (mean 25.299us, confidence interval +- 0.394277%)
+[ RUN      ] block8.alternating_100k_v75
+  100000 IDs, 1 batches/sample, actual visibility 75.00%
+[       OK ] block8.alternating_100k_v75 (mean 26.600us, confidence interval +- 1.350056%)
+[ RUN      ] scratch.alternating_100k_v75
+  100000 IDs, 1 batches/sample, actual visibility 75.00%
+[       OK ] scratch.alternating_100k_v75 (mean 31.981us, confidence interval +- 0.653638%)
+[ RUN      ] branching.alternating_100k_v90
+  100000 IDs, 1 batches/sample, actual visibility 90.00%
+[       OK ] branching.alternating_100k_v90 (mean 38.395us, confidence interval +- 0.336083%)
+[ RUN      ] branchless.alternating_100k_v90
+  100000 IDs, 1 batches/sample, actual visibility 90.00%
+[       OK ] branchless.alternating_100k_v90 (mean 25.831us, confidence interval +- 0.320858%)
+[ RUN      ] block8.alternating_100k_v90
+  100000 IDs, 1 batches/sample, actual visibility 90.00%
+[       OK ] block8.alternating_100k_v90 (mean 26.169us, confidence interval +- 1.006042%)
+[ RUN      ] scratch.alternating_100k_v90
+  100000 IDs, 1 batches/sample, actual visibility 90.00%
+[       OK ] scratch.alternating_100k_v90 (mean 32.792us, confidence interval +- 0.299388%)
+[ RUN      ] branching.alternating_100k_v100
+  100000 IDs, 1 batches/sample, actual visibility 100.00%
+[       OK ] branching.alternating_100k_v100 (mean 39.546us, confidence interval +- 0.318430%)
+[ RUN      ] branchless.alternating_100k_v100
+  100000 IDs, 1 batches/sample, actual visibility 100.00%
+[       OK ] branchless.alternating_100k_v100 (mean 25.259us, confidence interval +- 0.262031%)
+[ RUN      ] block8.alternating_100k_v100
+  100000 IDs, 1 batches/sample, actual visibility 100.00%
+[       OK ] block8.alternating_100k_v100 (mean 10.530us, confidence interval +- 1.069272%)
+[ RUN      ] scratch.alternating_100k_v100
+  100000 IDs, 1 batches/sample, actual visibility 100.00%
+[       OK ] scratch.alternating_100k_v100 (mean 32.850us, confidence interval +- 0.266783%)
+[ RUN      ] branching.contiguous_100k_v00
+  100000 IDs, 1 batches/sample, actual visibility 0.00%
+[       OK ] branching.contiguous_100k_v00 (mean 25.083us, confidence interval +- 0.246776%)
+[ RUN      ] branchless.contiguous_100k_v00
+  100000 IDs, 1 batches/sample, actual visibility 0.00%
+[       OK ] branchless.contiguous_100k_v00 (mean 24.346us, confidence interval +- 0.443522%)
+[ RUN      ] block8.contiguous_100k_v00
+  100000 IDs, 1 batches/sample, actual visibility 0.00%
+[       OK ] block8.contiguous_100k_v00 (mean 3.142us, confidence interval +- 0.574845%)
+[ RUN      ] scratch.contiguous_100k_v00
+  100000 IDs, 1 batches/sample, actual visibility 0.00%
+[       OK ] scratch.contiguous_100k_v00 (mean 29.294us, confidence interval +- 1.226594%)
+[ RUN      ] branching.contiguous_100k_v01
+  100000 IDs, 1 batches/sample, actual visibility 1.00%
+[       OK ] branching.contiguous_100k_v01 (mean 23.805us, confidence interval +- 0.351567%)
+[ RUN      ] branchless.contiguous_100k_v01
+  100000 IDs, 1 batches/sample, actual visibility 1.00%
+[       OK ] branchless.contiguous_100k_v01 (mean 24.537us, confidence interval +- 0.981043%)
+[ RUN      ] block8.contiguous_100k_v01
+  100000 IDs, 1 batches/sample, actual visibility 1.00%
+[       OK ] block8.contiguous_100k_v01 (mean 3.193us, confidence interval +- 0.444665%)
+[ RUN      ] scratch.contiguous_100k_v01
+  100000 IDs, 1 batches/sample, actual visibility 1.00%
+[       OK ] scratch.contiguous_100k_v01 (mean 28.413us, confidence interval +- 0.826844%)
+[ RUN      ] branching.contiguous_100k_v10
+  100000 IDs, 1 batches/sample, actual visibility 10.00%
+[       OK ] branching.contiguous_100k_v10 (mean 25.195us, confidence interval +- 0.339802%)
+[ RUN      ] branchless.contiguous_100k_v10
+  100000 IDs, 1 batches/sample, actual visibility 10.00%
+[       OK ] branchless.contiguous_100k_v10 (mean 24.563us, confidence interval +- 0.899338%)
+[ RUN      ] block8.contiguous_100k_v10
+  100000 IDs, 1 batches/sample, actual visibility 10.00%
+[       OK ] block8.contiguous_100k_v10 (mean 3.849us, confidence interval +- 0.579616%)
+[ RUN      ] scratch.contiguous_100k_v10
+  100000 IDs, 1 batches/sample, actual visibility 10.00%
+[       OK ] scratch.contiguous_100k_v10 (mean 28.431us, confidence interval +- 0.307432%)
+[ RUN      ] branching.contiguous_100k_v25
+  100000 IDs, 1 batches/sample, actual visibility 25.00%
+[       OK ] branching.contiguous_100k_v25 (mean 27.485us, confidence interval +- 0.295181%)
+[ RUN      ] branchless.contiguous_100k_v25
+  100000 IDs, 1 batches/sample, actual visibility 25.00%
+[       OK ] branchless.contiguous_100k_v25 (mean 24.866us, confidence interval +- 0.313671%)
+[ RUN      ] block8.contiguous_100k_v25
+  100000 IDs, 1 batches/sample, actual visibility 25.00%
+[       OK ] block8.contiguous_100k_v25 (mean 4.939us, confidence interval +- 0.491110%)
+[ RUN      ] scratch.contiguous_100k_v25
+  100000 IDs, 1 batches/sample, actual visibility 25.00%
+[       OK ] scratch.contiguous_100k_v25 (mean 29.188us, confidence interval +- 0.297918%)
+[ RUN      ] branching.contiguous_100k_v50
+  100000 IDs, 1 batches/sample, actual visibility 50.00%
+[       OK ] branching.contiguous_100k_v50 (mean 31.397us, confidence interval +- 0.254159%)
+[ RUN      ] branchless.contiguous_100k_v50
+  100000 IDs, 1 batches/sample, actual visibility 50.00%
+[       OK ] branchless.contiguous_100k_v50 (mean 24.720us, confidence interval +- 0.568523%)
+[ RUN      ] block8.contiguous_100k_v50
+  100000 IDs, 1 batches/sample, actual visibility 50.00%
+[       OK ] block8.contiguous_100k_v50 (mean 6.753us, confidence interval +- 0.559080%)
+[ RUN      ] scratch.contiguous_100k_v50
+  100000 IDs, 1 batches/sample, actual visibility 50.00%
+[       OK ] scratch.contiguous_100k_v50 (mean 30.528us, confidence interval +- 0.346409%)
+[ RUN      ] branching.contiguous_100k_v75
+  100000 IDs, 1 batches/sample, actual visibility 75.00%
+[       OK ] branching.contiguous_100k_v75 (mean 35.294us, confidence interval +- 0.369854%)
+[ RUN      ] branchless.contiguous_100k_v75
+  100000 IDs, 1 batches/sample, actual visibility 75.00%
+[       OK ] branchless.contiguous_100k_v75 (mean 24.979us, confidence interval +- 0.318001%)
+[ RUN      ] block8.contiguous_100k_v75
+  100000 IDs, 1 batches/sample, actual visibility 75.00%
+[       OK ] block8.contiguous_100k_v75 (mean 8.637us, confidence interval +- 0.743343%)
+[ RUN      ] scratch.contiguous_100k_v75
+  100000 IDs, 1 batches/sample, actual visibility 75.00%
+[       OK ] scratch.contiguous_100k_v75 (mean 30.898us, confidence interval +- 0.267690%)
+[ RUN      ] branching.contiguous_100k_v90
+  100000 IDs, 1 batches/sample, actual visibility 90.00%
+[       OK ] branching.contiguous_100k_v90 (mean 37.565us, confidence interval +- 0.366593%)
+[ RUN      ] branchless.contiguous_100k_v90
+  100000 IDs, 1 batches/sample, actual visibility 90.00%
+[       OK ] branchless.contiguous_100k_v90 (mean 25.613us, confidence interval +- 1.349844%)
+[ RUN      ] block8.contiguous_100k_v90
+  100000 IDs, 1 batches/sample, actual visibility 90.00%
+[       OK ] block8.contiguous_100k_v90 (mean 9.615us, confidence interval +- 0.443562%)
+[ RUN      ] scratch.contiguous_100k_v90
+  100000 IDs, 1 batches/sample, actual visibility 90.00%
+[       OK ] scratch.contiguous_100k_v90 (mean 32.220us, confidence interval +- 0.298714%)
+[ RUN      ] branching.contiguous_100k_v100
+  100000 IDs, 1 batches/sample, actual visibility 100.00%
+[       OK ] branching.contiguous_100k_v100 (mean 39.639us, confidence interval +- 1.052805%)
+[ RUN      ] branchless.contiguous_100k_v100
+  100000 IDs, 1 batches/sample, actual visibility 100.00%
+[       OK ] branchless.contiguous_100k_v100 (mean 26.498us, confidence interval +- 0.300415%)
+[ RUN      ] block8.contiguous_100k_v100
+  100000 IDs, 1 batches/sample, actual visibility 100.00%
+[       OK ] block8.contiguous_100k_v100 (mean 10.357us, confidence interval +- 0.350307%)
+[ RUN      ] scratch.contiguous_100k_v100
+  100000 IDs, 1 batches/sample, actual visibility 100.00%
+[       OK ] scratch.contiguous_100k_v100 (mean 32.647us, confidence interval +- 0.359057%)
+[ RUN      ] branching.sequential_100k_v00
+  100000 IDs, 1 batches/sample, actual visibility 0.00%
+[       OK ] branching.sequential_100k_v00 (mean 24.696us, confidence interval +- 0.301843%)
+[ RUN      ] branchless.sequential_100k_v00
+  100000 IDs, 1 batches/sample, actual visibility 0.00%
+[       OK ] branchless.sequential_100k_v00 (mean 24.722us, confidence interval +- 1.460035%)
+[ RUN      ] block8.sequential_100k_v00
+  100000 IDs, 1 batches/sample, actual visibility 0.00%
+[       OK ] block8.sequential_100k_v00 (mean 3.087us, confidence interval +- 1.232552%)
+[ RUN      ] scratch.sequential_100k_v00
+  100000 IDs, 1 batches/sample, actual visibility 0.00%
+[       OK ] scratch.sequential_100k_v00 (mean 28.601us, confidence interval +- 1.342810%)
+[ RUN      ] branching.sequential_100k_v01
+  100000 IDs, 1 batches/sample, actual visibility 1.00%
+[       OK ] branching.sequential_100k_v01 (mean 37.640us, confidence interval +- 0.821601%)
+[ RUN      ] branchless.sequential_100k_v01
+  100000 IDs, 1 batches/sample, actual visibility 1.00%
+[       OK ] branchless.sequential_100k_v01 (mean 24.664us, confidence interval +- 1.245631%)
+[ RUN      ] block8.sequential_100k_v01
+  100000 IDs, 1 batches/sample, actual visibility 1.00%
+[       OK ] block8.sequential_100k_v01 (mean 6.992us, confidence interval +- 1.621640%)
+[ RUN      ] scratch.sequential_100k_v01
+  100000 IDs, 1 batches/sample, actual visibility 1.00%
+[       OK ] scratch.sequential_100k_v01 (mean 29.460us, confidence interval +- 0.550611%)
+[ RUN      ] branching.sequential_100k_v10
+  100000 IDs, 1 batches/sample, actual visibility 10.00%
+[       OK ] branching.sequential_100k_v10 (mean 134.058us, confidence interval +- 0.318681%)
+[ RUN      ] branchless.sequential_100k_v10
+  100000 IDs, 1 batches/sample, actual visibility 10.00%
+[       OK ] branchless.sequential_100k_v10 (mean 24.212us, confidence interval +- 0.225443%)
+[ RUN      ] block8.sequential_100k_v10
+  100000 IDs, 1 batches/sample, actual visibility 10.00%
+[       OK ] block8.sequential_100k_v10 (mean 89.056us, confidence interval +- 0.810969%)
+[ RUN      ] scratch.sequential_100k_v10
+  100000 IDs, 1 batches/sample, actual visibility 10.00%
+[       OK ] scratch.sequential_100k_v10 (mean 29.014us, confidence interval +- 0.312964%)
+[ RUN      ] branching.sequential_100k_v25
+  100000 IDs, 1 batches/sample, actual visibility 25.00%
+[       OK ] branching.sequential_100k_v25 (mean 237.234us, confidence interval +- 0.282797%)
+[ RUN      ] branchless.sequential_100k_v25
+  100000 IDs, 1 batches/sample, actual visibility 25.00%
+[       OK ] branchless.sequential_100k_v25 (mean 24.210us, confidence interval +- 0.340314%)
+[ RUN      ] block8.sequential_100k_v25
+  100000 IDs, 1 batches/sample, actual visibility 25.00%
+[       OK ] block8.sequential_100k_v25 (mean 158.762us, confidence interval +- 0.516389%)
+[ RUN      ] scratch.sequential_100k_v25
+  100000 IDs, 1 batches/sample, actual visibility 25.00%
+[       OK ] scratch.sequential_100k_v25 (mean 30.533us, confidence interval +- 1.253401%)
+[ RUN      ] branching.sequential_100k_v50
+  100000 IDs, 1 batches/sample, actual visibility 50.00%
+[       OK ] branching.sequential_100k_v50 (mean 342.256us, confidence interval +- 0.206111%)
+[ RUN      ] branchless.sequential_100k_v50
+  100000 IDs, 1 batches/sample, actual visibility 50.00%
+[       OK ] branchless.sequential_100k_v50 (mean 24.883us, confidence interval +- 0.344617%)
+[ RUN      ] block8.sequential_100k_v50
+  100000 IDs, 1 batches/sample, actual visibility 50.00%
+[       OK ] block8.sequential_100k_v50 (mean 280.751us, confidence interval +- 0.494374%)
+[ RUN      ] scratch.sequential_100k_v50
+  100000 IDs, 1 batches/sample, actual visibility 50.00%
+[       OK ] scratch.sequential_100k_v50 (mean 31.100us, confidence interval +- 0.461141%)
+[ RUN      ] branching.sequential_100k_v75
+  100000 IDs, 1 batches/sample, actual visibility 75.00%
+[       OK ] branching.sequential_100k_v75 (mean 247.945us, confidence interval +- 0.292573%)
+[ RUN      ] branchless.sequential_100k_v75
+  100000 IDs, 1 batches/sample, actual visibility 75.00%
+[       OK ] branchless.sequential_100k_v75 (mean 25.590us, confidence interval +- 0.518666%)
+[ RUN      ] block8.sequential_100k_v75
+  100000 IDs, 1 batches/sample, actual visibility 75.00%
+[       OK ] block8.sequential_100k_v75 (mean 174.149us, confidence interval +- 1.277933%)
+[ RUN      ] scratch.sequential_100k_v75
+  100000 IDs, 1 batches/sample, actual visibility 75.00%
+[       OK ] scratch.sequential_100k_v75 (mean 31.724us, confidence interval +- 0.271202%)
+[ RUN      ] branching.sequential_100k_v90
+  100000 IDs, 1 batches/sample, actual visibility 90.00%
+[       OK ] branching.sequential_100k_v90 (mean 144.693us, confidence interval +- 0.507620%)
+[ RUN      ] branchless.sequential_100k_v90
+  100000 IDs, 1 batches/sample, actual visibility 90.00%
+[       OK ] branchless.sequential_100k_v90 (mean 25.988us, confidence interval +- 1.733022%)
+[ RUN      ] block8.sequential_100k_v90
+  100000 IDs, 1 batches/sample, actual visibility 90.00%
+[       OK ] block8.sequential_100k_v90 (mean 87.135us, confidence interval +- 0.181651%)
+[ RUN      ] scratch.sequential_100k_v90
+  100000 IDs, 1 batches/sample, actual visibility 90.00%
+[       OK ] scratch.sequential_100k_v90 (mean 33.265us, confidence interval +- 1.470247%)
+[ RUN      ] branching.sequential_100k_v100
+  100000 IDs, 1 batches/sample, actual visibility 100.00%
+[       OK ] branching.sequential_100k_v100 (mean 39.350us, confidence interval +- 0.356376%)
+[ RUN      ] branchless.sequential_100k_v100
+  100000 IDs, 1 batches/sample, actual visibility 100.00%
+[       OK ] branchless.sequential_100k_v100 (mean 25.159us, confidence interval +- 0.316128%)
+[ RUN      ] block8.sequential_100k_v100
+  100000 IDs, 1 batches/sample, actual visibility 100.00%
+[       OK ] block8.sequential_100k_v100 (mean 10.445us, confidence interval +- 0.344364%)
+[ RUN      ] scratch.sequential_100k_v100
+  100000 IDs, 1 batches/sample, actual visibility 100.00%
+[       OK ] scratch.sequential_100k_v100 (mean 32.476us, confidence interval +- 0.677010%)
+[==========] 640 benchmarks ran.
+[  PASSED  ] 639 benchmarks.
+[  FAILED  ] 1 benchmarks, listed below:
+[  FAILED  ] block8.random_16k_v50

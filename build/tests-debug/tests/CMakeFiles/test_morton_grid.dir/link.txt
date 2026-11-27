@@ -1,0 +1,1 @@
+/usr/bin/cc -g CMakeFiles/test_morton_grid.dir/test_morton_grid.c.o -o test_morton_grid  ../liboctree.a liboctree_unity.a -lm 

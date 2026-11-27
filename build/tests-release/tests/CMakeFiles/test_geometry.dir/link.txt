@@ -1,0 +1,1 @@
+/usr/bin/cc -O3 -DNDEBUG CMakeFiles/test_geometry.dir/test_geometry.c.o -o test_geometry  ../liboctree.a liboctree_unity.a -lm 

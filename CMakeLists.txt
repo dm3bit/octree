@@ -18,6 +18,24 @@ option(
     OFF
 )
 
+option(
+    OCTREE_BENCHMARK_VECTORIZATION_REPORT
+    "Enable compiler vectorization diagnostics"
+    OFF
+)
+
+option(
+    OCTREE_BENCHMARK_DISABLE_VECTORIZATION
+    "Disable automatic vectorization in experimental geometry"
+    OFF
+)
+
+option(
+    OCTREE_BENCHMARK_NATIVE_ARCH
+    "Optimize experimental geometry for the host CPU"
+    OFF
+)
+
 # Library
 add_library(octree STATIC
     src/octree.c

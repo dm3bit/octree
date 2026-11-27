@@ -1,0 +1,4 @@
+distribution,scene_entity_count,frustum_type,query_id,coverage,node_count,visible_count,visited_nodes,classified_nodes,outside_nodes,inside_nodes,intersecting_nodes,inherited_inside_nodes,visited_leaves,visited_internal,max_stack_size,copied_entities,tested_entities,tested_visible,tested_outside,copied_segments,tested_segments,max_segment_size
+points,10000,orthographic,0,0,3494,0,1,1,1,0,0,0,0,1,1,0,0,0,0,0,0,0
+points,10000,orthographic,1,0.00999999978,3494,101,485,485,341,9,135,0,345,140,27,13,348,88,260,9,72,15
+points,10000,orthographic,2,0.100000001,3494,1038,568,568,119,252,197,0,428,140,28,685,567,353,214,252,123,16

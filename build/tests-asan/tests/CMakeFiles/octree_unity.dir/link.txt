@@ -1,0 +1,2 @@
+/usr/bin/ar qc liboctree_unity.a CMakeFiles/octree_unity.dir/__/vendors/unity/src/unity.c.o
+/usr/bin/ranlib liboctree_unity.a

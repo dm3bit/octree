@@ -1,0 +1,18 @@
+[  6%] Building C object CMakeFiles/octree.dir/src/partition.c.o
+[ 13%] Building C object CMakeFiles/octree.dir/src/morton_grid.c.o
+[ 26%] Building C object CMakeFiles/octree.dir/src/static_tree_query.c.o
+[ 26%] Building C object CMakeFiles/octree.dir/src/static_tree.c.o
+[ 33%] Building C object CMakeFiles/octree.dir/src/static_tree_builder.c.o
+[ 46%] Building C object CMakeFiles/octree.dir/src/grid.c.o
+[ 46%] Building C object CMakeFiles/octree.dir/src/geometry.c.o
+[ 53%] Building C object CMakeFiles/octree.dir/src/morton.c.o
+[ 60%] Building C object CMakeFiles/octree.dir/src/octree.c.o
+[ 66%] Linking C static library liboctree.a
+[ 66%] Built target octree
+[ 73%] Building C object benchmarks/CMakeFiles/octree_benchmark_common.dir/benchmark_common.c.o
+[ 80%] Linking C static library liboctree_benchmark_common.a
+[ 80%] Built target octree_benchmark_common
+[ 86%] Building C object benchmarks/CMakeFiles/bench_subtree_acceptance.dir/experimental/static_tree_query_baseline.c.o
+[ 93%] Building C object benchmarks/CMakeFiles/bench_subtree_acceptance.dir/bench_subtree_acceptance.c.o
+[100%] Linking C executable bench_subtree_acceptance
+[100%] Built target bench_subtree_acceptance

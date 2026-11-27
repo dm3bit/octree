@@ -1,0 +1,1 @@
+/usr/bin/cc -O3 -DNDEBUG -flto=auto -fno-fat-lto-objects CMakeFiles/bench_subtree_acceptance.dir/bench_subtree_acceptance.c.o CMakeFiles/bench_subtree_acceptance.dir/experimental/static_tree_query_baseline.c.o -o bench_subtree_acceptance  liboctree_benchmark_common.a ../liboctree.a -lm 

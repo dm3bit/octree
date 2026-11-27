@@ -1,0 +1,26 @@
+[  9%] Building C object CMakeFiles/octree.dir/src/morton_grid.c.o
+[  9%] Building C object CMakeFiles/octree.dir/src/grid.c.o
+[ 13%] Building C object CMakeFiles/octree.dir/src/static_tree_query.c.o
+[ 18%] Building C object CMakeFiles/octree.dir/src/static_tree.c.o
+[ 22%] Building C object CMakeFiles/octree.dir/src/static_tree_builder.c.o
+[ 31%] Building C object CMakeFiles/octree.dir/src/octree.c.o
+[ 31%] Building C object CMakeFiles/octree.dir/src/geometry.c.o
+[ 36%] Building C object CMakeFiles/octree.dir/src/partition.c.o
+[ 40%] Building C object CMakeFiles/octree.dir/src/morton.c.o
+[ 45%] Linking C static library liboctree.a
+[ 45%] Built target octree
+[ 50%] Building C object benchmarks/CMakeFiles/octree_geometry_experimental.dir/experimental/geometry_batch_aosoa.c.o
+[ 54%] Building C object benchmarks/CMakeFiles/octree_geometry_experimental.dir/experimental/geometry_batch_indexed.c.o
+[ 59%] Building C object benchmarks/CMakeFiles/octree_geometry_experimental.dir/experimental/geometry_batch.c.o
+[ 63%] Building C object benchmarks/CMakeFiles/octree_geometry_experimental.dir/experimental/geometry_compaction.c.o
+[ 68%] Building C object benchmarks/CMakeFiles/octree_geometry_experimental.dir/experimental/geometry_batch_frustum.c.o
+[ 72%] Building C object benchmarks/CMakeFiles/octree_geometry_experimental.dir/experimental/geometry_batch_prepared.c.o
+[ 77%] Building C object benchmarks/CMakeFiles/octree_geometry_experimental.dir/experimental/geometry_batch_selection.c.o
+[ 81%] Building C object benchmarks/CMakeFiles/octree_benchmark_common.dir/benchmark_common.c.o
+[ 86%] Linking C static library liboctree_geometry_experimental.a
+[ 90%] Linking C static library liboctree_benchmark_common.a
+[ 90%] Built target octree_geometry_experimental
+[ 90%] Built target octree_benchmark_common
+[ 95%] Building C object benchmarks/CMakeFiles/bench_geometry_compaction.dir/bench_geometry_compaction.c.o
+[100%] Linking C executable bench_geometry_compaction
+[100%] Built target bench_geometry_compaction

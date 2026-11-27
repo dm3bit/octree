@@ -1,0 +1,8 @@
+distribution,scene_entity_count,frustum_type,query_id,mask,active_planes,node_inputs,node_outputs,tested_segments,tested_entities
+points,10000,orthographic,0,0x3F,6,1,0,0,0
+points,10000,orthographic,1,0x00,0,0,9,0,0
+points,10000,orthographic,1,0x02,1,484,135,72,348
+points,10000,orthographic,1,0x3F,6,1,0,0,0
+points,10000,orthographic,2,0x00,0,0,252,0,0
+points,10000,orthographic,2,0x02,1,567,197,123,567
+points,10000,orthographic,2,0x3F,6,1,0,0,0

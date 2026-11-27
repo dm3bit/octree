@@ -1,0 +1,1 @@
+/usr/bin/cc -O3 -DNDEBUG CMakeFiles/test_morton.dir/test_morton.c.o -o test_morton  ../liboctree.a liboctree_unity.a -lm 

@@ -1,0 +1,10 @@
+test_geometry 1 0.0804218
+test_grid 1 0.0019635
+test_morton 1 0.229742
+test_morton_grid 1 0.00506642
+test_partition 1 0.133374
+test_static_tree 1 0.00189472
+test_static_tree_builder 1 0.157004
+test_static_tree_query 1 0.525235
+test_subtree_acceptance 1 0.00112635
+---

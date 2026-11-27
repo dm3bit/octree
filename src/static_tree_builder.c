@@ -283,6 +283,7 @@ static bool append_leaf(
         pending->location.depth,
         pending->entity_begin,
         pending->entity_count,
+        pending->entity_count,
         0u
     ) != OT_NODE_ID_INVALID;
 }
@@ -443,6 +444,7 @@ static bool process_build_node(
         depth,
         pending->entity_begin,
         (uint32_t)retained,
+        pending->entity_count,
         child_count
     ) != OT_NODE_ID_INVALID;
 }
@@ -548,11 +550,11 @@ static bool initialize_node_bounds(
         const ot_entity_segment_t segment =
             tree->entity_segments[node_id];
 
-        if ((size_t)segment.begin >
-                tree->entity_count ||
-            (size_t)segment.length >
-                tree->entity_count -
-                    (size_t)segment.begin) {
+        const size_t subtree_count = tree->subtree_entity_counts[node_id];
+
+        if ((size_t)segment.begin > tree->entity_count ||
+            subtree_count > tree->entity_count - (size_t)segment.begin ||
+            subtree_count == 0u || (size_t)segment.length > subtree_count) {
 
             return false;
         }
@@ -597,6 +599,11 @@ static bool initialize_node_bounds(
             return false;
         }
 
+        /* Validate the contiguous partition invariant while visiting
+         * children for the existing bottom-up MBR pass. */
+        size_t cursor = (size_t)segment.begin + segment.length;
+        const size_t subtree_end = (size_t)segment.begin + subtree_count;
+
         for (ot_node_id_t child = children.begin;
              child < children.end;
              ++child) {
@@ -607,6 +614,13 @@ static bool initialize_node_bounds(
 
                 return false;
             }
+
+            const size_t child_size = tree->subtree_entity_counts[child];
+            if ((size_t)tree->entity_segments[child].begin != cursor ||
+                child_size == 0u || child_size > subtree_end - cursor) {
+                return false;
+            }
+            cursor += child_size;
 
             ot_aabb_expand(
                 &bounds,
@@ -619,7 +633,7 @@ static bool initialize_node_bounds(
          * at least one entity in its subtree.
          */
 
-        if (!ot_aabb_is_valid(&bounds)) {
+        if (cursor != subtree_end || !ot_aabb_is_valid(&bounds)) {
             return false;
         }
 

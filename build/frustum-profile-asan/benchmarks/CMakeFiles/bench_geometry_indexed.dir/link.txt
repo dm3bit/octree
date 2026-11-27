@@ -1,0 +1,1 @@
+/usr/bin/cc -fsanitize=address,undefined -fno-omit-frame-pointer -g -fsanitize=address,undefined CMakeFiles/bench_geometry_indexed.dir/bench_geometry_indexed.c.o -o bench_geometry_indexed  liboctree_benchmark_common.a liboctree_geometry_experimental.a ../liboctree.a -lm 

@@ -1,0 +1,1 @@
+/usr/bin/cc -O3 -DNDEBUG CMakeFiles/bench_geometry_compaction.dir/bench_geometry_compaction.c.o -o bench_geometry_compaction  liboctree_benchmark_common.a liboctree_geometry_experimental.a ../liboctree.a -lm 

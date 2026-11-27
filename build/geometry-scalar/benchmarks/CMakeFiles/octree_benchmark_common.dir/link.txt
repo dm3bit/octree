@@ -1,0 +1,2 @@
+/usr/bin/ar qc liboctree_benchmark_common.a CMakeFiles/octree_benchmark_common.dir/benchmark_common.c.o
+/usr/bin/ranlib liboctree_benchmark_common.a

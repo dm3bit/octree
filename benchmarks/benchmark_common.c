@@ -337,7 +337,7 @@ bool bench_collect_tree_stats(const ot_static_tree_t* tree, bench_tree_stats_t* 
     bench_tree_stats_t stats = {0};
     stats.entity_count = tree->entity_count;
     stats.node_count = tree->node_count;
-    const size_t node_size = sizeof(ot_entity_segment_t) + sizeof(ot_depth_t) + sizeof(ot_aabb_t);
+    const size_t node_size = sizeof(ot_entity_segment_t) + sizeof(ot_depth_t) + sizeof(ot_aabb_t) + sizeof(uint32_t);
     if (!add_payload(&stats.used_payload_bytes, tree->node_count, node_size) ||
         !add_payload(&stats.used_payload_bytes, tree->child_segment_count, sizeof(ot_node_id_t)) ||
         !add_payload(&stats.used_payload_bytes, tree->entity_count, sizeof(ot_entity_id_t)) ||

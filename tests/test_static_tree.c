@@ -144,23 +144,30 @@ static ot_node_id_t append_node(
     ot_depth_t depth,
     uint32_t entity_begin,
     uint32_t entity_count,
+    uint32_t subtree_entity_count,
     uint32_t child_count)
 {
-    const ot_node_id_t expected =
-        (ot_node_id_t)tree.node_count;
-
-    const ot_node_id_t actual =
+    const ot_node_id_t node_id =
         ot_static_tree_append_node(
             &tree,
             depth,
             entity_begin,
             entity_count,
+            subtree_entity_count,
             child_count
         );
 
-    TEST_ASSERT_EQUAL_UINT32(expected, actual);
+    TEST_ASSERT_NOT_EQUAL(
+        OT_NODE_ID_INVALID,
+        node_id
+    );
 
-    return actual;
+    TEST_ASSERT_EQUAL_UINT32(
+        subtree_entity_count,
+        tree.subtree_entity_counts[node_id]
+    );
+
+    return node_id;
 }
 
 /* Fixtures */
@@ -217,6 +224,7 @@ static void test_init(void)
     TEST_ASSERT_NULL(tree.entity_segments);
     TEST_ASSERT_NULL(tree.node_depths);
     TEST_ASSERT_NULL(tree.node_bounds);
+    TEST_ASSERT_NULL(tree.subtree_entity_counts);
 
     TEST_ASSERT_EQUAL_UINT64(
         1u,
@@ -271,6 +279,7 @@ static void test_init_empty_tree(void)
     TEST_ASSERT_NULL(tree.entity_segments);
     TEST_ASSERT_NULL(tree.node_depths);
     TEST_ASSERT_NULL(tree.node_bounds);
+    TEST_ASSERT_NULL(tree.subtree_entity_counts);
     TEST_ASSERT_NULL(tree.child_segment_begins);
 
     assert_aabb(
@@ -533,7 +542,7 @@ static void test_init_preserves_destination(void)
 
 static void test_destroy(void)
 {
-    append_node(0u, 0u, 64u, 0u);
+    append_node(0u, 0u, 64u, 64u, 0u);
 
     ot_static_tree_destroy(&tree);
 
@@ -564,13 +573,14 @@ static void test_destroy(void)
     TEST_ASSERT_NULL(tree.entity_segments);
     TEST_ASSERT_NULL(tree.node_depths);
     TEST_ASSERT_NULL(tree.node_bounds);
+    TEST_ASSERT_NULL(tree.subtree_entity_counts);
     TEST_ASSERT_NULL(tree.entity_ids);
     TEST_ASSERT_NULL(tree.child_segment_begins);
 }
 
 static void test_destroy_repeated(void)
 {
-    append_node(0u, 0u, 64u, 0u);
+    append_node(0u, 0u, 64u, 64u, 0u);
 
     ot_static_tree_destroy(&tree);
     ot_static_tree_destroy(&tree);
@@ -579,6 +589,7 @@ static void test_destroy_repeated(void)
     TEST_ASSERT_NULL(tree.entity_segments);
     TEST_ASSERT_NULL(tree.node_depths);
     TEST_ASSERT_NULL(tree.node_bounds);
+    TEST_ASSERT_NULL(tree.subtree_entity_counts);
     TEST_ASSERT_NULL(tree.child_segment_begins);
 
     TEST_ASSERT_EQUAL_UINT64(
@@ -595,6 +606,7 @@ static void test_destroy_zero_initialized(void)
 
     TEST_ASSERT_NULL(value.entity_ids);
     TEST_ASSERT_NULL(value.node_bounds);
+    TEST_ASSERT_NULL(value.subtree_entity_counts);
 }
 
 static void test_destroy_null(void)
@@ -604,7 +616,7 @@ static void test_destroy_null(void)
 
 static void test_reinitialize_after_destroy(void)
 {
-    append_node(0u, 0u, 64u, 0u);
+    append_node(0u, 0u, 64u, 64u, 0u);
 
     reinitialize_tree(5u, 128u);
 
@@ -650,6 +662,7 @@ static void test_reserve_nodes(void)
     TEST_ASSERT_NOT_NULL(tree.entity_segments);
     TEST_ASSERT_NOT_NULL(tree.node_depths);
     TEST_ASSERT_NOT_NULL(tree.node_bounds);
+    TEST_ASSERT_NOT_NULL(tree.subtree_entity_counts);
 }
 
 static void test_reserve_zero(void)
@@ -669,6 +682,7 @@ static void test_reserve_zero(void)
     TEST_ASSERT_NULL(tree.entity_segments);
     TEST_ASSERT_NULL(tree.node_depths);
     TEST_ASSERT_NULL(tree.node_bounds);
+    TEST_ASSERT_NULL(tree.subtree_entity_counts);
 }
 
 static void test_reserve_does_not_shrink(void)
@@ -679,6 +693,8 @@ static void test_reserve_does_not_shrink(void)
             128u
         )
     );
+
+    uint32_t* subtree_counts = tree.subtree_entity_counts;
 
     ot_entity_segment_t* segments =
         tree.entity_segments;
@@ -715,6 +731,8 @@ static void test_reserve_does_not_shrink(void)
         bounds,
         tree.node_bounds
     );
+    TEST_ASSERT_EQUAL_PTR(subtree_counts, tree.subtree_entity_counts);
+
 }
 
 static void test_reserve_null_tree(void)
@@ -729,9 +747,9 @@ static void test_reserve_null_tree(void)
 
 static void test_reserve_preserves_nodes(void)
 {
-    append_node(0u, 0u, 4u, 2u);
-    append_node(2u, 4u, 20u, 0u);
-    append_node(1u, 24u, 40u, 0u);
+    append_node(0u, 0u, 4u, 64u, 2u);
+    append_node(2u, 4u, 20u, 20u, 0u);
+    append_node(1u, 24u, 40u, 40u, 0u);
 
     const ot_aabb_t root_bounds = make_aabb(
         1.0f, 2.0f, 3.0f,
@@ -770,6 +788,10 @@ static void test_reserve_preserves_nodes(void)
     );
 
     /* Entity segments */
+
+    TEST_ASSERT_EQUAL_UINT32(64u, tree.subtree_entity_counts[0]);
+    TEST_ASSERT_EQUAL_UINT32(20u, tree.subtree_entity_counts[1]);
+    TEST_ASSERT_EQUAL_UINT32(40u, tree.subtree_entity_counts[2]);
 
     assert_entity_segment(
         0u, 4u,
@@ -842,6 +864,8 @@ static void test_reserve_excessive_capacity(void)
         )
     );
 
+    uint32_t* subtree_counts = tree.subtree_entity_counts;
+
     ot_entity_segment_t* segments =
         tree.entity_segments;
 
@@ -864,6 +888,8 @@ static void test_reserve_excessive_capacity(void)
         segments,
         tree.entity_segments
     );
+
+    TEST_ASSERT_EQUAL_PTR(subtree_counts, tree.subtree_entity_counts);
 #endif
 }
 
@@ -891,6 +917,7 @@ static void test_reserve_allocation_size_overflow(void)
     );
 
     TEST_ASSERT_NULL(tree.node_bounds);
+    TEST_ASSERT_NULL(tree.subtree_entity_counts);
 #endif
 }
 
@@ -899,7 +926,7 @@ static void test_reserve_allocation_size_overflow(void)
 static void test_append_root_leaf(void)
 {
     const ot_node_id_t root =
-        append_node(0u, 0u, 64u, 0u);
+        append_node(0u, 0u, 64u, 64u, 0u);
 
     TEST_ASSERT_EQUAL_UINT32(
         OT_NODE_ID_ROOT,
@@ -941,7 +968,7 @@ static void test_append_root_leaf(void)
 static void test_append_root_with_children(void)
 {
     const ot_node_id_t root =
-        append_node(0u, 0u, 4u, 3u);
+        append_node(0u, 0u, 4u, 64u, 3u);
 
     TEST_ASSERT_EQUAL_UINT64(
         1u,
@@ -976,7 +1003,7 @@ static void test_append_root_with_children(void)
 static void test_append_empty_internal_node(void)
 {
     const ot_node_id_t root =
-        append_node(0u, 0u, 0u, 2u);
+        append_node(0u, 0u, 0u, 64u, 2u);
 
     assert_entity_segment(
         0u,
@@ -999,7 +1026,7 @@ static void test_append_zero_depth_tree(void)
     reinitialize_tree(0u, 64u);
 
     const ot_node_id_t root =
-        append_node(0u, 0u, 64u, 0u);
+        append_node(0u, 0u, 64u, 64u, 0u);
 
     TEST_ASSERT_EQUAL_UINT32(
         OT_NODE_ID_ROOT,
@@ -1021,12 +1048,13 @@ static void test_append_maximum_depth_node(void)
         64u
     );
 
-    append_node(0u, 0u, 0u, 1u);
+    append_node(0u, 0u, 0u, 64u, 1u);
 
     const ot_node_id_t child =
         append_node(
             OT_MORTON_MAX_DEPTH,
             0u,
+            64u,
             64u,
             0u
         );
@@ -1050,6 +1078,7 @@ static void test_root_all_children(void)
         0u,
         0u,
         0u,
+        64u,
         OT_CHILD_COUNT
     );
 
@@ -1060,6 +1089,7 @@ static void test_root_all_children(void)
         append_node(
             1u,
             i * 8u,
+            8u,
             8u,
             0u
         );
@@ -1099,11 +1129,11 @@ static void test_child_segments_intermediate_leaf(void)
      *     └── D (4)
      */
 
-    append_node(0u, 0u,  0u, 2u);
-    append_node(1u, 0u, 16u, 0u);
-    append_node(1u, 16u, 0u, 2u);
-    append_node(2u, 16u, 24u, 0u);
-    append_node(2u, 40u, 24u, 0u);
+    append_node(0u, 0u,  0u, 64u, 2u);
+    append_node(1u, 0u, 16u, 16u, 0u);
+    append_node(1u, 16u, 0u, 48u, 2u);
+    append_node(2u, 16u, 24u, 24u, 0u);
+    append_node(2u, 40u, 24u, 24u, 0u);
 
     const ot_node_id_t expected[] = {
         1u, 3u, 3u, 5u
@@ -1156,16 +1186,16 @@ static void test_child_segments_multiple_gaps(void)
      *     └── F (6)
      */
 
-    append_node(0u, 0u,  0u, 4u);
+    append_node(0u, 0u,  0u, 64u, 4u);
 
-    append_node(1u, 0u,  8u, 0u);
-    append_node(1u, 8u,  8u, 0u);
-    append_node(1u, 16u, 8u, 0u);
+    append_node(1u, 0u,  8u, 8u, 0u);
+    append_node(1u, 8u,  8u, 8u, 0u);
+    append_node(1u, 16u, 8u, 8u, 0u);
 
-    append_node(1u, 24u, 0u, 2u);
+    append_node(1u, 24u, 0u, 40u, 2u);
 
-    append_node(2u, 24u, 20u, 0u);
-    append_node(2u, 44u, 20u, 0u);
+    append_node(2u, 24u, 20u, 20u, 0u);
+    append_node(2u, 44u, 20u, 20u, 0u);
 
     const ot_node_id_t expected[] = {
         1u, 5u, 5u, 5u, 5u, 7u
@@ -1217,15 +1247,15 @@ static void test_child_segments_multiple_parents(void)
      *     └── F (6)
      */
 
-    append_node(0u, 0u,  0u, 2u);
+    append_node(0u, 0u,  0u, 64u, 2u);
 
-    append_node(1u, 0u,  0u, 2u);
-    append_node(1u, 32u, 0u, 2u);
+    append_node(1u, 0u,  0u, 32u, 2u);
+    append_node(1u, 32u, 0u, 32u, 2u);
 
-    append_node(2u, 0u,  16u, 0u);
-    append_node(2u, 16u, 16u, 0u);
-    append_node(2u, 32u, 16u, 0u);
-    append_node(2u, 48u, 16u, 0u);
+    append_node(2u, 0u,  16u, 16u, 0u);
+    append_node(2u, 16u, 16u, 16u, 0u);
+    append_node(2u, 32u, 16u, 16u, 0u);
+    append_node(2u, 48u, 16u, 16u, 0u);
 
     const ot_node_id_t expected[] = {
         1u, 3u, 5u, 7u
@@ -1270,10 +1300,10 @@ static void test_path_compressed_tree(void)
 
     reinitialize_tree(10u, 64u);
 
-    append_node(0u, 0u,  0u, 2u);
-    append_node(5u, 0u, 32u, 0u);
-    append_node(2u, 32u, 0u, 1u);
-    append_node(7u, 32u, 32u, 0u);
+    append_node(0u, 0u,  0u, 64u, 2u);
+    append_node(5u, 0u, 32u, 32u, 0u);
+    append_node(2u, 32u, 0u, 32u, 1u);
+    append_node(7u, 32u, 32u, 32u, 0u);
 
     const uint8_t expected_depths[] = {
         0u, 5u, 2u, 7u
@@ -1304,9 +1334,9 @@ static void test_path_compressed_tree(void)
 
 static void test_node_entity_segment(void)
 {
-    append_node(0u, 0u, 4u, 2u);
-    append_node(1u, 4u, 20u, 0u);
-    append_node(1u, 24u, 40u, 0u);
+    append_node(0u, 0u, 4u, 64u, 2u);
+    append_node(1u, 4u, 20u, 20u, 0u);
+    append_node(1u, 24u, 40u, 40u, 0u);
 
     assert_entity_segment(
         0u, 4u,
@@ -1335,9 +1365,9 @@ static void test_node_entity_segment(void)
 
 static void test_node_entities(void)
 {
-    append_node(0u, 0u, 4u, 2u);
-    append_node(1u, 4u, 20u, 0u);
-    append_node(1u, 24u, 40u, 0u);
+    append_node(0u, 0u, 4u, 64u, 2u);
+    append_node(1u, 4u, 20u, 20u, 0u);
+    append_node(1u, 24u, 40u, 40u, 0u);
 
     for (size_t i = 0u;
          i < tree.entity_count;
@@ -1379,7 +1409,7 @@ static void test_node_entities(void)
 
 static void test_node_entities_empty(void)
 {
-    append_node(0u, 0u, 0u, 2u);
+    append_node(0u, 0u, 0u, 64u, 2u);
 
     size_t count = 123u;
 
@@ -1409,10 +1439,10 @@ static void test_nonmonotonic_entity_segments(void)
      * A's child owns [3,32).
      */
 
-    append_node(0u, 0u, 2u, 2u);
-    append_node(1u, 2u, 1u, 1u);
-    append_node(1u, 32u, 32u, 0u);
-    append_node(2u, 3u, 29u, 0u);
+    append_node(0u, 0u, 2u, 64u, 2u);
+    append_node(1u, 2u, 1u, 30u, 1u);
+    append_node(1u, 32u, 32u, 32u, 0u);
+    append_node(2u, 3u, 29u, 29u, 0u);
 
     assert_entity_segment(
         32u, 32u,
@@ -1438,8 +1468,8 @@ static void test_nonmonotonic_entity_segments(void)
 
 static void test_node_depth(void)
 {
-    append_node(0u, 0u, 0u, 1u);
-    append_node(3u, 0u, 64u, 0u);
+    append_node(0u, 0u, 0u, 64u, 1u);
+    append_node(3u, 0u, 64u, 64u, 0u);
 
     TEST_ASSERT_EQUAL_UINT8(
         0u,
@@ -1454,7 +1484,7 @@ static void test_node_depth(void)
 
 static void test_node_bounds_initially_empty(void)
 {
-    append_node(0u, 0u, 64u, 0u);
+    append_node(0u, 0u, 64u, 64u, 0u);
 
     const ot_aabb_t* bounds =
         ot_static_tree_node_bounds(
@@ -1469,7 +1499,7 @@ static void test_node_bounds_initially_empty(void)
 
 static void test_node_bounds(void)
 {
-    append_node(0u, 0u, 64u, 0u);
+    append_node(0u, 0u, 64u, 64u, 0u);
 
     const ot_aabb_t expected = make_aabb(
          1.0f,  2.0f,  3.0f,
@@ -1496,7 +1526,7 @@ static void test_node_bounds(void)
 
 static void test_node_access_invalid_id(void)
 {
-    append_node(0u, 0u, 64u, 0u);
+    append_node(0u, 0u, 64u, 64u, 0u);
 
     const ot_node_id_t invalid_ids[] = {
         1u,
@@ -1585,7 +1615,7 @@ static void test_node_access_null_tree(void)
 
 static void test_node_entities_null_count(void)
 {
-    append_node(0u, 0u, 64u, 0u);
+    append_node(0u, 0u, 64u, 64u, 0u);
 
     TEST_ASSERT_NULL(
         ot_static_tree_node_entities(
@@ -1643,7 +1673,7 @@ static void test_append_null_tree(void)
         OT_NODE_ID_INVALID,
         ot_static_tree_append_node(
             NULL,
-            0u, 0u, 1u, 0u
+            0u, 0u, 1u, 1u, 0u
         )
     );
 }
@@ -1656,7 +1686,7 @@ static void test_append_uninitialized_tree(void)
         OT_NODE_ID_INVALID,
         ot_static_tree_append_node(
             &value,
-            0u, 0u, 1u, 0u
+            0u, 0u, 1u, 1u, 0u
         )
     );
 }
@@ -1669,7 +1699,7 @@ static void test_append_to_empty_tree(void)
         OT_NODE_ID_INVALID,
         ot_static_tree_append_node(
             &tree,
-            0u, 0u, 0u, 0u
+            0u, 0u, 1u, 1u, 0u
         )
     );
 
@@ -1685,7 +1715,7 @@ static void test_append_invalid_root_depth(void)
         OT_NODE_ID_INVALID,
         ot_static_tree_append_node(
             &tree,
-            1u, 0u, 64u, 0u
+            1u, 0u, 64u, 64u, 0u
         )
     );
 
@@ -1697,13 +1727,13 @@ static void test_append_invalid_root_depth(void)
 
 static void test_append_excessive_depth(void)
 {
-    append_node(0u, 0u, 0u, 1u);
+    append_node(0u, 0u, 0u, 64u, 1u);
 
     TEST_ASSERT_EQUAL_UINT32(
         OT_NODE_ID_INVALID,
         ot_static_tree_append_node(
             &tree,
-            4u, 0u, 64u, 0u
+            4u, 0u, 64u, 64u, 0u
         )
     );
 
@@ -1715,13 +1745,13 @@ static void test_append_excessive_depth(void)
 
 static void test_append_non_root_depth_zero(void)
 {
-    append_node(0u, 0u, 0u, 1u);
+    append_node(0u, 0u, 0u, 64u, 1u);
 
     TEST_ASSERT_EQUAL_UINT32(
         OT_NODE_ID_INVALID,
         ot_static_tree_append_node(
             &tree,
-            0u, 0u, 64u, 0u
+            0u, 0u, 64u, 64u, 0u
         )
     );
 
@@ -1733,44 +1763,52 @@ static void test_append_non_root_depth_zero(void)
 
 static void test_append_entity_begin_outside(void)
 {
+    append_node(0u, 0u, 0u, 64u, 1u);
+
     TEST_ASSERT_EQUAL_UINT32(
         OT_NODE_ID_INVALID,
         ot_static_tree_append_node(
             &tree,
-            0u,
+            1u,
             65u,
+            1u,
             1u,
             0u
         )
     );
 
     TEST_ASSERT_EQUAL_UINT64(
-        0u,
+        1u,
         tree.node_count
     );
 }
 
 static void test_append_entity_length_outside(void)
 {
+    append_node(0u, 0u, 0u, 64u, 1u);
+
     TEST_ASSERT_EQUAL_UINT32(
         OT_NODE_ID_INVALID,
         ot_static_tree_append_node(
             &tree,
-            0u,
+            1u,
             32u,
+            33u,
             33u,
             0u
         )
     );
 
     TEST_ASSERT_EQUAL_UINT64(
-        0u,
+        1u,
         tree.node_count
     );
 }
 
 static void test_append_entity_segment_overflow(void)
 {
+    append_node(0u, 0u, 0u, 64u, 1u);
+
     /*
      * A naive uint32_t begin + length calculation
      * would overflow for these values.
@@ -1780,8 +1818,9 @@ static void test_append_entity_segment_overflow(void)
         OT_NODE_ID_INVALID,
         ot_static_tree_append_node(
             &tree,
-            0u,
+            1u,
             UINT32_MAX,
+            2u,
             2u,
             0u
         )
@@ -1791,15 +1830,16 @@ static void test_append_entity_segment_overflow(void)
         OT_NODE_ID_INVALID,
         ot_static_tree_append_node(
             &tree,
-            0u,
             1u,
+            1u,
+            UINT32_MAX,
             UINT32_MAX,
             0u
         )
     );
 
     TEST_ASSERT_EQUAL_UINT64(
-        0u,
+        1u,
         tree.node_count
     );
 }
@@ -1808,10 +1848,10 @@ static void test_append_entity_segment_exact_end(void)
 {
     reinitialize_tree(3u, 64u);
 
-    append_node(0u, 0u, 32u, 1u);
+    append_node(0u, 0u, 32u, 64u, 1u);
 
     const ot_node_id_t child =
-        append_node(1u, 32u, 32u, 0u);
+        append_node(1u, 32u, 32u, 32u, 0u);
 
     assert_entity_segment(
         32u,
@@ -1829,6 +1869,7 @@ static void test_append_excessive_child_count(void)
             0u,
             0u,
             0u,
+            64u,
             OT_CHILD_COUNT + 1u
         )
     );
@@ -1841,7 +1882,7 @@ static void test_append_excessive_child_count(void)
 
 static void test_append_children_at_maximum_depth(void)
 {
-    append_node(0u, 0u, 0u, 1u);
+    append_node(0u, 0u, 0u, 64u, 1u);
 
     TEST_ASSERT_EQUAL_UINT32(
         OT_NODE_ID_INVALID,
@@ -1850,6 +1891,7 @@ static void test_append_children_at_maximum_depth(void)
             3u,
             0u,
             32u,
+            64u,
             1u
         )
     );
@@ -1871,6 +1913,7 @@ static void test_append_children_at_zero_depth_limit(void)
             0u,
             0u,
             0u,
+            64u,
             1u
         )
     );
@@ -1890,6 +1933,7 @@ static void test_append_empty_leaf(void)
             0u,
             0u,
             0u,
+            0u,
             0u
         )
     );
@@ -1902,7 +1946,7 @@ static void test_append_empty_leaf(void)
 
 static void test_append_unscheduled_node(void)
 {
-    append_node(0u, 0u, 64u, 0u);
+    append_node(0u, 0u, 64u, 64u, 0u);
 
     /*
      * The root has no children.
@@ -1916,6 +1960,7 @@ static void test_append_unscheduled_node(void)
             1u,
             0u,
             1u,
+            1u,
             0u
         )
     );
@@ -1928,10 +1973,10 @@ static void test_append_unscheduled_node(void)
 
 static void test_append_exceeds_scheduled_children(void)
 {
-    append_node(0u, 0u, 0u, 2u);
+    append_node(0u, 0u, 0u, 64u, 2u);
 
-    append_node(1u, 0u, 32u, 0u);
-    append_node(1u, 32u, 32u, 0u);
+    append_node(1u, 0u, 32u, 32u, 0u);
+    append_node(1u, 32u, 32u, 32u, 0u);
 
     /*
      * All scheduled children have now been created.
@@ -1943,6 +1988,7 @@ static void test_append_exceeds_scheduled_children(void)
             &tree,
             1u,
             0u,
+            1u,
             1u,
             0u
         )
@@ -1956,8 +2002,8 @@ static void test_append_exceeds_scheduled_children(void)
 
 static void test_append_failure_preserves_state(void)
 {
-    append_node(0u, 0u, 4u, 2u);
-    append_node(1u, 4u, 20u, 0u);
+    append_node(0u, 0u, 4u, 64u, 2u);
+    append_node(1u, 4u, 20u, 20u, 0u);
 
     const ot_aabb_t expected = make_aabb(
         1.0f, 2.0f, 3.0f,
@@ -1979,6 +2025,7 @@ static void test_append_failure_preserves_state(void)
             4u,
             24u,
             40u,
+            40u,
             0u
         )
     );
@@ -1992,6 +2039,9 @@ static void test_append_failure_preserves_state(void)
         boundary_count,
         tree.child_segment_count
     );
+
+    TEST_ASSERT_EQUAL_UINT32(64u, tree.subtree_entity_counts[0]);
+    TEST_ASSERT_EQUAL_UINT32(20u, tree.subtree_entity_counts[1]);
 
     assert_entity_segment(
         0u, 4u,
@@ -2019,7 +2069,7 @@ static void test_append_failure_preserves_state(void)
      */
 
     const ot_node_id_t child =
-        append_node(1u, 24u, 40u, 0u);
+        append_node(1u, 24u, 40u, 40u, 0u);
 
     TEST_ASSERT_EQUAL_UINT32(2u, child);
 
@@ -2027,6 +2077,112 @@ static void test_append_failure_preserves_state(void)
         3u,
         tree.node_count
     );
+}
+
+static void test_append_subtree_count_smaller_than_entity_count(void)
+{
+    append_node(0u, 0u, 0u, 64u, 1u);
+
+    TEST_ASSERT_EQUAL_UINT32(
+        OT_NODE_ID_INVALID,
+        ot_static_tree_append_node(
+            &tree,
+            1u, 0u, 8u, 7u, 0u
+        )
+    );
+
+    TEST_ASSERT_EQUAL_UINT64(1u, tree.node_count);
+    TEST_ASSERT_EQUAL_UINT32(64u, tree.subtree_entity_counts[0]);
+}
+
+static void test_append_subtree_range_outside(void)
+{
+    append_node(0u, 0u, 0u, 64u, 1u);
+
+    TEST_ASSERT_EQUAL_UINT32(
+        OT_NODE_ID_INVALID,
+        ot_static_tree_append_node(
+            &tree,
+            1u, 60u, 1u, 5u, 1u
+        )
+    );
+
+    TEST_ASSERT_EQUAL_UINT64(1u, tree.node_count);
+    TEST_ASSERT_EQUAL_UINT32(64u, tree.subtree_entity_counts[0]);
+}
+
+static void test_append_zero_subtree_count(void)
+{
+    append_node(0u, 0u, 0u, 64u, 1u);
+
+    TEST_ASSERT_EQUAL_UINT32(
+        OT_NODE_ID_INVALID,
+        ot_static_tree_append_node(
+            &tree,
+            1u, 0u, 0u, 0u, 1u
+        )
+    );
+
+    TEST_ASSERT_EQUAL_UINT64(1u, tree.node_count);
+    TEST_ASSERT_EQUAL_UINT32(64u, tree.subtree_entity_counts[0]);
+}
+
+static void test_append_leaf_subtree_count_mismatch(void)
+{
+    append_node(0u, 0u, 0u, 64u, 1u);
+
+    TEST_ASSERT_EQUAL_UINT32(
+        OT_NODE_ID_INVALID,
+        ot_static_tree_append_node(
+            &tree,
+            1u, 0u, 1u, 2u, 0u
+        )
+    );
+
+    TEST_ASSERT_EQUAL_UINT64(1u, tree.node_count);
+    TEST_ASSERT_EQUAL_UINT32(64u, tree.subtree_entity_counts[0]);
+}
+
+static void test_append_insufficient_subtree_entities_for_children(void)
+{
+    append_node(0u, 0u, 0u, 64u, 1u);
+
+    TEST_ASSERT_EQUAL_UINT32(
+        OT_NODE_ID_INVALID,
+        ot_static_tree_append_node(
+            &tree,
+            1u, 0u, 2u, 3u, 2u
+        )
+    );
+
+    TEST_ASSERT_EQUAL_UINT64(1u, tree.node_count);
+    TEST_ASSERT_EQUAL_UINT32(64u, tree.subtree_entity_counts[0]);
+}
+
+static void test_append_root_subtree_count_mismatch(void)
+{
+    TEST_ASSERT_EQUAL_UINT32(
+        OT_NODE_ID_INVALID,
+        ot_static_tree_append_node(
+            &tree,
+            0u, 0u, 32u, 32u, 0u
+        )
+    );
+
+    TEST_ASSERT_EQUAL_UINT64(0u, tree.node_count);
+}
+
+static void test_append_root_subtree_begin_nonzero(void)
+{
+    TEST_ASSERT_EQUAL_UINT32(
+        OT_NODE_ID_INVALID,
+        ot_static_tree_append_node(
+            &tree,
+            0u, 1u, 63u, 63u, 0u
+        )
+    );
+
+    TEST_ASSERT_EQUAL_UINT64(0u, tree.node_count);
 }
 
 /* Structural tests */
@@ -2052,6 +2208,34 @@ static ot_depth_t full_tree_node_depth(
     }
 
     return 3u;
+}
+
+/* A complete tree's nodes are stored breadth-first,
+ * while each subtree occupies a contiguous entity range. */
+static uint32_t full_tree_subtree_count(ot_depth_t depth)
+{
+    uint32_t count = 1u;
+
+    for (ot_depth_t d = depth; d < FULL_TREE_DEPTH; ++d) {
+        count *= OT_CHILD_COUNT;
+    }
+
+    return count;
+}
+
+static uint32_t full_tree_entity_begin(
+    ot_node_id_t id,
+    ot_depth_t depth)
+{
+    uint32_t level_begin = 0u;
+    uint32_t level_count = 1u;
+
+    for (ot_depth_t d = 0u; d < depth; ++d) {
+        level_begin += level_count;
+        level_count *= OT_CHILD_COUNT;
+    }
+
+    return (id - level_begin) * full_tree_subtree_count(depth);
 }
 
 static ot_aabb_t make_test_node_bounds(
@@ -2086,10 +2270,11 @@ static void build_full_tree(void)
         const bool is_leaf =
             depth == FULL_TREE_DEPTH;
 
+        const uint32_t subtree_entity_count =
+            full_tree_subtree_count(depth);
+
         const uint32_t entity_begin =
-            is_leaf
-                ? id - FULL_TREE_INTERNAL_COUNT
-                : 0u;
+            full_tree_entity_begin(id, depth);
 
         const uint32_t entity_count =
             is_leaf ? 1u : 0u;
@@ -2102,6 +2287,7 @@ static void build_full_tree(void)
                 depth,
                 entity_begin,
                 entity_count,
+                subtree_entity_count,
                 child_count
             );
 
@@ -2175,21 +2361,16 @@ static void test_automatic_capacity_growth(void)
             tree.node_bounds[id]
         );
 
-        if (id < FULL_TREE_INTERNAL_COUNT) {
+        assert_entity_segment(
+            full_tree_entity_begin(id, expected_depth),
+            expected_depth == FULL_TREE_DEPTH ? 1u : 0u,
+            tree.entity_segments[id]
+        );
 
-            assert_entity_segment(
-                0u, 0u,
-                tree.entity_segments[id]
-            );
-
-        } else {
-
-            assert_entity_segment(
-                id - FULL_TREE_INTERNAL_COUNT,
-                1u,
-                tree.entity_segments[id]
-            );
-        }
+        TEST_ASSERT_EQUAL_UINT32(
+            full_tree_subtree_count(expected_depth),
+            tree.subtree_entity_counts[id]
+        );
     }
 }
 
@@ -2289,6 +2470,13 @@ static void assert_tree_structure(
         value->child_segment_begins[
             value->child_segment_count - 1u
         ]
+    );
+
+    TEST_ASSERT_NOT_NULL(value->subtree_entity_counts);
+    TEST_ASSERT_EQUAL_UINT32(0u, value->entity_segments[OT_NODE_ID_ROOT].begin);
+    TEST_ASSERT_EQUAL_UINT64(
+        value->entity_count,
+        value->subtree_entity_counts[OT_NODE_ID_ROOT]
     );
 
     uint8_t parent_counts[
@@ -2394,6 +2582,29 @@ static void assert_tree_structure(
             segment.length <=
             value->entity_count - segment.begin
         );
+
+        const size_t subtree_count = value->subtree_entity_counts[node_id];
+
+        TEST_ASSERT_TRUE(subtree_count > 0u);
+        TEST_ASSERT_TRUE(subtree_count >= segment.length);
+        TEST_ASSERT_TRUE(subtree_count <= value->entity_count - segment.begin);
+
+        size_t cursor = (size_t)segment.begin + segment.length;
+        const size_t subtree_end = (size_t)segment.begin + subtree_count;
+
+        for (ot_node_id_t child = children.begin;
+             child < children.end; ++child) {
+
+            TEST_ASSERT_EQUAL_UINT64(cursor, value->entity_segments[child].begin);
+            const size_t child_size = value->subtree_entity_counts[child];
+
+            TEST_ASSERT_TRUE(child_size > 0u);
+            TEST_ASSERT_TRUE(cursor <= subtree_end);
+            TEST_ASSERT_TRUE(child_size <= subtree_end - cursor);
+            cursor += child_size;
+        }
+
+        TEST_ASSERT_EQUAL_UINT64(subtree_end, cursor);
 
         /*
          * Every leaf must contain at least one entity.
@@ -2544,14 +2755,14 @@ static void test_compressed_tree_structure(void)
      * └── C (3), depth 4
      */
 
-    append_node(0u, 0u, 4u, 3u);
+    append_node(0u, 0u, 4u, 64u, 3u);
 
-    append_node(5u, 4u, 12u, 0u);
-    append_node(2u, 16u, 4u, 2u);
-    append_node(4u, 48u, 16u, 0u);
+    append_node(5u, 4u, 12u, 12u, 0u);
+    append_node(2u, 16u, 4u, 32u, 2u);
+    append_node(4u, 48u, 16u, 16u, 0u);
 
-    append_node(7u, 20u, 12u, 0u);
-    append_node(9u, 32u, 16u, 0u);
+    append_node(7u, 20u, 12u, 12u, 0u);
+    append_node(9u, 32u, 16u, 16u, 0u);
 
     for (size_t i = 0u;
          i < tree.entity_count;
@@ -2570,7 +2781,7 @@ static void test_root_only_structure(void)
 {
     reinitialize_tree(0u, 64u);
 
-    append_node(0u, 0u, 64u, 0u);
+    append_node(0u, 0u, 64u, 64u, 0u);
 
     for (size_t i = 0u;
          i < tree.entity_count;
@@ -2686,6 +2897,14 @@ int main(void)
     RUN_TEST(test_append_unscheduled_node);
     RUN_TEST(test_append_exceeds_scheduled_children);
     RUN_TEST(test_append_failure_preserves_state);
+
+    RUN_TEST(test_append_subtree_count_smaller_than_entity_count);
+    RUN_TEST(test_append_subtree_range_outside);
+    RUN_TEST(test_append_zero_subtree_count);
+    RUN_TEST(test_append_leaf_subtree_count_mismatch);
+    RUN_TEST(test_append_insufficient_subtree_entities_for_children);
+    RUN_TEST(test_append_root_subtree_count_mismatch);
+    RUN_TEST(test_append_root_subtree_begin_nonzero);
 
     /* Automatic capacity growth */
 

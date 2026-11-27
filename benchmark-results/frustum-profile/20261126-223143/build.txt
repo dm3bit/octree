@@ -1,0 +1,6 @@
+[ 66%] Built target octree
+[ 80%] Built target octree_benchmark_common
+[ 93%] Building C object benchmarks/CMakeFiles/profile_frustum_culling.dir/experimental/static_tree_query_profile.c.o
+[ 93%] Building C object benchmarks/CMakeFiles/profile_frustum_culling.dir/profile_frustum_culling.c.o
+[100%] Linking C executable profile_frustum_culling
+[100%] Built target profile_frustum_culling

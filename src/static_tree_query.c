@@ -63,23 +63,7 @@ static size_t collect_node_entities(
     const ot_entity_id_t* entities =
         tree->entity_ids + segment.begin;
 
-    /*
-     * Every plane is already satisfied.
-     *
-     * All directly stored entities are visible.
-     */
-
-    if (active_planes == 0u) {
-
-        memcpy(
-            results,
-            entities,
-            (size_t)segment.length *
-                sizeof(*results)
-        );
-
-        return segment.length;
-    }
+    assert(active_planes != 0u);
 
     /*
      * Only the remaining active planes need
@@ -174,6 +158,7 @@ bool ot_static_tree_frustum_cull(
         !tree->entity_segments ||
         !tree->entity_ids ||
         !tree->node_bounds ||
+        !tree->subtree_entity_counts ||
         !tree->child_segment_begins ||
         tree->child_segment_count == 0u ||
         tree->node_count > tree->node_capacity ||
@@ -230,31 +215,34 @@ bool ot_static_tree_frustum_cull(
             (size_t)node_id < tree->node_count
         );
 
-        /*
-         * A zero mask means that an ancestor
-         * has already satisfied every plane.
-         *
-         * In that case, node geometry does not
-         * need to be loaded or classified.
-         */
+        /* Accepted subtrees are never pushed onto the stack. */
+        assert(mask != 0u);
 
-        if (mask != 0u) {
+        const ot_frustum_relation_t relation =
+            ot_aabb_frustum_relation_masked(
+                &tree->node_bounds[node_id],
+                frustum,
+                tolerance,
+                &mask
+            );
 
-            const ot_frustum_relation_t relation =
-                ot_aabb_frustum_relation_masked(
-                    &tree->node_bounds[node_id],
-                    frustum,
-                    tolerance,
-                    &mask
-                );
+        if (relation == OT_FRUSTUM_OUTSIDE) {
+            continue;
+        }
 
-            /*
-             * Reject the complete subtree.
-             */
+        /* The entire subtree is a contiguous range in partition order. */
+        if (mask == 0u) {
+            const size_t begin = tree->entity_segments[node_id].begin;
+            const size_t length = tree->subtree_entity_counts[node_id];
 
-            if (relation == OT_FRUSTUM_OUTSIDE) {
-                continue;
-            }
+            assert(begin <= tree->entity_count);
+            assert(length != 0u && length <= tree->entity_count - begin);
+            assert(count <= capacity && length <= capacity - count);
+
+            memcpy(visible_ids + count, tree->entity_ids + begin,
+                   length * sizeof(*visible_ids));
+            count += length;
+            continue;
         }
 
         /*
@@ -294,6 +282,7 @@ bool ot_static_tree_frustum_cull(
             (size_t)(children.end - children.begin);
 
         assert(child_count <= OT_CHILD_COUNT);
+        (void)child_count;
 
         assert(
             child_count <=

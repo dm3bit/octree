@@ -38,6 +38,10 @@ typedef struct ot_static_tree {
     ot_depth_t* node_depths;
     ot_aabb_t* node_bounds;
 
+    /* Total entities in the contiguous subtree range beginning
+     * at entity_segments[node_id].begin (including residents). */
+    uint32_t* subtree_entity_counts;
+
     /* Child segment storage */
 
     size_t child_segment_count;
@@ -76,11 +80,16 @@ bool ot_static_tree_reserve_nodes(
 
 /* Construction */
 
+/* entity_count counts direct residents; subtree_entity_count includes
+ * all descendants. The caller must schedule child ranges in contiguous
+ * partition order, immediately following the direct residents. */
+
 ot_node_id_t ot_static_tree_append_node(
     ot_static_tree_t* tree,
     ot_depth_t depth,
     uint32_t entity_begin,
     uint32_t entity_count,
+    uint32_t subtree_entity_count,
     uint32_t child_count
 );
 

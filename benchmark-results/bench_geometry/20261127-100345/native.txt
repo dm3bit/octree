@@ -1,0 +1,885 @@
+[==========] Running 147 benchmarks.
+[ RUN      ] reference.axis_64
+  AABBs:          64
+  Geometry:       1.50 KiB
+  Normal:         (1.000000, 0.000000, 0.000000)
+  Visible:        32 (50.00%)
+[       OK ] reference.axis_64 (mean 0.298us, confidence interval +- 0.140613%)
+[ RUN      ] batch_aos.axis_64
+  AABBs:          64
+  Geometry:       1.50 KiB
+  Normal:         (1.000000, 0.000000, 0.000000)
+  Visible:        32 (50.00%)
+[       OK ] batch_aos.axis_64 (mean 0.157us, confidence interval +- 0.107942%)
+[ RUN      ] batch_soa.axis_64
+  AABBs:          64
+  Geometry:       1.50 KiB
+  Normal:         (1.000000, 0.000000, 0.000000)
+  Visible:        32 (50.00%)
+[       OK ] batch_soa.axis_64 (mean 0.135us, confidence interval +- 0.139386%)
+[ RUN      ] batch_aosoa4.axis_64
+  AABBs:          64
+  Geometry:       1.50 KiB
+  Normal:         (1.000000, 0.000000, 0.000000)
+  Visible:        32 (50.00%)
+[       OK ] batch_aosoa4.axis_64 (mean 0.158us, confidence interval +- 0.105761%)
+[ RUN      ] batch_aosoa8.axis_64
+  AABBs:          64
+  Geometry:       1.50 KiB
+  Normal:         (1.000000, 0.000000, 0.000000)
+  Visible:        32 (50.00%)
+[       OK ] batch_aosoa8.axis_64 (mean 0.157us, confidence interval +- 0.054517%)
+[ RUN      ] batch_aosoa16.axis_64
+  AABBs:          64
+  Geometry:       1.50 KiB
+  Normal:         (1.000000, 0.000000, 0.000000)
+  Visible:        32 (50.00%)
+[       OK ] batch_aosoa16.axis_64 (mean 0.155us, confidence interval +- 0.111089%)
+[ RUN      ] batch_aosoa32.axis_64
+  AABBs:          64
+  Geometry:       1.50 KiB
+  Normal:         (1.000000, 0.000000, 0.000000)
+  Visible:        32 (50.00%)
+[       OK ] batch_aosoa32.axis_64 (mean 0.139us, confidence interval +- 0.095940%)
+[ RUN      ] reference.axis_256
+  AABBs:          256
+  Geometry:       6.00 KiB
+  Normal:         (1.000000, 0.000000, 0.000000)
+  Visible:        132 (51.56%)
+[       OK ] reference.axis_256 (mean 1.106us, confidence interval +- 2.468290%)
+[ RUN      ] batch_aos.axis_256
+  AABBs:          256
+  Geometry:       6.00 KiB
+  Normal:         (1.000000, 0.000000, 0.000000)
+  Visible:        132 (51.56%)
+[       OK ] batch_aos.axis_256 (mean 0.555us, confidence interval +- 0.022983%)
+[ RUN      ] batch_soa.axis_256
+  AABBs:          256
+  Geometry:       6.00 KiB
+  Normal:         (1.000000, 0.000000, 0.000000)
+  Visible:        132 (51.56%)
+[       OK ] batch_soa.axis_256 (mean 0.448us, confidence interval +- 0.047638%)
+[ RUN      ] batch_aosoa4.axis_256
+  AABBs:          256
+  Geometry:       6.00 KiB
+  Normal:         (1.000000, 0.000000, 0.000000)
+  Visible:        132 (51.56%)
+[       OK ] batch_aosoa4.axis_256 (mean 0.547us, confidence interval +- 0.029874%)
+[ RUN      ] batch_aosoa8.axis_256
+  AABBs:          256
+  Geometry:       6.00 KiB
+  Normal:         (1.000000, 0.000000, 0.000000)
+  Visible:        132 (51.56%)
+[       OK ] batch_aosoa8.axis_256 (mean 0.535us, confidence interval +- 0.030951%)
+[ RUN      ] batch_aosoa16.axis_256
+  AABBs:          256
+  Geometry:       6.00 KiB
+  Normal:         (1.000000, 0.000000, 0.000000)
+  Visible:        132 (51.56%)
+[       OK ] batch_aosoa16.axis_256 (mean 0.530us, confidence interval +- 0.037105%)
+[ RUN      ] batch_aosoa32.axis_256
+  AABBs:          256
+  Geometry:       6.00 KiB
+  Normal:         (1.000000, 0.000000, 0.000000)
+  Visible:        132 (51.56%)
+[       OK ] batch_aosoa32.axis_256 (mean 0.467us, confidence interval +- 0.031262%)
+[ RUN      ] reference.axis_1k
+  AABBs:          1024
+  Geometry:       24.00 KiB
+  Normal:         (1.000000, 0.000000, 0.000000)
+  Visible:        531 (51.86%)
+[       OK ] reference.axis_1k (mean 5.589us, confidence interval +- 1.340864%)
+[ RUN      ] batch_aos.axis_1k
+  AABBs:          1024
+  Geometry:       24.00 KiB
+  Normal:         (1.000000, 0.000000, 0.000000)
+  Visible:        531 (51.86%)
+[       OK ] batch_aos.axis_1k (mean 2.164us, confidence interval +- 1.085915%)
+[ RUN      ] batch_soa.axis_1k
+  AABBs:          1024
+  Geometry:       24.00 KiB
+  Normal:         (1.000000, 0.000000, 0.000000)
+  Visible:        531 (51.86%)
+[       OK ] batch_soa.axis_1k (mean 1.731us, confidence interval +- 2.081825%)
+[ RUN      ] batch_aosoa4.axis_1k
+  AABBs:          1024
+  Geometry:       24.00 KiB
+  Normal:         (1.000000, 0.000000, 0.000000)
+  Visible:        531 (51.86%)
+[       OK ] batch_aosoa4.axis_1k (mean 2.137us, confidence interval +- 1.630967%)
+[ RUN      ] batch_aosoa8.axis_1k
+  AABBs:          1024
+  Geometry:       24.00 KiB
+  Normal:         (1.000000, 0.000000, 0.000000)
+  Visible:        531 (51.86%)
+[       OK ] batch_aosoa8.axis_1k (mean 2.064us, confidence interval +- 1.066806%)
+[ RUN      ] batch_aosoa16.axis_1k
+  AABBs:          1024
+  Geometry:       24.00 KiB
+  Normal:         (1.000000, 0.000000, 0.000000)
+  Visible:        531 (51.86%)
+[       OK ] batch_aosoa16.axis_1k (mean 2.046us, confidence interval +- 1.428160%)
+[ RUN      ] batch_aosoa32.axis_1k
+  AABBs:          1024
+  Geometry:       24.00 KiB
+  Normal:         (1.000000, 0.000000, 0.000000)
+  Visible:        531 (51.86%)
+[       OK ] batch_aosoa32.axis_1k (mean 1.798us, confidence interval +- 2.178792%)
+[ RUN      ] reference.axis_4k
+  AABBs:          4096
+  Geometry:       96.00 KiB
+  Normal:         (1.000000, 0.000000, 0.000000)
+  Visible:        2064 (50.39%)
+[       OK ] reference.axis_4k (mean 18.425us, confidence interval +- 1.254285%)
+[ RUN      ] batch_aos.axis_4k
+  AABBs:          4096
+  Geometry:       96.00 KiB
+  Normal:         (1.000000, 0.000000, 0.000000)
+  Visible:        2064 (50.39%)
+[       OK ] batch_aos.axis_4k (mean 4.774us, confidence interval +- 2.415565%)
+[ RUN      ] batch_soa.axis_4k
+  AABBs:          4096
+  Geometry:       96.00 KiB
+  Normal:         (1.000000, 0.000000, 0.000000)
+  Visible:        2064 (50.39%)
+[       OK ] batch_soa.axis_4k (mean 1.669us, confidence interval +- 1.827837%)
+[ RUN      ] batch_aosoa4.axis_4k
+  AABBs:          4096
+  Geometry:       96.00 KiB
+  Normal:         (1.000000, 0.000000, 0.000000)
+  Visible:        2064 (50.39%)
+[       OK ] batch_aosoa4.axis_4k (mean 4.504us, confidence interval +- 0.821233%)
+[ RUN      ] batch_aosoa8.axis_4k
+  AABBs:          4096
+  Geometry:       96.00 KiB
+  Normal:         (1.000000, 0.000000, 0.000000)
+  Visible:        2064 (50.39%)
+[       OK ] batch_aosoa8.axis_4k (mean 4.327us, confidence interval +- 0.495620%)
+[ RUN      ] batch_aosoa16.axis_4k
+  AABBs:          4096
+  Geometry:       96.00 KiB
+  Normal:         (1.000000, 0.000000, 0.000000)
+  Visible:        2064 (50.39%)
+[       OK ] batch_aosoa16.axis_4k (mean 4.238us, confidence interval +- 0.463855%)
+[ RUN      ] batch_aosoa32.axis_4k
+  AABBs:          4096
+  Geometry:       96.00 KiB
+  Normal:         (1.000000, 0.000000, 0.000000)
+  Visible:        2064 (50.39%)
+[       OK ] batch_aosoa32.axis_4k (mean 2.236us, confidence interval +- 0.754836%)
+[ RUN      ] reference.axis_16k
+  AABBs:          16384
+  Geometry:       384.00 KiB
+  Normal:         (1.000000, 0.000000, 0.000000)
+  Visible:        8146 (49.72%)
+[       OK ] reference.axis_16k (mean 133.997us, confidence interval +- 2.015961%)
+[ RUN      ] batch_aos.axis_16k
+  AABBs:          16384
+  Geometry:       384.00 KiB
+  Normal:         (1.000000, 0.000000, 0.000000)
+  Visible:        8146 (49.72%)
+[       OK ] batch_aos.axis_16k (mean 16.401us, confidence interval +- 1.813723%)
+[ RUN      ] batch_soa.axis_16k
+  AABBs:          16384
+  Geometry:       384.00 KiB
+  Normal:         (1.000000, 0.000000, 0.000000)
+  Visible:        8146 (49.72%)
+[       OK ] batch_soa.axis_16k (mean 6.020us, confidence interval +- 0.558728%)
+[ RUN      ] batch_aosoa4.axis_16k
+  AABBs:          16384
+  Geometry:       384.00 KiB
+  Normal:         (1.000000, 0.000000, 0.000000)
+  Visible:        8146 (49.72%)
+[       OK ] batch_aosoa4.axis_16k (mean 18.079us, confidence interval +- 0.489772%)
+[ RUN      ] batch_aosoa8.axis_16k
+  AABBs:          16384
+  Geometry:       384.00 KiB
+  Normal:         (1.000000, 0.000000, 0.000000)
+  Visible:        8146 (49.72%)
+[       OK ] batch_aosoa8.axis_16k (mean 17.646us, confidence interval +- 0.429445%)
+[ RUN      ] batch_aosoa16.axis_16k
+  AABBs:          16384
+  Geometry:       384.00 KiB
+  Normal:         (1.000000, 0.000000, 0.000000)
+  Visible:        8146 (49.72%)
+[       OK ] batch_aosoa16.axis_16k (mean 17.293us, confidence interval +- 0.281403%)
+[ RUN      ] batch_aosoa32.axis_16k
+  AABBs:          16384
+  Geometry:       384.00 KiB
+  Normal:         (1.000000, 0.000000, 0.000000)
+  Visible:        8146 (49.72%)
+[       OK ] batch_aosoa32.axis_16k (mean 8.763us, confidence interval +- 0.462562%)
+[ RUN      ] reference.axis_100k
+  AABBs:          100000
+  Geometry:       2343.75 KiB
+  Normal:         (1.000000, 0.000000, 0.000000)
+  Visible:        49967 (49.97%)
+[       OK ] reference.axis_100k (mean 885.638us, confidence interval +- 0.613976%)
+[ RUN      ] batch_aos.axis_100k
+  AABBs:          100000
+  Geometry:       2343.75 KiB
+  Normal:         (1.000000, 0.000000, 0.000000)
+  Visible:        49967 (49.97%)
+[       OK ] batch_aos.axis_100k (mean 115.525us, confidence interval +- 1.496891%)
+[ RUN      ] batch_soa.axis_100k
+  AABBs:          100000
+  Geometry:       2343.75 KiB
+  Normal:         (1.000000, 0.000000, 0.000000)
+  Visible:        49967 (49.97%)
+[       OK ] batch_soa.axis_100k (mean 40.159us, confidence interval +- 0.395596%)
+[ RUN      ] batch_aosoa4.axis_100k
+  AABBs:          100000
+  Geometry:       2343.75 KiB
+  Normal:         (1.000000, 0.000000, 0.000000)
+  Visible:        49967 (49.97%)
+[       OK ] batch_aosoa4.axis_100k (mean 112.088us, confidence interval +- 0.423082%)
+[ RUN      ] batch_aosoa8.axis_100k
+  AABBs:          100000
+  Geometry:       2343.75 KiB
+  Normal:         (1.000000, 0.000000, 0.000000)
+  Visible:        49967 (49.97%)
+[       OK ] batch_aosoa8.axis_100k (mean 108.822us, confidence interval +- 0.645523%)
+[ RUN      ] batch_aosoa16.axis_100k
+  AABBs:          100000
+  Geometry:       2343.75 KiB
+  Normal:         (1.000000, 0.000000, 0.000000)
+  Visible:        49967 (49.97%)
+[       OK ] batch_aosoa16.axis_100k (mean 106.982us, confidence interval +- 0.292319%)
+[ RUN      ] batch_aosoa32.axis_100k
+  AABBs:          100000
+  Geometry:       2343.75 KiB
+  Normal:         (1.000000, 0.000000, 0.000000)
+  Visible:        49967 (49.97%)
+[       OK ] batch_aosoa32.axis_100k (mean 55.602us, confidence interval +- 1.219851%)
+[ RUN      ] reference.axis_1m
+  AABBs:          1000000
+  Geometry:       23437.50 KiB
+  Normal:         (1.000000, 0.000000, 0.000000)
+  Visible:        502019 (50.20%)
+[       OK ] reference.axis_1m (mean 9.115ms, confidence interval +- 1.263635%)
+[ RUN      ] batch_aos.axis_1m
+  AABBs:          1000000
+  Geometry:       23437.50 KiB
+  Normal:         (1.000000, 0.000000, 0.000000)
+  Visible:        502019 (50.20%)
+[       OK ] batch_aos.axis_1m (mean 1.693ms, confidence interval +- 2.283455%)
+[ RUN      ] batch_soa.axis_1m
+  AABBs:          1000000
+  Geometry:       23437.50 KiB
+  Normal:         (1.000000, 0.000000, 0.000000)
+  Visible:        502019 (50.20%)
+[       OK ] batch_soa.axis_1m (mean 430.072us, confidence interval +- 1.000527%)
+[ RUN      ] batch_aosoa4.axis_1m
+  AABBs:          1000000
+  Geometry:       23437.50 KiB
+  Normal:         (1.000000, 0.000000, 0.000000)
+  Visible:        502019 (50.20%)
+[       OK ] batch_aosoa4.axis_1m (mean 1.708ms, confidence interval +- 2.350848%)
+[ RUN      ] batch_aosoa8.axis_1m
+  AABBs:          1000000
+  Geometry:       23437.50 KiB
+  Normal:         (1.000000, 0.000000, 0.000000)
+  Visible:        502019 (50.20%)
+[       OK ] batch_aosoa8.axis_1m (mean 1.458ms, confidence interval +- 2.400380%)
+[ RUN      ] batch_aosoa16.axis_1m
+  AABBs:          1000000
+  Geometry:       23437.50 KiB
+  Normal:         (1.000000, 0.000000, 0.000000)
+  Visible:        502019 (50.20%)
+[       OK ] batch_aosoa16.axis_1m (mean 1.223ms, confidence interval +- 1.496335%)
+[ RUN      ] batch_aosoa32.axis_1m
+  AABBs:          1000000
+  Geometry:       23437.50 KiB
+  Normal:         (1.000000, 0.000000, 0.000000)
+  Visible:        502019 (50.20%)
+[       OK ] batch_aosoa32.axis_1m (mean 812.561us, confidence interval +- 2.257102%)
+[ RUN      ] reference.diagonal_64
+  AABBs:          64
+  Geometry:       1.50 KiB
+  Normal:         (0.577350, 0.577350, 0.577350)
+  Visible:        33 (51.56%)
+[       OK ] reference.diagonal_64 (mean 0.187us, confidence interval +- 0.232947%)
+[ RUN      ] batch_aos.diagonal_64
+  AABBs:          64
+  Geometry:       1.50 KiB
+  Normal:         (0.577350, 0.577350, 0.577350)
+  Visible:        33 (51.56%)
+[       OK ] batch_aos.diagonal_64 (mean 0.084us, confidence interval +- 0.171624%)
+[ RUN      ] batch_soa.diagonal_64
+  AABBs:          64
+  Geometry:       1.50 KiB
+  Normal:         (0.577350, 0.577350, 0.577350)
+  Visible:        33 (51.56%)
+[       OK ] batch_soa.diagonal_64 (mean 0.047us, confidence interval +- 0.308100%)
+[ RUN      ] batch_aosoa4.diagonal_64
+  AABBs:          64
+  Geometry:       1.50 KiB
+  Normal:         (0.577350, 0.577350, 0.577350)
+  Visible:        33 (51.56%)
+[       OK ] batch_aosoa4.diagonal_64 (mean 0.087us, confidence interval +- 0.173258%)
+[ RUN      ] batch_aosoa8.diagonal_64
+  AABBs:          64
+  Geometry:       1.50 KiB
+  Normal:         (0.577350, 0.577350, 0.577350)
+  Visible:        33 (51.56%)
+[       OK ] batch_aosoa8.diagonal_64 (mean 0.087us, confidence interval +- 0.196584%)
+[ RUN      ] batch_aosoa16.diagonal_64
+  AABBs:          64
+  Geometry:       1.50 KiB
+  Normal:         (0.577350, 0.577350, 0.577350)
+  Visible:        33 (51.56%)
+[       OK ] batch_aosoa16.diagonal_64 (mean 0.086us, confidence interval +- 0.183378%)
+[ RUN      ] batch_aosoa32.diagonal_64
+  AABBs:          64
+  Geometry:       1.50 KiB
+  Normal:         (0.577350, 0.577350, 0.577350)
+  Visible:        33 (51.56%)
+[       OK ] batch_aosoa32.diagonal_64 (mean 0.056us, confidence interval +- 0.298114%)
+[ RUN      ] reference.diagonal_256
+  AABBs:          256
+  Geometry:       6.00 KiB
+  Normal:         (0.577350, 0.577350, 0.577350)
+  Visible:        128 (50.00%)
+[       OK ] reference.diagonal_256 (mean 0.792us, confidence interval +- 0.272469%)
+[ RUN      ] batch_aos.diagonal_256
+  AABBs:          256
+  Geometry:       6.00 KiB
+  Normal:         (0.577350, 0.577350, 0.577350)
+  Visible:        128 (50.00%)
+[       OK ] batch_aos.diagonal_256 (mean 0.308us, confidence interval +- 0.048075%)
+[ RUN      ] batch_soa.diagonal_256
+  AABBs:          256
+  Geometry:       6.00 KiB
+  Normal:         (0.577350, 0.577350, 0.577350)
+  Visible:        128 (50.00%)
+[       OK ] batch_soa.diagonal_256 (mean 0.132us, confidence interval +- 0.135711%)
+[ RUN      ] batch_aosoa4.diagonal_256
+  AABBs:          256
+  Geometry:       6.00 KiB
+  Normal:         (0.577350, 0.577350, 0.577350)
+  Visible:        128 (50.00%)
+[       OK ] batch_aosoa4.diagonal_256 (mean 0.304us, confidence interval +- 0.135600%)
+[ RUN      ] batch_aosoa8.diagonal_256
+  AABBs:          256
+  Geometry:       6.00 KiB
+  Normal:         (0.577350, 0.577350, 0.577350)
+  Visible:        128 (50.00%)
+[       OK ] batch_aosoa8.diagonal_256 (mean 0.307us, confidence interval +- 0.056537%)
+[ RUN      ] batch_aosoa16.diagonal_256
+  AABBs:          256
+  Geometry:       6.00 KiB
+  Normal:         (0.577350, 0.577350, 0.577350)
+  Visible:        128 (50.00%)
+[       OK ] batch_aosoa16.diagonal_256 (mean 0.305us, confidence interval +- 0.155441%)
+[ RUN      ] batch_aosoa32.diagonal_256
+  AABBs:          256
+  Geometry:       6.00 KiB
+  Normal:         (0.577350, 0.577350, 0.577350)
+  Visible:        128 (50.00%)
+[       OK ] batch_aosoa32.diagonal_256 (mean 0.175us, confidence interval +- 0.141924%)
+[ RUN      ] reference.diagonal_1k
+  AABBs:          1024
+  Geometry:       24.00 KiB
+  Normal:         (0.577350, 0.577350, 0.577350)
+  Visible:        525 (51.27%)
+[       OK ] reference.diagonal_1k (mean 4.058us, confidence interval +- 0.477340%)
+[ RUN      ] batch_aos.diagonal_1k
+  AABBs:          1024
+  Geometry:       24.00 KiB
+  Normal:         (0.577350, 0.577350, 0.577350)
+  Visible:        525 (51.27%)
+[       OK ] batch_aos.diagonal_1k (mean 1.245us, confidence interval +- 1.424748%)
+[ RUN      ] batch_soa.diagonal_1k
+  AABBs:          1024
+  Geometry:       24.00 KiB
+  Normal:         (0.577350, 0.577350, 0.577350)
+  Visible:        525 (51.27%)
+[       OK ] batch_soa.diagonal_1k (mean 0.487us, confidence interval +- 0.063492%)
+[ RUN      ] batch_aosoa4.diagonal_1k
+  AABBs:          1024
+  Geometry:       24.00 KiB
+  Normal:         (0.577350, 0.577350, 0.577350)
+  Visible:        525 (51.27%)
+[       OK ] batch_aosoa4.diagonal_1k (mean 1.278us, confidence interval +- 1.422443%)
+[ RUN      ] batch_aosoa8.diagonal_1k
+  AABBs:          1024
+  Geometry:       24.00 KiB
+  Normal:         (0.577350, 0.577350, 0.577350)
+  Visible:        525 (51.27%)
+[       OK ] batch_aosoa8.diagonal_1k (mean 1.242us, confidence interval +- 1.219020%)
+[ RUN      ] batch_aosoa16.diagonal_1k
+  AABBs:          1024
+  Geometry:       24.00 KiB
+  Normal:         (0.577350, 0.577350, 0.577350)
+  Visible:        525 (51.27%)
+[       OK ] batch_aosoa16.diagonal_1k (mean 1.218us, confidence interval +- 1.006312%)
+[ RUN      ] batch_aosoa32.diagonal_1k
+  AABBs:          1024
+  Geometry:       24.00 KiB
+  Normal:         (0.577350, 0.577350, 0.577350)
+  Visible:        525 (51.27%)
+[       OK ] batch_aosoa32.diagonal_1k (mean 0.654us, confidence interval +- 1.728104%)
+[ RUN      ] reference.diagonal_4k
+  AABBs:          4096
+  Geometry:       96.00 KiB
+  Normal:         (0.577350, 0.577350, 0.577350)
+  Visible:        2065 (50.42%)
+[       OK ] reference.diagonal_4k (mean 20.839us, confidence interval +- 0.910892%)
+[ RUN      ] batch_aos.diagonal_4k
+  AABBs:          4096
+  Geometry:       96.00 KiB
+  Normal:         (0.577350, 0.577350, 0.577350)
+  Visible:        2065 (50.42%)
+[       OK ] batch_aos.diagonal_4k (mean 4.736us, confidence interval +- 1.054994%)
+[ RUN      ] batch_soa.diagonal_4k
+  AABBs:          4096
+  Geometry:       96.00 KiB
+  Normal:         (0.577350, 0.577350, 0.577350)
+  Visible:        2065 (50.42%)
+[       OK ] batch_soa.diagonal_4k (mean 1.829us, confidence interval +- 0.836643%)
+[ RUN      ] batch_aosoa4.diagonal_4k
+  AABBs:          4096
+  Geometry:       96.00 KiB
+  Normal:         (0.577350, 0.577350, 0.577350)
+  Visible:        2065 (50.42%)
+[       OK ] batch_aosoa4.diagonal_4k (mean 4.851us, confidence interval +- 0.741227%)
+[ RUN      ] batch_aosoa8.diagonal_4k
+  AABBs:          4096
+  Geometry:       96.00 KiB
+  Normal:         (0.577350, 0.577350, 0.577350)
+  Visible:        2065 (50.42%)
+[       OK ] batch_aosoa8.diagonal_4k (mean 4.787us, confidence interval +- 0.940937%)
+[ RUN      ] batch_aosoa16.diagonal_4k
+  AABBs:          4096
+  Geometry:       96.00 KiB
+  Normal:         (0.577350, 0.577350, 0.577350)
+  Visible:        2065 (50.42%)
+[       OK ] batch_aosoa16.diagonal_4k (mean 4.591us, confidence interval +- 0.688942%)
+[ RUN      ] batch_aosoa32.diagonal_4k
+  AABBs:          4096
+  Geometry:       96.00 KiB
+  Normal:         (0.577350, 0.577350, 0.577350)
+  Visible:        2065 (50.42%)
+[       OK ] batch_aosoa32.diagonal_4k (mean 2.399us, confidence interval +- 0.749311%)
+[ RUN      ] reference.diagonal_16k
+  AABBs:          16384
+  Geometry:       384.00 KiB
+  Normal:         (0.577350, 0.577350, 0.577350)
+  Visible:        8218 (50.16%)
+[       OK ] reference.diagonal_16k (mean 136.081us, confidence interval +- 0.382402%)
+[ RUN      ] batch_aos.diagonal_16k
+  AABBs:          16384
+  Geometry:       384.00 KiB
+  Normal:         (0.577350, 0.577350, 0.577350)
+  Visible:        8218 (50.16%)
+[       OK ] batch_aos.diagonal_16k (mean 19.123us, confidence interval +- 1.791150%)
+[ RUN      ] batch_soa.diagonal_16k
+  AABBs:          16384
+  Geometry:       384.00 KiB
+  Normal:         (0.577350, 0.577350, 0.577350)
+  Visible:        8218 (50.16%)
+[       OK ] batch_soa.diagonal_16k (mean 6.828us, confidence interval +- 0.508448%)
+[ RUN      ] batch_aosoa4.diagonal_16k
+  AABBs:          16384
+  Geometry:       384.00 KiB
+  Normal:         (0.577350, 0.577350, 0.577350)
+  Visible:        8218 (50.16%)
+[       OK ] batch_aosoa4.diagonal_16k (mean 18.406us, confidence interval +- 0.357755%)
+[ RUN      ] batch_aosoa8.diagonal_16k
+  AABBs:          16384
+  Geometry:       384.00 KiB
+  Normal:         (0.577350, 0.577350, 0.577350)
+  Visible:        8218 (50.16%)
+[       OK ] batch_aosoa8.diagonal_16k (mean 18.294us, confidence interval +- 0.390607%)
+[ RUN      ] batch_aosoa16.diagonal_16k
+  AABBs:          16384
+  Geometry:       384.00 KiB
+  Normal:         (0.577350, 0.577350, 0.577350)
+  Visible:        8218 (50.16%)
+[       OK ] batch_aosoa16.diagonal_16k (mean 17.646us, confidence interval +- 0.451326%)
+[ RUN      ] batch_aosoa32.diagonal_16k
+  AABBs:          16384
+  Geometry:       384.00 KiB
+  Normal:         (0.577350, 0.577350, 0.577350)
+  Visible:        8218 (50.16%)
+[       OK ] batch_aosoa32.diagonal_16k (mean 8.937us, confidence interval +- 0.593044%)
+[ RUN      ] reference.diagonal_100k
+  AABBs:          100000
+  Geometry:       2343.75 KiB
+  Normal:         (0.577350, 0.577350, 0.577350)
+  Visible:        50097 (50.10%)
+[       OK ] reference.diagonal_100k (mean 901.679us, confidence interval +- 1.065659%)
+[ RUN      ] batch_aos.diagonal_100k
+  AABBs:          100000
+  Geometry:       2343.75 KiB
+  Normal:         (0.577350, 0.577350, 0.577350)
+  Visible:        50097 (50.10%)
+[       OK ] batch_aos.diagonal_100k (mean 113.163us, confidence interval +- 0.287647%)
+[ RUN      ] batch_soa.diagonal_100k
+  AABBs:          100000
+  Geometry:       2343.75 KiB
+  Normal:         (0.577350, 0.577350, 0.577350)
+  Visible:        50097 (50.10%)
+[       OK ] batch_soa.diagonal_100k (mean 40.108us, confidence interval +- 0.286545%)
+[ RUN      ] batch_aosoa4.diagonal_100k
+  AABBs:          100000
+  Geometry:       2343.75 KiB
+  Normal:         (0.577350, 0.577350, 0.577350)
+  Visible:        50097 (50.10%)
+[       OK ] batch_aosoa4.diagonal_100k (mean 112.386us, confidence interval +- 0.542533%)
+[ RUN      ] batch_aosoa8.diagonal_100k
+  AABBs:          100000
+  Geometry:       2343.75 KiB
+  Normal:         (0.577350, 0.577350, 0.577350)
+  Visible:        50097 (50.10%)
+[       OK ] batch_aosoa8.diagonal_100k (mean 110.148us, confidence interval +- 0.545312%)
+[ RUN      ] batch_aosoa16.diagonal_100k
+  AABBs:          100000
+  Geometry:       2343.75 KiB
+  Normal:         (0.577350, 0.577350, 0.577350)
+  Visible:        50097 (50.10%)
+[       OK ] batch_aosoa16.diagonal_100k (mean 109.699us, confidence interval +- 0.676494%)
+[ RUN      ] batch_aosoa32.diagonal_100k
+  AABBs:          100000
+  Geometry:       2343.75 KiB
+  Normal:         (0.577350, 0.577350, 0.577350)
+  Visible:        50097 (50.10%)
+[       OK ] batch_aosoa32.diagonal_100k (mean 56.279us, confidence interval +- 0.701037%)
+[ RUN      ] reference.diagonal_1m
+  AABBs:          1000000
+  Geometry:       23437.50 KiB
+  Normal:         (0.577350, 0.577350, 0.577350)
+  Visible:        503463 (50.35%)
+[       OK ] reference.diagonal_1m (mean 9.079ms, confidence interval +- 1.431721%)
+[ RUN      ] batch_aos.diagonal_1m
+  AABBs:          1000000
+  Geometry:       23437.50 KiB
+  Normal:         (0.577350, 0.577350, 0.577350)
+  Visible:        503463 (50.35%)
+[       OK ] batch_aos.diagonal_1m (mean 1.679ms, confidence interval +- 2.277330%)
+[ RUN      ] batch_soa.diagonal_1m
+  AABBs:          1000000
+  Geometry:       23437.50 KiB
+  Normal:         (0.577350, 0.577350, 0.577350)
+  Visible:        503463 (50.35%)
+[       OK ] batch_soa.diagonal_1m (mean 425.236us, confidence interval +- 0.951399%)
+[ RUN      ] batch_aosoa4.diagonal_1m
+  AABBs:          1000000
+  Geometry:       23437.50 KiB
+  Normal:         (0.577350, 0.577350, 0.577350)
+  Visible:        503463 (50.35%)
+[       OK ] batch_aosoa4.diagonal_1m (mean 1.684ms, confidence interval +- 1.550282%)
+[ RUN      ] batch_aosoa8.diagonal_1m
+  AABBs:          1000000
+  Geometry:       23437.50 KiB
+  Normal:         (0.577350, 0.577350, 0.577350)
+  Visible:        503463 (50.35%)
+[       OK ] batch_aosoa8.diagonal_1m (mean 1.445ms, confidence interval +- 1.576209%)
+[ RUN      ] batch_aosoa16.diagonal_1m
+  AABBs:          1000000
+  Geometry:       23437.50 KiB
+  Normal:         (0.577350, 0.577350, 0.577350)
+  Visible:        503463 (50.35%)
+[       OK ] batch_aosoa16.diagonal_1m (mean 1.227ms, confidence interval +- 1.751608%)
+[ RUN      ] batch_aosoa32.diagonal_1m
+  AABBs:          1000000
+  Geometry:       23437.50 KiB
+  Normal:         (0.577350, 0.577350, 0.577350)
+  Visible:        503463 (50.35%)
+[       OK ] batch_aosoa32.diagonal_1m (mean 788.280us, confidence interval +- 2.204100%)
+[ RUN      ] reference.mixed_64
+  AABBs:          64
+  Geometry:       1.50 KiB
+  Normal:         (-0.267261, 0.534522, -0.801784)
+  Visible:        30 (46.88%)
+[       OK ] reference.mixed_64 (mean 0.227us, confidence interval +- 0.308215%)
+[ RUN      ] batch_aos.mixed_64
+  AABBs:          64
+  Geometry:       1.50 KiB
+  Normal:         (-0.267261, 0.534522, -0.801784)
+  Visible:        30 (46.88%)
+[       OK ] batch_aos.mixed_64 (mean 0.076us, confidence interval +- 0.159125%)
+[ RUN      ] batch_soa.mixed_64
+  AABBs:          64
+  Geometry:       1.50 KiB
+  Normal:         (-0.267261, 0.534522, -0.801784)
+  Visible:        30 (46.88%)
+[       OK ] batch_soa.mixed_64 (mean 0.046us, confidence interval +- 0.285105%)
+[ RUN      ] batch_aosoa4.mixed_64
+  AABBs:          64
+  Geometry:       1.50 KiB
+  Normal:         (-0.267261, 0.534522, -0.801784)
+  Visible:        30 (46.88%)
+[       OK ] batch_aosoa4.mixed_64 (mean 0.085us, confidence interval +- 0.206080%)
+[ RUN      ] batch_aosoa8.mixed_64
+  AABBs:          64
+  Geometry:       1.50 KiB
+  Normal:         (-0.267261, 0.534522, -0.801784)
+  Visible:        30 (46.88%)
+[       OK ] batch_aosoa8.mixed_64 (mean 0.085us, confidence interval +- 0.201847%)
+[ RUN      ] batch_aosoa16.mixed_64
+  AABBs:          64
+  Geometry:       1.50 KiB
+  Normal:         (-0.267261, 0.534522, -0.801784)
+  Visible:        30 (46.88%)
+[       OK ] batch_aosoa16.mixed_64 (mean 0.085us, confidence interval +- 0.148468%)
+[ RUN      ] batch_aosoa32.mixed_64
+  AABBs:          64
+  Geometry:       1.50 KiB
+  Normal:         (-0.267261, 0.534522, -0.801784)
+  Visible:        30 (46.88%)
+[       OK ] batch_aosoa32.mixed_64 (mean 0.055us, confidence interval +- 0.246948%)
+[ RUN      ] reference.mixed_256
+  AABBs:          256
+  Geometry:       6.00 KiB
+  Normal:         (-0.267261, 0.534522, -0.801784)
+  Visible:        144 (56.25%)
+[       OK ] reference.mixed_256 (mean 1.150us, confidence interval +- 0.851695%)
+[ RUN      ] batch_aos.mixed_256
+  AABBs:          256
+  Geometry:       6.00 KiB
+  Normal:         (-0.267261, 0.534522, -0.801784)
+  Visible:        144 (56.25%)
+[       OK ] batch_aos.mixed_256 (mean 0.311us, confidence interval +- 0.058616%)
+[ RUN      ] batch_soa.mixed_256
+  AABBs:          256
+  Geometry:       6.00 KiB
+  Normal:         (-0.267261, 0.534522, -0.801784)
+  Visible:        144 (56.25%)
+[       OK ] batch_soa.mixed_256 (mean 0.148us, confidence interval +- 0.160885%)
+[ RUN      ] batch_aosoa4.mixed_256
+  AABBs:          256
+  Geometry:       6.00 KiB
+  Normal:         (-0.267261, 0.534522, -0.801784)
+  Visible:        144 (56.25%)
+[       OK ] batch_aosoa4.mixed_256 (mean 0.339us, confidence interval +- 1.658389%)
+[ RUN      ] batch_aosoa8.mixed_256
+  AABBs:          256
+  Geometry:       6.00 KiB
+  Normal:         (-0.267261, 0.534522, -0.801784)
+  Visible:        144 (56.25%)
+[       OK ] batch_aosoa8.mixed_256 (mean 0.330us, confidence interval +- 0.122044%)
+[ RUN      ] batch_aosoa16.mixed_256
+  AABBs:          256
+  Geometry:       6.00 KiB
+  Normal:         (-0.267261, 0.534522, -0.801784)
+  Visible:        144 (56.25%)
+[       OK ] batch_aosoa16.mixed_256 (mean 0.340us, confidence interval +- 0.067119%)
+[ RUN      ] batch_aosoa32.mixed_256
+  AABBs:          256
+  Geometry:       6.00 KiB
+  Normal:         (-0.267261, 0.534522, -0.801784)
+  Visible:        144 (56.25%)
+[       OK ] batch_aosoa32.mixed_256 (mean 0.191us, confidence interval +- 0.136691%)
+[ RUN      ] reference.mixed_1k
+  AABBs:          1024
+  Geometry:       24.00 KiB
+  Normal:         (-0.267261, 0.534522, -0.801784)
+  Visible:        544 (53.12%)
+[       OK ] reference.mixed_1k (mean 4.776us, confidence interval +- 1.133596%)
+[ RUN      ] batch_aos.mixed_1k
+  AABBs:          1024
+  Geometry:       24.00 KiB
+  Normal:         (-0.267261, 0.534522, -0.801784)
+  Visible:        544 (53.12%)
+[       OK ] batch_aos.mixed_1k (mean 1.167us, confidence interval +- 1.805476%)
+[ RUN      ] batch_soa.mixed_1k
+  AABBs:          1024
+  Geometry:       24.00 KiB
+  Normal:         (-0.267261, 0.534522, -0.801784)
+  Visible:        544 (53.12%)
+[       OK ] batch_soa.mixed_1k (mean 0.491us, confidence interval +- 0.049982%)
+[ RUN      ] batch_aosoa4.mixed_1k
+  AABBs:          1024
+  Geometry:       24.00 KiB
+  Normal:         (-0.267261, 0.534522, -0.801784)
+  Visible:        544 (53.12%)
+[       OK ] batch_aosoa4.mixed_1k (mean 1.258us, confidence interval +- 0.557727%)
+[ RUN      ] batch_aosoa8.mixed_1k
+  AABBs:          1024
+  Geometry:       24.00 KiB
+  Normal:         (-0.267261, 0.534522, -0.801784)
+  Visible:        544 (53.12%)
+[       OK ] batch_aosoa8.mixed_1k (mean 1.215us, confidence interval +- 2.445880%)
+[ RUN      ] batch_aosoa16.mixed_1k
+  AABBs:          1024
+  Geometry:       24.00 KiB
+  Normal:         (-0.267261, 0.534522, -0.801784)
+  Visible:        544 (53.12%)
+[       OK ] batch_aosoa16.mixed_1k (mean 1.191us, confidence interval +- 0.039580%)
+[ RUN      ] batch_aosoa32.mixed_1k
+  AABBs:          1024
+  Geometry:       24.00 KiB
+  Normal:         (-0.267261, 0.534522, -0.801784)
+  Visible:        544 (53.12%)
+[       OK ] batch_aosoa32.mixed_1k (mean 0.640us, confidence interval +- 1.107094%)
+[ RUN      ] reference.mixed_4k
+  AABBs:          4096
+  Geometry:       96.00 KiB
+  Normal:         (-0.267261, 0.534522, -0.801784)
+  Visible:        2111 (51.54%)
+[       OK ] reference.mixed_4k (mean 31.295us, confidence interval +- 0.604544%)
+[ RUN      ] batch_aos.mixed_4k
+  AABBs:          4096
+  Geometry:       96.00 KiB
+  Normal:         (-0.267261, 0.534522, -0.801784)
+  Visible:        2111 (51.54%)
+[       OK ] batch_aos.mixed_4k (mean 4.078us, confidence interval +- 1.123626%)
+[ RUN      ] batch_soa.mixed_4k
+  AABBs:          4096
+  Geometry:       96.00 KiB
+  Normal:         (-0.267261, 0.534522, -0.801784)
+  Visible:        2111 (51.54%)
+[       OK ] batch_soa.mixed_4k (mean 1.748us, confidence interval +- 1.242245%)
+[ RUN      ] batch_aosoa4.mixed_4k
+  AABBs:          4096
+  Geometry:       96.00 KiB
+  Normal:         (-0.267261, 0.534522, -0.801784)
+  Visible:        2111 (51.54%)
+[       OK ] batch_aosoa4.mixed_4k (mean 4.591us, confidence interval +- 0.759852%)
+[ RUN      ] batch_aosoa8.mixed_4k
+  AABBs:          4096
+  Geometry:       96.00 KiB
+  Normal:         (-0.267261, 0.534522, -0.801784)
+  Visible:        2111 (51.54%)
+[       OK ] batch_aosoa8.mixed_4k (mean 4.328us, confidence interval +- 0.722702%)
+[ RUN      ] batch_aosoa16.mixed_4k
+  AABBs:          4096
+  Geometry:       96.00 KiB
+  Normal:         (-0.267261, 0.534522, -0.801784)
+  Visible:        2111 (51.54%)
+[       OK ] batch_aosoa16.mixed_4k (mean 4.447us, confidence interval +- 0.789232%)
+[ RUN      ] batch_aosoa32.mixed_4k
+  AABBs:          4096
+  Geometry:       96.00 KiB
+  Normal:         (-0.267261, 0.534522, -0.801784)
+  Visible:        2111 (51.54%)
+[       OK ] batch_aosoa32.mixed_4k (mean 2.268us, confidence interval +- 2.086195%)
+[ RUN      ] reference.mixed_16k
+  AABBs:          16384
+  Geometry:       384.00 KiB
+  Normal:         (-0.267261, 0.534522, -0.801784)
+  Visible:        8281 (50.54%)
+[       OK ] reference.mixed_16k (mean 143.864us, confidence interval +- 0.194711%)
+[ RUN      ] batch_aos.mixed_16k
+  AABBs:          16384
+  Geometry:       384.00 KiB
+  Normal:         (-0.267261, 0.534522, -0.801784)
+  Visible:        8281 (50.54%)
+[       OK ] batch_aos.mixed_16k (mean 15.909us, confidence interval +- 0.357935%)
+[ RUN      ] batch_soa.mixed_16k
+  AABBs:          16384
+  Geometry:       384.00 KiB
+  Normal:         (-0.267261, 0.534522, -0.801784)
+  Visible:        8281 (50.54%)
+[       OK ] batch_soa.mixed_16k (mean 6.666us, confidence interval +- 0.574155%)
+[ RUN      ] batch_aosoa4.mixed_16k
+  AABBs:          16384
+  Geometry:       384.00 KiB
+  Normal:         (-0.267261, 0.534522, -0.801784)
+  Visible:        8281 (50.54%)
+[       OK ] batch_aosoa4.mixed_16k (mean 18.169us, confidence interval +- 0.925088%)
+[ RUN      ] batch_aosoa8.mixed_16k
+  AABBs:          16384
+  Geometry:       384.00 KiB
+  Normal:         (-0.267261, 0.534522, -0.801784)
+  Visible:        8281 (50.54%)
+[       OK ] batch_aosoa8.mixed_16k (mean 17.537us, confidence interval +- 0.958652%)
+[ RUN      ] batch_aosoa16.mixed_16k
+  AABBs:          16384
+  Geometry:       384.00 KiB
+  Normal:         (-0.267261, 0.534522, -0.801784)
+  Visible:        8281 (50.54%)
+[       OK ] batch_aosoa16.mixed_16k (mean 17.908us, confidence interval +- 0.580780%)
+[ RUN      ] batch_aosoa32.mixed_16k
+  AABBs:          16384
+  Geometry:       384.00 KiB
+  Normal:         (-0.267261, 0.534522, -0.801784)
+  Visible:        8281 (50.54%)
+[       OK ] batch_aosoa32.mixed_16k (mean 9.402us, confidence interval +- 1.027758%)
+[ RUN      ] reference.mixed_100k
+  AABBs:          100000
+  Geometry:       2343.75 KiB
+  Normal:         (-0.267261, 0.534522, -0.801784)
+  Visible:        50438 (50.44%)
+[       OK ] reference.mixed_100k (mean 924.890us, confidence interval +- 0.700068%)
+[ RUN      ] batch_aos.mixed_100k
+  AABBs:          100000
+  Geometry:       2343.75 KiB
+  Normal:         (-0.267261, 0.534522, -0.801784)
+  Visible:        50438 (50.44%)
+[       OK ] batch_aos.mixed_100k (mean 104.405us, confidence interval +- 0.761334%)
+[ RUN      ] batch_soa.mixed_100k
+  AABBs:          100000
+  Geometry:       2343.75 KiB
+  Normal:         (-0.267261, 0.534522, -0.801784)
+  Visible:        50438 (50.44%)
+[       OK ] batch_soa.mixed_100k (mean 41.494us, confidence interval +- 0.845903%)
+[ RUN      ] batch_aosoa4.mixed_100k
+  AABBs:          100000
+  Geometry:       2343.75 KiB
+  Normal:         (-0.267261, 0.534522, -0.801784)
+  Visible:        50438 (50.44%)
+[       OK ] batch_aosoa4.mixed_100k (mean 117.029us, confidence interval +- 1.180651%)
+[ RUN      ] batch_aosoa8.mixed_100k
+  AABBs:          100000
+  Geometry:       2343.75 KiB
+  Normal:         (-0.267261, 0.534522, -0.801784)
+  Visible:        50438 (50.44%)
+[       OK ] batch_aosoa8.mixed_100k (mean 108.182us, confidence interval +- 0.638863%)
+[ RUN      ] batch_aosoa16.mixed_100k
+  AABBs:          100000
+  Geometry:       2343.75 KiB
+  Normal:         (-0.267261, 0.534522, -0.801784)
+  Visible:        50438 (50.44%)
+[       OK ] batch_aosoa16.mixed_100k (mean 109.352us, confidence interval +- 0.807865%)
+[ RUN      ] batch_aosoa32.mixed_100k
+  AABBs:          100000
+  Geometry:       2343.75 KiB
+  Normal:         (-0.267261, 0.534522, -0.801784)
+  Visible:        50438 (50.44%)
+[       OK ] batch_aosoa32.mixed_100k (mean 56.002us, confidence interval +- 0.515556%)
+[ RUN      ] reference.mixed_1m
+  AABBs:          1000000
+  Geometry:       23437.50 KiB
+  Normal:         (-0.267261, 0.534522, -0.801784)
+  Visible:        503104 (50.31%)
+[       OK ] reference.mixed_1m (mean 9.298ms, confidence interval +- 0.988092%)
+[ RUN      ] batch_aos.mixed_1m
+  AABBs:          1000000
+  Geometry:       23437.50 KiB
+  Normal:         (-0.267261, 0.534522, -0.801784)
+  Visible:        503104 (50.31%)
+[       OK ] batch_aos.mixed_1m (mean 1.578ms, confidence interval +- 2.095776%)
+[ RUN      ] batch_soa.mixed_1m
+  AABBs:          1000000
+  Geometry:       23437.50 KiB
+  Normal:         (-0.267261, 0.534522, -0.801784)
+  Visible:        503104 (50.31%)
+[       OK ] batch_soa.mixed_1m (mean 427.683us, confidence interval +- 0.847175%)
+[ RUN      ] batch_aosoa4.mixed_1m
+  AABBs:          1000000
+  Geometry:       23437.50 KiB
+  Normal:         (-0.267261, 0.534522, -0.801784)
+  Visible:        503104 (50.31%)
+[       OK ] batch_aosoa4.mixed_1m (mean 1.777ms, confidence interval +- 1.669038%)
+[ RUN      ] batch_aosoa8.mixed_1m
+  AABBs:          1000000
+  Geometry:       23437.50 KiB
+  Normal:         (-0.267261, 0.534522, -0.801784)
+  Visible:        503104 (50.31%)
+[       OK ] batch_aosoa8.mixed_1m (mean 1.446ms, confidence interval +- 1.855117%)
+[ RUN      ] batch_aosoa16.mixed_1m
+  AABBs:          1000000
+  Geometry:       23437.50 KiB
+  Normal:         (-0.267261, 0.534522, -0.801784)
+  Visible:        503104 (50.31%)
+[       OK ] batch_aosoa16.mixed_1m (mean 1.263ms, confidence interval +- 1.865651%)
+[ RUN      ] batch_aosoa32.mixed_1m
+  AABBs:          1000000
+  Geometry:       23437.50 KiB
+  Normal:         (-0.267261, 0.534522, -0.801784)
+  Visible:        503104 (50.31%)
+[       OK ] batch_aosoa32.mixed_1m (mean 899.751us, confidence interval +- 1.993251%)
+[==========] 147 benchmarks ran.
+[  PASSED  ] 147 benchmarks.

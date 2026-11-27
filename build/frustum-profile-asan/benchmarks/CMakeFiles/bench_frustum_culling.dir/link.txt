@@ -1,0 +1,1 @@
+/usr/bin/cc -fsanitize=address,undefined -fno-omit-frame-pointer -g -fsanitize=address,undefined CMakeFiles/bench_frustum_culling.dir/bench_frustum_culling.c.o -o bench_frustum_culling  liboctree_benchmark_common.a ../liboctree.a -lm 
