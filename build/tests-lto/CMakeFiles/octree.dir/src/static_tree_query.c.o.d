@@ -5,6 +5,7 @@ CMakeFiles/octree.dir/src/static_tree_query.c.o: \
  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdbool.h \
  /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h \
  /home/dm3/dev/octree_c/src/geometry.h /home/dm3/dev/octree_c/src/types.h \
+ /home/dm3/dev/octree_c/include/octree/octree.h \
  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h /usr/include/stdint.h \
  /usr/include/x86_64-linux-gnu/bits/libc-header-start.h \
  /usr/include/features.h /usr/include/features-time64.h \
@@ -37,4 +38,7 @@ CMakeFiles/octree.dir/src/static_tree_query.c.o: \
  /usr/include/x86_64-linux-gnu/bits/types/__locale_t.h \
  /usr/include/strings.h \
  /usr/include/x86_64-linux-gnu/bits/strings_fortified.h \
- /usr/include/x86_64-linux-gnu/bits/string_fortified.h
+ /usr/include/x86_64-linux-gnu/bits/string_fortified.h \
+ /home/dm3/dev/octree_c/src/static_tree_query_entities.h \
+ /home/dm3/dev/octree_c/src/geometry_query_batch.h \
+ /home/dm3/dev/octree_c/src/geometry_prepared.h

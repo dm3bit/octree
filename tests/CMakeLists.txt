@@ -22,46 +22,21 @@ set_target_properties(octree_unity PROPERTIES
     C_EXTENSIONS OFF
 )
 
-# Test executable configuration
-function(octree_add_test target source)
+# Common configuration for Unity and standalone tests.
+function(octree_configure_test target)
+    target_link_libraries(${target} PRIVATE octree::octree)
+    target_compile_features(${target} PRIVATE c_std_17)
+    set_target_properties(${target} PROPERTIES C_EXTENSIONS OFF)
 
-    add_executable(${target}
-        ${source}
-    )
-
-    target_link_libraries(${target}
-        PRIVATE
-            octree
-            octree_unity
-    )
-
-    target_include_directories(${target}
-        PRIVATE
-            ${PROJECT_SOURCE_DIR}/src
-    )
-
-    set_target_properties(${target} PROPERTIES
-        C_EXTENSIONS OFF
-    )
-
-    # Compiler warnings
     if(CMAKE_C_COMPILER_ID MATCHES "GNU|Clang")
         target_compile_options(${target} PRIVATE
-            -Wall
-            -Wextra
-            -Wpedantic
-            -Wconversion
-            -Wshadow
-            -fno-fast-math
-            -ffp-contract=off
+            -Wall -Wextra -Wpedantic -Wconversion -Wshadow
+            -fno-fast-math -ffp-contract=off
         )
     elseif(MSVC)
-        target_compile_options(${target} PRIVATE
-            /W4
-        )
+        target_compile_options(${target} PRIVATE /W4 /fp:precise)
     endif()
 
-    # Interprocedural optimization
     if(OCTREE_ENABLE_IPO AND OCTREE_IPO_SUPPORTED)
         set_target_properties(${target} PROPERTIES
             INTERPROCEDURAL_OPTIMIZATION_RELEASE TRUE
@@ -70,14 +45,22 @@ function(octree_add_test target source)
         )
     endif()
 
-    add_test(
-        NAME ${target}
-        COMMAND ${target}
-    )
-
+    add_test(NAME ${target} COMMAND ${target})
 endfunction()
 
-# Test suites
+function(octree_add_test target source)
+    add_executable(${target} ${source})
+    target_link_libraries(${target} PRIVATE octree_unity)
+    target_include_directories(${target} PRIVATE ${PROJECT_SOURCE_DIR}/src)
+    octree_configure_test(${target})
+endfunction()
+
+function(octree_add_standalone_test target source)
+    add_executable(${target} ${source})
+    octree_configure_test(${target})
+endfunction()
+
+# Core Unity suites.
 octree_add_test(test_geometry test_geometry.c)
 octree_add_test(test_grid test_grid.c)
 octree_add_test(test_morton test_morton.c)
@@ -87,27 +70,45 @@ octree_add_test(test_static_tree test_static_tree.c)
 octree_add_test(test_static_tree_builder test_static_tree_builder.c)
 octree_add_test(test_static_tree_query test_static_tree_query.c)
 
-
-add_executable(test_subtree_acceptance
-    test_subtree_acceptance.c
-    ${PROJECT_SOURCE_DIR}/benchmarks/experimental/static_tree_query_baseline.c
+# Shared deterministic fixtures and independent visibility oracle.
+# This target does not require OCTREE_BUILD_BENCHMARKS or ubench.
+add_library(octree_test_fixtures STATIC
+    ${PROJECT_SOURCE_DIR}/benchmarks/benchmark_common.c
 )
-
-target_include_directories(test_subtree_acceptance PRIVATE
-    ${PROJECT_SOURCE_DIR}/src
+target_link_libraries(octree_test_fixtures PUBLIC octree::octree)
+target_include_directories(octree_test_fixtures PUBLIC
     ${PROJECT_SOURCE_DIR}/benchmarks
-    ${PROJECT_SOURCE_DIR}/benchmarks/experimental
+    ${PROJECT_SOURCE_DIR}/src
+)
+target_compile_features(octree_test_fixtures PRIVATE c_std_17)
+set_target_properties(octree_test_fixtures PROPERTIES C_EXTENSIONS OFF)
+if(CMAKE_C_COMPILER_ID MATCHES "GNU|Clang")
+    target_compile_options(octree_test_fixtures PRIVATE
+        -fno-fast-math -ffp-contract=off
+    )
+elseif(MSVC)
+    target_compile_options(octree_test_fixtures PRIVATE /fp:precise)
+endif()
+
+foreach(target IN ITEMS
+    test_subtree_acceptance
+    test_query_pipeline
+    test_static_tree_bounds
+    test_static_tree_integration
+)
+    octree_add_standalone_test(${target} ${target}.c)
+
+    target_include_directories(${target} PRIVATE
+        ${PROJECT_SOURCE_DIR}/src
+    )
+endforeach()
+
+target_link_libraries(test_static_tree_bounds PRIVATE
+    octree_test_fixtures
 )
 
-target_link_libraries(test_subtree_acceptance PRIVATE
-    octree
+target_link_libraries(test_static_tree_integration PRIVATE
+    octree_test_fixtures
 )
 
-target_compile_features(test_subtree_acceptance PRIVATE
-    c_std_17
-)
-
-add_test(
-    NAME test_subtree_acceptance
-    COMMAND test_subtree_acceptance
-)
+octree_add_standalone_test(test_octree test_octree.c)

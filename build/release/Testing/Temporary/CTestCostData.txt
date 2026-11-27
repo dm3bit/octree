@@ -1,3 +1,0 @@
-test_geometry 1 0.00171481
-test_grid 1 0.00142203
----

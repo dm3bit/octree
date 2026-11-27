@@ -4,7 +4,7 @@
 # compile C with /usr/bin/cc
 C_DEFINES = 
 
-C_INCLUDES = -I/home/dm3/dev/octree_c/include
+C_INCLUDES = -I/home/dm3/dev/octree_c/include -I/home/dm3/dev/octree_c/src
 
-C_FLAGS = -fsanitize=address,undefined -fno-omit-frame-pointer -g -Wall -Wextra -Wpedantic -Wconversion -Wshadow -fno-fast-math -ffp-contract=off
+C_FLAGS = -fsanitize=address,undefined -fno-omit-frame-pointer -g -fPIC -Wall -Wextra -Wpedantic -Wconversion -Wshadow -fno-fast-math -ffp-contract=off
 

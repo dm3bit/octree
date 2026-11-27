@@ -58,6 +58,7 @@ tests/CMakeFiles/test_static_tree_query.dir/test_static_tree_query.c.o: \
  /usr/lib/gcc/x86_64-linux-gnu/13/include/float.h \
  /home/dm3/dev/octree_c/src/static_tree_builder.h \
  /home/dm3/dev/octree_c/src/geometry.h /home/dm3/dev/octree_c/src/types.h \
+ /home/dm3/dev/octree_c/include/octree/octree.h \
  /home/dm3/dev/octree_c/src/static_tree.h \
  /home/dm3/dev/octree_c/src/morton.h /home/dm3/dev/octree_c/src/grid.h \
  /home/dm3/dev/octree_c/src/static_tree_query.h

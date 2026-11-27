@@ -1,1 +1,1 @@
-/usr/bin/cc -O3 -DNDEBUG CMakeFiles/test_static_tree_builder.dir/test_static_tree_builder.c.o -o test_static_tree_builder  ../liboctree.a liboctree_unity.a -lm 
+/usr/bin/cc -O3 -DNDEBUG CMakeFiles/test_static_tree_builder.dir/test_static_tree_builder.c.o -o test_static_tree_builder  liboctree_unity.a ../liboctree.a -lm 

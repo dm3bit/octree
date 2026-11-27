@@ -60,5 +60,7 @@ tests/CMakeFiles/test_partition.dir/test_partition.c.o: \
  /usr/include/x86_64-linux-gnu/bits/strings_fortified.h \
  /usr/include/x86_64-linux-gnu/bits/string_fortified.h \
  /home/dm3/dev/octree_c/src/partition.h \
- /home/dm3/dev/octree_c/src/types.h /home/dm3/dev/octree_c/src/morton.h \
- /home/dm3/dev/octree_c/src/grid.h /home/dm3/dev/octree_c/src/geometry.h
+ /home/dm3/dev/octree_c/src/types.h \
+ /home/dm3/dev/octree_c/include/octree/octree.h \
+ /home/dm3/dev/octree_c/src/morton.h /home/dm3/dev/octree_c/src/grid.h \
+ /home/dm3/dev/octree_c/src/geometry.h

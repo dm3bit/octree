@@ -92,8 +92,8 @@ test_static_tree_EXTERNAL_OBJECTS =
 
 tests/test_static_tree: tests/CMakeFiles/test_static_tree.dir/test_static_tree.c.o
 tests/test_static_tree: tests/CMakeFiles/test_static_tree.dir/build.make
-tests/test_static_tree: liboctree.a
 tests/test_static_tree: tests/liboctree_unity.a
+tests/test_static_tree: liboctree.a
 tests/test_static_tree: tests/CMakeFiles/test_static_tree.dir/link.txt
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/dm3/dev/octree_c/build/tests-release/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking C executable test_static_tree"
 	cd /home/dm3/dev/octree_c/build/tests-release/tests && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/test_static_tree.dir/link.txt --verbose=$(VERBOSE)

@@ -29,11 +29,8 @@ typedef struct ot_build_partition {
  * - Every entity depth is >= node_depth.
  * - entities is valid when count > 0.
  */
-size_t ot_build_partition_non_refinable(
-    ot_build_entity_t* entities,
-    size_t count,
-    ot_depth_t node_depth
-);
+size_t
+ot_build_partition_non_refinable(ot_build_entity_t* entities, size_t count, ot_depth_t node_depth);
 
 /*
  * Partition entities belonging to the same immediate
@@ -57,7 +54,38 @@ bool ot_build_partition_child(
     size_t count,
     ot_depth_t parent_depth,
     ot_depth_t max_depth,
-    ot_build_partition_t* result
-);
+    ot_build_partition_t* result);
+
+/* Internal hybrid construction policy; sampling affects performance only. */
+#define OT_PARTITION_BUFFER_BYTES 262144u
+#define OT_PARTITION_MIN_RANGE 32u
+#define OT_PARTITION_SAMPLE_MIN_RANGE 1024u
+#define OT_PARTITION_SAMPLE_COUNT 16u
+#define OT_PARTITION_RESIDENT_THRESHOLD 12u
+
+typedef struct ot_build_multiway_partition {
+    size_t retained;
+    unsigned child_count;
+    ot_build_partition_t children[OT_CHILD_COUNT];
+} ot_build_multiway_partition_t;
+
+/* Scratch capacity is in records, not bytes. */
+size_t ot_build_partition_scratch_capacity(size_t count);
+/* For count >= OT_PARTITION_SAMPLE_MIN_RANGE, entities must point to count
+ * validated records. Below that threshold no record is accessed. */
+bool ot_build_partition_resident_heavy(
+    const ot_build_entity_t* entities, size_t count, ot_depth_t depth);
+
+/* Same validated-record preconditions as the binary partitioner, except
+ * residents are also allowed. Children are emitted in ascending octant order.
+ * Non-NULL scratch must hold count records and must not overlap entities.
+ * On failure the construction records may have been modified. */
+bool ot_build_partition_multiway(
+    ot_build_entity_t* entities,
+    size_t count,
+    ot_depth_t depth,
+    ot_depth_t max_depth,
+    ot_build_entity_t* scratch,
+    ot_build_multiway_partition_t* result);
 
 #endif /* OT_PARTITION_H */

@@ -92,8 +92,8 @@ test_partition_EXTERNAL_OBJECTS =
 
 tests/test_partition: tests/CMakeFiles/test_partition.dir/test_partition.c.o
 tests/test_partition: tests/CMakeFiles/test_partition.dir/build.make
-tests/test_partition: liboctree.a
 tests/test_partition: tests/liboctree_unity.a
+tests/test_partition: liboctree.a
 tests/test_partition: tests/CMakeFiles/test_partition.dir/link.txt
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/dm3/dev/octree_c/build/tests-debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking C executable test_partition"
 	cd /home/dm3/dev/octree_c/build/tests-debug/tests && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/test_partition.dir/link.txt --verbose=$(VERBOSE)

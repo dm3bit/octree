@@ -1,6 +1,4 @@
 file(REMOVE_RECURSE
-  "CMakeFiles/test_subtree_acceptance.dir/__/benchmarks/experimental/static_tree_query_baseline.c.o"
-  "CMakeFiles/test_subtree_acceptance.dir/__/benchmarks/experimental/static_tree_query_baseline.c.o.d"
   "CMakeFiles/test_subtree_acceptance.dir/test_subtree_acceptance.c.o"
   "CMakeFiles/test_subtree_acceptance.dir/test_subtree_acceptance.c.o.d"
   "test_subtree_acceptance"

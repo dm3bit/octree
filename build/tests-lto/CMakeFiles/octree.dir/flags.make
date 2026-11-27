@@ -4,7 +4,7 @@
 # compile C with /usr/bin/cc
 C_DEFINES = 
 
-C_INCLUDES = -I/home/dm3/dev/octree_c/include
+C_INCLUDES = -I/home/dm3/dev/octree_c/include -I/home/dm3/dev/octree_c/src
 
-C_FLAGS = -O3 -DNDEBUG -flto=auto -fno-fat-lto-objects -Wall -Wextra -Wpedantic -Wconversion -Wshadow -fno-fast-math -ffp-contract=off
+C_FLAGS = -O3 -DNDEBUG -flto=auto -fno-fat-lto-objects -fPIC -Wall -Wextra -Wpedantic -Wconversion -Wshadow -fno-fast-math -ffp-contract=off
 

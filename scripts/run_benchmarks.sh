@@ -8,6 +8,7 @@ cd "$ROOT_DIR"
 
 TIMESTAMP="$(date +%Y%m%d-%H%M%S)"
 RESULT_DIR="$ROOT_DIR/benchmark-results/$TIMESTAMP"
+CONFIGURATIONS="${CONFIGURATIONS:-lto no-lto}"
 
 mkdir -p "$RESULT_DIR"
 
@@ -51,12 +52,6 @@ run_suite() {
     run_benchmark \
         "$build_dir" \
         "$configuration" \
-        bench_smoke \
-        '*'
-
-    run_benchmark \
-        "$build_dir" \
-        "$configuration" \
         bench_static_tree_builder \
         "$BUILD_FILTER"
 
@@ -71,6 +66,7 @@ run_suite() {
 
 {
     echo "Timestamp: $(date --iso-8601=seconds)"
+    printf 'Configurations: %s\nBuild filter: %s\nCull filter: %s\n' "$CONFIGURATIONS" "$BUILD_FILTER" "$CULL_FILTER"
 
     echo
     echo "=== Git commit ==="
@@ -106,27 +102,31 @@ run_suite() {
 
 } > "$RESULT_DIR/environment.txt"
 
-# Build both configurations.
+# Configure, build and execute each requested configuration.
+for name in $CONFIGURATIONS; do
+    case "$name" in
+        lto) ipo=ON; build_dir=build/ubench ;;
+        no-lto) ipo=OFF; build_dir=build/ubench-no-lto ;;
+        *) echo "Unknown configuration: $name" >&2; exit 1 ;;
+    esac
 
-cmake --build build/ubench -j \
-    2>&1 | tee "$RESULT_DIR/build-lto.txt"
+    cmake -S . -B "$build_dir" \
+        -DCMAKE_BUILD_TYPE=Release \
+        -DBUILD_TESTING=OFF \
+        -DOCTREE_BUILD_TESTS=OFF \
+        -DOCTREE_INSTALL=OFF \
+        -DOCTREE_BUILD_BENCHMARKS=ON \
+        -DOCTREE_BUILD_UPSTREAM_BENCHMARKS=OFF \
+        -DOCTREE_ENABLE_IPO="$ipo" \
+        2>&1 | tee "$RESULT_DIR/configure-$name.txt"
 
-cmake --build build/ubench-no-lto -j \
-    2>&1 | tee "$RESULT_DIR/build-no-lto.txt"
+    cmake --build "$build_dir" --config Release \
+        --target bench_static_tree_builder bench_frustum_culling -j \
+        2>&1 | tee "$RESULT_DIR/build-$name.txt"
 
-# Preserve actual CMake configurations.
-
-cp build/ubench/CMakeCache.txt \
-    "$RESULT_DIR/CMakeCache-lto.txt"
-
-cp build/ubench-no-lto/CMakeCache.txt \
-    "$RESULT_DIR/CMakeCache-no-lto.txt"
-
-# Execute benchmarks sequentially.
-
-run_suite build/ubench lto
-
-run_suite build/ubench-no-lto no-lto
+    cp "$build_dir/CMakeCache.txt" "$RESULT_DIR/CMakeCache-$name.txt"
+    run_suite "$build_dir" "$name"
+done
 
 echo
 echo "=================================================="

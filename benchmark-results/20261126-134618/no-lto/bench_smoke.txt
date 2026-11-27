@@ -1,5 +1,0 @@
-[==========] Running 1 benchmarks.
-[ RUN      ] geometry.aabb_plane_relation
-[       OK ] geometry.aabb_plane_relation (mean 0.040us, confidence interval +- 0.319933%)
-[==========] 1 benchmarks ran.
-[  PASSED  ] 1 benchmarks.

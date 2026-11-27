@@ -8,19 +8,12 @@
 #define OT_INITIAL_NODE_CAPACITY 16u
 #define OT_INITIAL_CHILD_CAPACITY 16u
 
-static bool allocation_fits(
-    size_t count,
-    size_t element_size)
+static bool allocation_fits(size_t count, size_t element_size)
 {
-    return element_size != 0u &&
-           count <= SIZE_MAX / element_size;
+    return element_size != 0u && count <= SIZE_MAX / element_size;
 }
 
-static size_t calculate_capacity(
-    size_t current,
-    size_t required,
-    size_t initial,
-    size_t limit)
+static size_t calculate_capacity(size_t current, size_t required, size_t initial, size_t limit)
 {
     if (required > limit) {
         return 0u;
@@ -30,8 +23,7 @@ static size_t calculate_capacity(
         return current;
     }
 
-    size_t capacity =
-        current != 0u ? current : initial;
+    size_t capacity = current != 0u ? current : initial;
 
     if (capacity > limit) {
         capacity = limit;
@@ -50,50 +42,33 @@ static size_t calculate_capacity(
     return capacity;
 }
 
-static bool ensure_node_capacity(
-    ot_static_tree_t* tree,
-    size_t required)
+static bool ensure_node_capacity(ot_static_tree_t* tree, size_t required)
 {
     if (required <= tree->node_capacity) {
         return true;
     }
 
-    const size_t capacity = calculate_capacity(
-        tree->node_capacity,
-        required,
-        OT_INITIAL_NODE_CAPACITY,
-        UINT32_MAX
-    );
+    const size_t capacity =
+        calculate_capacity(tree->node_capacity, required, OT_INITIAL_NODE_CAPACITY, UINT32_MAX);
 
     if (capacity == 0u) {
         return false;
     }
 
-    return ot_static_tree_reserve_nodes(
-        tree,
-        capacity
-    );
+    return ot_static_tree_reserve_nodes(tree, capacity);
 }
 
-static bool reserve_child_segments(
-    ot_static_tree_t* tree,
-    size_t capacity)
+static bool reserve_child_segments(ot_static_tree_t* tree, size_t capacity)
 {
     if (capacity <= tree->child_segment_capacity) {
         return true;
     }
 
-    if (capacity > UINT32_MAX ||
-        !allocation_fits(
-            capacity,
-            sizeof(ot_node_id_t))) {
+    if (capacity > UINT32_MAX || !allocation_fits(capacity, sizeof(ot_node_id_t))) {
         return false;
     }
 
-    ot_node_id_t* begins = realloc(
-        tree->child_segment_begins,
-        capacity * sizeof(*begins)
-    );
+    ot_node_id_t* begins = realloc(tree->child_segment_begins, capacity * sizeof(*begins));
 
     if (!begins) {
         return false;
@@ -105,29 +80,20 @@ static bool reserve_child_segments(
     return true;
 }
 
-static bool ensure_child_segment_capacity(
-    ot_static_tree_t* tree,
-    size_t required)
+static bool ensure_child_segment_capacity(ot_static_tree_t* tree, size_t required)
 {
     if (required <= tree->child_segment_capacity) {
         return true;
     }
 
     const size_t capacity = calculate_capacity(
-        tree->child_segment_capacity,
-        required,
-        OT_INITIAL_CHILD_CAPACITY,
-        UINT32_MAX
-    );
+        tree->child_segment_capacity, required, OT_INITIAL_CHILD_CAPACITY, UINT32_MAX);
 
     if (capacity == 0u) {
         return false;
     }
 
-    return reserve_child_segments(
-        tree,
-        capacity
-    );
+    return reserve_child_segments(tree, capacity);
 }
 
 /* Lifecycle */
@@ -139,39 +105,27 @@ bool ot_static_tree_init(
     uint32_t target_entities_per_node,
     size_t entity_count)
 {
-    if (!tree ||
-        !ot_aabb_is_valid(bounds) ||
-        max_depth > OT_MORTON_MAX_DEPTH ||
-        target_entities_per_node == 0u ||
-        entity_count > UINT32_MAX ||
-        !allocation_fits(
-            entity_count,
-            sizeof(ot_entity_id_t))) {
+    if (!tree || !ot_aabb_is_valid(bounds) || max_depth > OT_MORTON_MAX_DEPTH ||
+        target_entities_per_node == 0u || entity_count > UINT32_MAX ||
+        !allocation_fits(entity_count, sizeof(ot_entity_id_t))) {
         return false;
     }
 
     ot_static_tree_t value = {
         .bounds = *bounds,
         .max_depth = max_depth,
-        .target_entities_per_node =
-            target_entities_per_node,
-        .entity_count = entity_count
-    };
+        .target_entities_per_node = target_entities_per_node,
+        .entity_count = entity_count};
 
     if (entity_count != 0u) {
 
-        value.entity_ids = calloc(
-            entity_count,
-            sizeof(*value.entity_ids)
-        );
+        value.entity_ids = calloc(entity_count, sizeof(*value.entity_ids));
 
         if (!value.entity_ids) {
             return false;
         }
 
-        value.child_segment_begins = malloc(
-            sizeof(*value.child_segment_begins)
-        );
+        value.child_segment_begins = malloc(sizeof(*value.child_segment_begins));
 
         if (!value.child_segment_begins) {
             free(value.entity_ids);
@@ -194,8 +148,7 @@ bool ot_static_tree_init(
     return true;
 }
 
-void ot_static_tree_destroy(
-    ot_static_tree_t* tree)
+void ot_static_tree_destroy(ot_static_tree_t* tree)
 {
     if (!tree) {
         return;
@@ -215,9 +168,7 @@ void ot_static_tree_destroy(
 
 /* Storage management */
 
-bool ot_static_tree_reserve_nodes(
-    ot_static_tree_t* tree,
-    size_t capacity)
+bool ot_static_tree_reserve_nodes(ot_static_tree_t* tree, size_t capacity)
 {
     if (!tree || capacity > UINT32_MAX) {
         return false;
@@ -227,41 +178,27 @@ bool ot_static_tree_reserve_nodes(
         return true;
     }
 
-    if (!allocation_fits(
-            capacity,
-            sizeof(ot_entity_segment_t)) ||
-        !allocation_fits(
-            capacity,
-            sizeof(ot_depth_t)) ||
-        !allocation_fits(
-            capacity,
-            sizeof(ot_aabb_t)) ||
-        !allocation_fits(
-            capacity,
-            sizeof(uint32_t))) {
+    if (!allocation_fits(capacity, sizeof(ot_entity_segment_t)) ||
+        !allocation_fits(capacity, sizeof(ot_depth_t)) ||
+        !allocation_fits(capacity, sizeof(ot_aabb_t)) ||
+        !allocation_fits(capacity, sizeof(uint32_t))) {
         return false;
     }
 
-    ot_entity_segment_t* entity_segments = malloc(
-        capacity * sizeof(*entity_segments)
-    );
+    ot_entity_segment_t* entity_segments = malloc(capacity * sizeof(*entity_segments));
 
     if (!entity_segments) {
         return false;
     }
 
-    ot_depth_t* node_depths = malloc(
-        capacity * sizeof(*node_depths)
-    );
+    ot_depth_t* node_depths = malloc(capacity * sizeof(*node_depths));
 
     if (!node_depths) {
         free(entity_segments);
         return false;
     }
 
-    ot_aabb_t* node_bounds = malloc(
-        capacity * sizeof(*node_bounds)
-    );
+    ot_aabb_t* node_bounds = malloc(capacity * sizeof(*node_bounds));
 
     if (!node_bounds) {
         free(node_depths);
@@ -269,9 +206,7 @@ bool ot_static_tree_reserve_nodes(
         return false;
     }
 
-    uint32_t* subtree_entity_counts = malloc(
-        capacity * sizeof(*subtree_entity_counts)
-    );
+    uint32_t* subtree_entity_counts = malloc(capacity * sizeof(*subtree_entity_counts));
 
     if (!subtree_entity_counts) {
         free(node_bounds);
@@ -286,32 +221,16 @@ bool ot_static_tree_reserve_nodes(
 
     if (tree->node_count != 0u) {
 
-        memcpy(
-            entity_segments,
-            tree->entity_segments,
-            tree->node_count *
-                sizeof(*entity_segments)
-        );
+        memcpy(entity_segments, tree->entity_segments, tree->node_count * sizeof(*entity_segments));
 
-        memcpy(
-            node_depths,
-            tree->node_depths,
-            tree->node_count *
-                sizeof(*node_depths)
-        );
+        memcpy(node_depths, tree->node_depths, tree->node_count * sizeof(*node_depths));
 
-        memcpy(
-            node_bounds,
-            tree->node_bounds,
-            tree->node_count *
-                sizeof(*node_bounds)
-        );
+        memcpy(node_bounds, tree->node_bounds, tree->node_count * sizeof(*node_bounds));
 
         memcpy(
             subtree_entity_counts,
             tree->subtree_entity_counts,
-            tree->node_count * sizeof(*subtree_entity_counts)
-        );
+            tree->node_count * sizeof(*subtree_entity_counts));
     }
 
     /*
@@ -344,14 +263,10 @@ ot_node_id_t ot_static_tree_append_node(
     uint32_t subtree_entity_count,
     uint32_t child_count)
 {
-    if (!tree ||
-        tree->target_entities_per_node == 0u ||
-        tree->entity_count == 0u ||
-        depth > tree->max_depth ||
-        child_count > OT_CHILD_COUNT ||
-        tree->node_count >= UINT32_MAX ||
+    if (!tree || tree->target_entities_per_node == 0u || tree->entity_count == 0u ||
+        depth > tree->max_depth || child_count > OT_CHILD_COUNT || tree->node_count >= UINT32_MAX ||
         tree->child_segment_count == 0u) {
-        return OT_NODE_ID_INVALID;
+        return OT_INVALID_NODE_ID;
     }
 
     /*
@@ -360,22 +275,19 @@ ot_node_id_t ot_static_tree_append_node(
      */
 
     if ((size_t)entity_begin > tree->entity_count ||
-        (size_t)subtree_entity_count >
-            tree->entity_count - (size_t)entity_begin ||
-        entity_count > subtree_entity_count ||
-        subtree_entity_count == 0u ||
+        (size_t)subtree_entity_count > tree->entity_count - (size_t)entity_begin ||
+        entity_count > subtree_entity_count || subtree_entity_count == 0u ||
         (child_count == 0u && entity_count != subtree_entity_count) ||
         child_count > subtree_entity_count - entity_count) {
-        return OT_NODE_ID_INVALID;
+        return OT_INVALID_NODE_ID;
     }
 
     /*
      * A node at maximum depth cannot have children.
      */
 
-    if (depth == tree->max_depth &&
-        child_count != 0u) {
-        return OT_NODE_ID_INVALID;
+    if (depth == tree->max_depth && child_count != 0u) {
+        return OT_INVALID_NODE_ID;
     }
 
     /*
@@ -384,13 +296,12 @@ ot_node_id_t ot_static_tree_append_node(
      */
 
     if (entity_count == 0u && child_count == 0u) {
-        return OT_NODE_ID_INVALID;
+        return OT_INVALID_NODE_ID;
     }
 
     const size_t node_index = tree->node_count;
 
-    const ot_node_id_t node_id =
-        (ot_node_id_t)node_index;
+    const ot_node_id_t node_id = (ot_node_id_t)node_index;
 
     /*
      * The last boundary is the exclusive end of all
@@ -398,19 +309,17 @@ ot_node_id_t ot_static_tree_append_node(
      */
 
     const ot_node_id_t next_child_begin =
-        tree->child_segment_begins[
-            tree->child_segment_count - 1u
-        ];
+        tree->child_segment_begins[tree->child_segment_count - 1u];
 
     /*
      * Validate root and non-root node creation.
      */
 
-    if (node_id == OT_NODE_ID_ROOT) {
+    if (node_id == OT_ROOT_NODE_ID) {
 
         if (depth != 0u || entity_begin != 0u ||
             (size_t)subtree_entity_count != tree->entity_count) {
-            return OT_NODE_ID_INVALID;
+            return OT_INVALID_NODE_ID;
         }
 
     } else {
@@ -420,9 +329,8 @@ ot_node_id_t ot_static_tree_append_node(
          * as a child of an earlier node.
          */
 
-        if (depth == 0u ||
-            node_id >= next_child_begin) {
-            return OT_NODE_ID_INVALID;
+        if (depth == 0u || node_id >= next_child_begin) {
+            return OT_INVALID_NODE_ID;
         }
     }
 
@@ -431,11 +339,9 @@ ot_node_id_t ot_static_tree_append_node(
      * before modifying the tree.
      */
 
-    size_t required_child_segments =
-        tree->child_segment_count;
+    size_t required_child_segments = tree->child_segment_count;
 
-    ot_node_id_t next_child_end =
-        next_child_begin;
+    ot_node_id_t next_child_end = next_child_begin;
 
     if (child_count != 0u) {
 
@@ -444,16 +350,14 @@ ot_node_id_t ot_static_tree_append_node(
          * but is permitted as an exclusive range end.
          */
 
-        if (child_count >
-            UINT32_MAX - next_child_begin) {
-            return OT_NODE_ID_INVALID;
+        if (child_count > UINT32_MAX - next_child_begin) {
+            return OT_INVALID_NODE_ID;
         }
 
-        next_child_end =
-            next_child_begin + child_count;
+        next_child_end = next_child_begin + child_count;
 
         if (node_index > SIZE_MAX - 2u) {
-            return OT_NODE_ID_INVALID;
+            return OT_INVALID_NODE_ID;
         }
 
         required_child_segments = node_index + 2u;
@@ -464,16 +368,12 @@ ot_node_id_t ot_static_tree_append_node(
      * committing any new logical node data.
      */
 
-    if (!ensure_node_capacity(
-            tree,
-            node_index + 1u)) {
-        return OT_NODE_ID_INVALID;
+    if (!ensure_node_capacity(tree, node_index + 1u)) {
+        return OT_INVALID_NODE_ID;
     }
 
-    if (!ensure_child_segment_capacity(
-            tree,
-            required_child_segments)) {
-        return OT_NODE_ID_INVALID;
+    if (!ensure_child_segment_capacity(tree, required_child_segments)) {
+        return OT_INVALID_NODE_ID;
     }
 
     /*
@@ -481,10 +381,7 @@ ot_node_id_t ot_static_tree_append_node(
      */
 
     tree->entity_segments[node_id] =
-        (ot_entity_segment_t) {
-            .begin = entity_begin,
-            .length = entity_count
-        };
+        (ot_entity_segment_t){.begin = entity_begin, .length = entity_count};
 
     tree->node_depths[node_id] = depth;
     tree->subtree_entity_counts[node_id] = subtree_entity_count;
@@ -503,20 +400,14 @@ ot_node_id_t ot_static_tree_append_node(
 
     if (child_count != 0u) {
 
-        for (size_t i = tree->child_segment_count;
-             i < required_child_segments;
-             ++i) {
+        for (size_t i = tree->child_segment_count; i < required_child_segments; ++i) {
 
-            tree->child_segment_begins[i] =
-                next_child_begin;
+            tree->child_segment_begins[i] = next_child_begin;
         }
 
-        tree->child_segment_begins[
-            required_child_segments - 1u
-        ] = next_child_end;
+        tree->child_segment_begins[required_child_segments - 1u] = next_child_end;
 
-        tree->child_segment_count =
-            required_child_segments;
+        tree->child_segment_count = required_child_segments;
     }
 
     ++tree->node_count;
@@ -526,34 +417,24 @@ ot_node_id_t ot_static_tree_append_node(
 
 /* Node access */
 
-ot_node_range_t ot_static_tree_node_children(
-    const ot_static_tree_t* tree,
-    ot_node_id_t node_id)
+ot_node_range_t ot_static_tree_node_children(const ot_static_tree_t* tree, ot_node_id_t node_id)
 {
-    if (!tree ||
-        (size_t)node_id >= tree->node_count ||
-        tree->child_segment_count < 2u ||
-        (size_t)node_id >=
-            tree->child_segment_count - 1u) {
+    if (!tree || (size_t)node_id >= tree->node_count || tree->child_segment_count < 2u ||
+        (size_t)node_id >= tree->child_segment_count - 1u) {
 
         return (ot_node_range_t){0};
     }
 
-    return (ot_node_range_t) {
+    return (ot_node_range_t){
         .begin = tree->child_segment_begins[node_id],
 
-        .end = tree->child_segment_begins[
-            (size_t)node_id + 1u
-        ]
-    };
+        .end = tree->child_segment_begins[(size_t)node_id + 1u]};
 }
 
-ot_entity_segment_t ot_static_tree_node_entity_segment(
-    const ot_static_tree_t* tree,
-    ot_node_id_t node_id)
+ot_entity_segment_t
+ot_static_tree_node_entity_segment(const ot_static_tree_t* tree, ot_node_id_t node_id)
 {
-    if (!tree ||
-        (size_t)node_id >= tree->node_count) {
+    if (!tree || (size_t)node_id >= tree->node_count) {
 
         return (ot_entity_segment_t){0};
     }
@@ -561,23 +442,18 @@ ot_entity_segment_t ot_static_tree_node_entity_segment(
     return tree->entity_segments[node_id];
 }
 
-const ot_entity_id_t* ot_static_tree_node_entities(
-    const ot_static_tree_t* tree,
-    ot_node_id_t node_id,
-    size_t* count)
+const ot_entity_id_t*
+ot_static_tree_node_entities(const ot_static_tree_t* tree, ot_node_id_t node_id, size_t* count)
 {
     if (count) {
         *count = 0u;
     }
 
-    if (!tree ||
-        !count ||
-        (size_t)node_id >= tree->node_count) {
+    if (!tree || !count || (size_t)node_id >= tree->node_count) {
         return NULL;
     }
 
-    const ot_entity_segment_t segment =
-        tree->entity_segments[node_id];
+    const ot_entity_segment_t segment = tree->entity_segments[node_id];
 
     if (segment.length == 0u) {
         return NULL;
@@ -588,24 +464,18 @@ const ot_entity_id_t* ot_static_tree_node_entities(
     return tree->entity_ids + segment.begin;
 }
 
-ot_depth_t ot_static_tree_node_depth(
-    const ot_static_tree_t* tree,
-    ot_node_id_t node_id)
+ot_depth_t ot_static_tree_node_depth(const ot_static_tree_t* tree, ot_node_id_t node_id)
 {
-    if (!tree ||
-        (size_t)node_id >= tree->node_count) {
+    if (!tree || (size_t)node_id >= tree->node_count) {
         return OT_INVALID_DEPTH;
     }
 
     return tree->node_depths[node_id];
 }
 
-const ot_aabb_t* ot_static_tree_node_bounds(
-    const ot_static_tree_t* tree,
-    ot_node_id_t node_id)
+const ot_aabb_t* ot_static_tree_node_bounds(const ot_static_tree_t* tree, ot_node_id_t node_id)
 {
-    if (!tree ||
-        (size_t)node_id >= tree->node_count) {
+    if (!tree || (size_t)node_id >= tree->node_count) {
         return NULL;
     }
 

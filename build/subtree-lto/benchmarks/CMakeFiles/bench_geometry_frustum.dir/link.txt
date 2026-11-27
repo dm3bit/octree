@@ -1,1 +1,0 @@
-/usr/bin/cc -O3 -DNDEBUG -flto=auto -fno-fat-lto-objects CMakeFiles/bench_geometry_frustum.dir/bench_geometry_frustum.c.o -o bench_geometry_frustum  liboctree_benchmark_common.a liboctree_geometry_experimental.a ../liboctree.a -lm 

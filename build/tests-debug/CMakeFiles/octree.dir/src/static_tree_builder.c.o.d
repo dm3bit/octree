@@ -1,9 +1,12 @@
 CMakeFiles/octree.dir/src/static_tree_builder.c.o: \
  /home/dm3/dev/octree_c/src/static_tree_builder.c \
  /usr/include/stdc-predef.h \
- /home/dm3/dev/octree_c/src/static_tree_builder.h \
+ /home/dm3/dev/octree_c/src/static_tree_bounds.h \
+ /home/dm3/dev/octree_c/src/static_tree.h \
  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdbool.h \
  /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h \
+ /home/dm3/dev/octree_c/src/types.h \
+ /home/dm3/dev/octree_c/include/octree/octree.h \
  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h /usr/include/stdint.h \
  /usr/include/x86_64-linux-gnu/bits/libc-header-start.h \
  /usr/include/features.h /usr/include/features-time64.h \
@@ -20,10 +23,10 @@ CMakeFiles/octree.dir/src/static_tree_builder.c.o: \
  /usr/include/x86_64-linux-gnu/bits/stdint-intn.h \
  /usr/include/x86_64-linux-gnu/bits/stdint-uintn.h \
  /usr/include/x86_64-linux-gnu/bits/stdint-least.h \
- /home/dm3/dev/octree_c/src/geometry.h /home/dm3/dev/octree_c/src/types.h \
- /home/dm3/dev/octree_c/src/static_tree.h \
+ /home/dm3/dev/octree_c/src/geometry.h \
  /home/dm3/dev/octree_c/src/morton.h /home/dm3/dev/octree_c/src/grid.h \
- /usr/include/math.h /usr/include/x86_64-linux-gnu/bits/math-vector.h \
+ /home/dm3/dev/octree_c/src/static_tree_builder.h /usr/include/math.h \
+ /usr/include/x86_64-linux-gnu/bits/math-vector.h \
  /usr/include/x86_64-linux-gnu/bits/libm-simd-decl-stubs.h \
  /usr/include/x86_64-linux-gnu/bits/floatn.h \
  /usr/include/x86_64-linux-gnu/bits/floatn-common.h \

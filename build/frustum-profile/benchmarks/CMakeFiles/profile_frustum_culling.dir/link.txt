@@ -1,1 +1,0 @@
-/usr/bin/cc -O3 -DNDEBUG CMakeFiles/profile_frustum_culling.dir/profile_frustum_culling.c.o CMakeFiles/profile_frustum_culling.dir/experimental/static_tree_query_profile.c.o -o profile_frustum_culling  liboctree_benchmark_common.a ../liboctree.a -lm 

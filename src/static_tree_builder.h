@@ -34,6 +34,7 @@
  * On failure, the destination remains unchanged.
  *
  * The builder does not retain entity_bounds.
+ * Physical node and entity ordering is unspecified.
  */
 bool ot_static_tree_build(
     ot_static_tree_t* tree,
@@ -41,7 +42,18 @@ bool ot_static_tree_build(
     size_t entity_count,
     const ot_aabb_t* bounds,
     ot_depth_t max_depth,
-    uint32_t target_entities_per_node
-);
+    uint32_t target_entities_per_node);
+
+/* Internal testing seam: only optional partition scratch uses this allocator.
+ * A non-NULL allocation must be compatible with free(). NULL selects the
+ * in-place fallback; all mandatory allocations retain their normal behavior. */
+bool ot_static_tree_build_with_scratch_allocator(
+    ot_static_tree_t* tree,
+    const ot_aabb_t* entity_bounds,
+    size_t entity_count,
+    const ot_aabb_t* bounds,
+    ot_depth_t max_depth,
+    uint32_t target_entities_per_node,
+    void* (*allocate_scratch)(size_t));
 
 #endif /* OT_STATIC_TREE_BUILDER_H */

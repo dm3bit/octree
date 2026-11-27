@@ -117,7 +117,12 @@ tests/all: tests/CMakeFiles/test_partition.dir/all
 tests/all: tests/CMakeFiles/test_static_tree.dir/all
 tests/all: tests/CMakeFiles/test_static_tree_builder.dir/all
 tests/all: tests/CMakeFiles/test_static_tree_query.dir/all
+tests/all: tests/CMakeFiles/octree_test_fixtures.dir/all
 tests/all: tests/CMakeFiles/test_subtree_acceptance.dir/all
+tests/all: tests/CMakeFiles/test_query_pipeline.dir/all
+tests/all: tests/CMakeFiles/test_static_tree_bounds.dir/all
+tests/all: tests/CMakeFiles/test_static_tree_integration.dir/all
+tests/all: tests/CMakeFiles/test_octree.dir/all
 .PHONY : tests/all
 
 # Recursive "preinstall" directory target.
@@ -134,7 +139,12 @@ tests/clean: tests/CMakeFiles/test_partition.dir/clean
 tests/clean: tests/CMakeFiles/test_static_tree.dir/clean
 tests/clean: tests/CMakeFiles/test_static_tree_builder.dir/clean
 tests/clean: tests/CMakeFiles/test_static_tree_query.dir/clean
+tests/clean: tests/CMakeFiles/octree_test_fixtures.dir/clean
 tests/clean: tests/CMakeFiles/test_subtree_acceptance.dir/clean
+tests/clean: tests/CMakeFiles/test_query_pipeline.dir/clean
+tests/clean: tests/CMakeFiles/test_static_tree_bounds.dir/clean
+tests/clean: tests/CMakeFiles/test_static_tree_integration.dir/clean
+tests/clean: tests/CMakeFiles/test_octree.dir/clean
 .PHONY : tests/clean
 
 #=============================================================================
@@ -144,12 +154,12 @@ tests/clean: tests/CMakeFiles/test_subtree_acceptance.dir/clean
 CMakeFiles/octree.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/octree.dir/build.make CMakeFiles/octree.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/octree.dir/build.make CMakeFiles/octree.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/dm3/dev/octree_c/build/tests-release/CMakeFiles --progress-num=1,2,3,4,5,6,7,8,9,10 "Built target octree"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/dm3/dev/octree_c/build/tests-release/CMakeFiles --progress-num=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15 "Built target octree"
 .PHONY : CMakeFiles/octree.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/octree.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/dm3/dev/octree_c/build/tests-release/CMakeFiles 10
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/dm3/dev/octree_c/build/tests-release/CMakeFiles 15
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/octree.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/dm3/dev/octree_c/build/tests-release/CMakeFiles 0
 .PHONY : CMakeFiles/octree.dir/rule
@@ -898,7 +908,7 @@ CMakeFiles/ContinuousSubmit.dir/clean:
 tests/CMakeFiles/octree_unity.dir/all:
 	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/octree_unity.dir/build.make tests/CMakeFiles/octree_unity.dir/depend
 	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/octree_unity.dir/build.make tests/CMakeFiles/octree_unity.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/dm3/dev/octree_c/build/tests-release/CMakeFiles --progress-num=11,12 "Built target octree_unity"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/dm3/dev/octree_c/build/tests-release/CMakeFiles --progress-num=18,19 "Built target octree_unity"
 .PHONY : tests/CMakeFiles/octree_unity.dir/all
 
 # Build rule for subdir invocation for target.
@@ -925,12 +935,12 @@ tests/CMakeFiles/test_geometry.dir/all: CMakeFiles/octree.dir/all
 tests/CMakeFiles/test_geometry.dir/all: tests/CMakeFiles/octree_unity.dir/all
 	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_geometry.dir/build.make tests/CMakeFiles/test_geometry.dir/depend
 	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_geometry.dir/build.make tests/CMakeFiles/test_geometry.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/dm3/dev/octree_c/build/tests-release/CMakeFiles --progress-num=13,14 "Built target test_geometry"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/dm3/dev/octree_c/build/tests-release/CMakeFiles --progress-num=20,21 "Built target test_geometry"
 .PHONY : tests/CMakeFiles/test_geometry.dir/all
 
 # Build rule for subdir invocation for target.
 tests/CMakeFiles/test_geometry.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/dm3/dev/octree_c/build/tests-release/CMakeFiles 14
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/dm3/dev/octree_c/build/tests-release/CMakeFiles 19
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 tests/CMakeFiles/test_geometry.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/dm3/dev/octree_c/build/tests-release/CMakeFiles 0
 .PHONY : tests/CMakeFiles/test_geometry.dir/rule
@@ -952,12 +962,12 @@ tests/CMakeFiles/test_grid.dir/all: CMakeFiles/octree.dir/all
 tests/CMakeFiles/test_grid.dir/all: tests/CMakeFiles/octree_unity.dir/all
 	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_grid.dir/build.make tests/CMakeFiles/test_grid.dir/depend
 	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_grid.dir/build.make tests/CMakeFiles/test_grid.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/dm3/dev/octree_c/build/tests-release/CMakeFiles --progress-num=15,16 "Built target test_grid"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/dm3/dev/octree_c/build/tests-release/CMakeFiles --progress-num=22,23 "Built target test_grid"
 .PHONY : tests/CMakeFiles/test_grid.dir/all
 
 # Build rule for subdir invocation for target.
 tests/CMakeFiles/test_grid.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/dm3/dev/octree_c/build/tests-release/CMakeFiles 14
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/dm3/dev/octree_c/build/tests-release/CMakeFiles 19
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 tests/CMakeFiles/test_grid.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/dm3/dev/octree_c/build/tests-release/CMakeFiles 0
 .PHONY : tests/CMakeFiles/test_grid.dir/rule
@@ -979,12 +989,12 @@ tests/CMakeFiles/test_morton.dir/all: CMakeFiles/octree.dir/all
 tests/CMakeFiles/test_morton.dir/all: tests/CMakeFiles/octree_unity.dir/all
 	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_morton.dir/build.make tests/CMakeFiles/test_morton.dir/depend
 	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_morton.dir/build.make tests/CMakeFiles/test_morton.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/dm3/dev/octree_c/build/tests-release/CMakeFiles --progress-num=17,18 "Built target test_morton"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/dm3/dev/octree_c/build/tests-release/CMakeFiles --progress-num=24,25 "Built target test_morton"
 .PHONY : tests/CMakeFiles/test_morton.dir/all
 
 # Build rule for subdir invocation for target.
 tests/CMakeFiles/test_morton.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/dm3/dev/octree_c/build/tests-release/CMakeFiles 14
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/dm3/dev/octree_c/build/tests-release/CMakeFiles 19
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 tests/CMakeFiles/test_morton.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/dm3/dev/octree_c/build/tests-release/CMakeFiles 0
 .PHONY : tests/CMakeFiles/test_morton.dir/rule
@@ -1006,12 +1016,12 @@ tests/CMakeFiles/test_morton_grid.dir/all: CMakeFiles/octree.dir/all
 tests/CMakeFiles/test_morton_grid.dir/all: tests/CMakeFiles/octree_unity.dir/all
 	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_morton_grid.dir/build.make tests/CMakeFiles/test_morton_grid.dir/depend
 	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_morton_grid.dir/build.make tests/CMakeFiles/test_morton_grid.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/dm3/dev/octree_c/build/tests-release/CMakeFiles --progress-num=19,20 "Built target test_morton_grid"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/dm3/dev/octree_c/build/tests-release/CMakeFiles --progress-num=26,27 "Built target test_morton_grid"
 .PHONY : tests/CMakeFiles/test_morton_grid.dir/all
 
 # Build rule for subdir invocation for target.
 tests/CMakeFiles/test_morton_grid.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/dm3/dev/octree_c/build/tests-release/CMakeFiles 14
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/dm3/dev/octree_c/build/tests-release/CMakeFiles 19
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 tests/CMakeFiles/test_morton_grid.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/dm3/dev/octree_c/build/tests-release/CMakeFiles 0
 .PHONY : tests/CMakeFiles/test_morton_grid.dir/rule
@@ -1033,12 +1043,12 @@ tests/CMakeFiles/test_partition.dir/all: CMakeFiles/octree.dir/all
 tests/CMakeFiles/test_partition.dir/all: tests/CMakeFiles/octree_unity.dir/all
 	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_partition.dir/build.make tests/CMakeFiles/test_partition.dir/depend
 	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_partition.dir/build.make tests/CMakeFiles/test_partition.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/dm3/dev/octree_c/build/tests-release/CMakeFiles --progress-num=21,22 "Built target test_partition"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/dm3/dev/octree_c/build/tests-release/CMakeFiles --progress-num=30,31 "Built target test_partition"
 .PHONY : tests/CMakeFiles/test_partition.dir/all
 
 # Build rule for subdir invocation for target.
 tests/CMakeFiles/test_partition.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/dm3/dev/octree_c/build/tests-release/CMakeFiles 14
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/dm3/dev/octree_c/build/tests-release/CMakeFiles 19
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 tests/CMakeFiles/test_partition.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/dm3/dev/octree_c/build/tests-release/CMakeFiles 0
 .PHONY : tests/CMakeFiles/test_partition.dir/rule
@@ -1060,12 +1070,12 @@ tests/CMakeFiles/test_static_tree.dir/all: CMakeFiles/octree.dir/all
 tests/CMakeFiles/test_static_tree.dir/all: tests/CMakeFiles/octree_unity.dir/all
 	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_static_tree.dir/build.make tests/CMakeFiles/test_static_tree.dir/depend
 	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_static_tree.dir/build.make tests/CMakeFiles/test_static_tree.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/dm3/dev/octree_c/build/tests-release/CMakeFiles --progress-num=23,24 "Built target test_static_tree"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/dm3/dev/octree_c/build/tests-release/CMakeFiles --progress-num=34,35 "Built target test_static_tree"
 .PHONY : tests/CMakeFiles/test_static_tree.dir/all
 
 # Build rule for subdir invocation for target.
 tests/CMakeFiles/test_static_tree.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/dm3/dev/octree_c/build/tests-release/CMakeFiles 14
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/dm3/dev/octree_c/build/tests-release/CMakeFiles 19
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 tests/CMakeFiles/test_static_tree.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/dm3/dev/octree_c/build/tests-release/CMakeFiles 0
 .PHONY : tests/CMakeFiles/test_static_tree.dir/rule
@@ -1087,12 +1097,12 @@ tests/CMakeFiles/test_static_tree_builder.dir/all: CMakeFiles/octree.dir/all
 tests/CMakeFiles/test_static_tree_builder.dir/all: tests/CMakeFiles/octree_unity.dir/all
 	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_static_tree_builder.dir/build.make tests/CMakeFiles/test_static_tree_builder.dir/depend
 	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_static_tree_builder.dir/build.make tests/CMakeFiles/test_static_tree_builder.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/dm3/dev/octree_c/build/tests-release/CMakeFiles --progress-num=25,26 "Built target test_static_tree_builder"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/dm3/dev/octree_c/build/tests-release/CMakeFiles --progress-num=38,39 "Built target test_static_tree_builder"
 .PHONY : tests/CMakeFiles/test_static_tree_builder.dir/all
 
 # Build rule for subdir invocation for target.
 tests/CMakeFiles/test_static_tree_builder.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/dm3/dev/octree_c/build/tests-release/CMakeFiles 14
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/dm3/dev/octree_c/build/tests-release/CMakeFiles 19
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 tests/CMakeFiles/test_static_tree_builder.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/dm3/dev/octree_c/build/tests-release/CMakeFiles 0
 .PHONY : tests/CMakeFiles/test_static_tree_builder.dir/rule
@@ -1114,12 +1124,12 @@ tests/CMakeFiles/test_static_tree_query.dir/all: CMakeFiles/octree.dir/all
 tests/CMakeFiles/test_static_tree_query.dir/all: tests/CMakeFiles/octree_unity.dir/all
 	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_static_tree_query.dir/build.make tests/CMakeFiles/test_static_tree_query.dir/depend
 	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_static_tree_query.dir/build.make tests/CMakeFiles/test_static_tree_query.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/dm3/dev/octree_c/build/tests-release/CMakeFiles --progress-num=27,28 "Built target test_static_tree_query"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/dm3/dev/octree_c/build/tests-release/CMakeFiles --progress-num=42,43 "Built target test_static_tree_query"
 .PHONY : tests/CMakeFiles/test_static_tree_query.dir/all
 
 # Build rule for subdir invocation for target.
 tests/CMakeFiles/test_static_tree_query.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/dm3/dev/octree_c/build/tests-release/CMakeFiles 14
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/dm3/dev/octree_c/build/tests-release/CMakeFiles 19
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 tests/CMakeFiles/test_static_tree_query.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/dm3/dev/octree_c/build/tests-release/CMakeFiles 0
 .PHONY : tests/CMakeFiles/test_static_tree_query.dir/rule
@@ -1134,18 +1144,44 @@ tests/CMakeFiles/test_static_tree_query.dir/clean:
 .PHONY : tests/CMakeFiles/test_static_tree_query.dir/clean
 
 #=============================================================================
+# Target rules for target tests/CMakeFiles/octree_test_fixtures.dir
+
+# All Build rule for target.
+tests/CMakeFiles/octree_test_fixtures.dir/all: CMakeFiles/octree.dir/all
+	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/octree_test_fixtures.dir/build.make tests/CMakeFiles/octree_test_fixtures.dir/depend
+	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/octree_test_fixtures.dir/build.make tests/CMakeFiles/octree_test_fixtures.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/dm3/dev/octree_c/build/tests-release/CMakeFiles --progress-num=16,17 "Built target octree_test_fixtures"
+.PHONY : tests/CMakeFiles/octree_test_fixtures.dir/all
+
+# Build rule for subdir invocation for target.
+tests/CMakeFiles/octree_test_fixtures.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/dm3/dev/octree_c/build/tests-release/CMakeFiles 17
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 tests/CMakeFiles/octree_test_fixtures.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/dm3/dev/octree_c/build/tests-release/CMakeFiles 0
+.PHONY : tests/CMakeFiles/octree_test_fixtures.dir/rule
+
+# Convenience name for target.
+octree_test_fixtures: tests/CMakeFiles/octree_test_fixtures.dir/rule
+.PHONY : octree_test_fixtures
+
+# clean rule for target.
+tests/CMakeFiles/octree_test_fixtures.dir/clean:
+	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/octree_test_fixtures.dir/build.make tests/CMakeFiles/octree_test_fixtures.dir/clean
+.PHONY : tests/CMakeFiles/octree_test_fixtures.dir/clean
+
+#=============================================================================
 # Target rules for target tests/CMakeFiles/test_subtree_acceptance.dir
 
 # All Build rule for target.
 tests/CMakeFiles/test_subtree_acceptance.dir/all: CMakeFiles/octree.dir/all
 	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_subtree_acceptance.dir/build.make tests/CMakeFiles/test_subtree_acceptance.dir/depend
 	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_subtree_acceptance.dir/build.make tests/CMakeFiles/test_subtree_acceptance.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/dm3/dev/octree_c/build/tests-release/CMakeFiles --progress-num=29,30,31 "Built target test_subtree_acceptance"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/dm3/dev/octree_c/build/tests-release/CMakeFiles --progress-num=44,45 "Built target test_subtree_acceptance"
 .PHONY : tests/CMakeFiles/test_subtree_acceptance.dir/all
 
 # Build rule for subdir invocation for target.
 tests/CMakeFiles/test_subtree_acceptance.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/dm3/dev/octree_c/build/tests-release/CMakeFiles 13
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/dm3/dev/octree_c/build/tests-release/CMakeFiles 17
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 tests/CMakeFiles/test_subtree_acceptance.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/dm3/dev/octree_c/build/tests-release/CMakeFiles 0
 .PHONY : tests/CMakeFiles/test_subtree_acceptance.dir/rule
@@ -1158,6 +1194,112 @@ test_subtree_acceptance: tests/CMakeFiles/test_subtree_acceptance.dir/rule
 tests/CMakeFiles/test_subtree_acceptance.dir/clean:
 	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_subtree_acceptance.dir/build.make tests/CMakeFiles/test_subtree_acceptance.dir/clean
 .PHONY : tests/CMakeFiles/test_subtree_acceptance.dir/clean
+
+#=============================================================================
+# Target rules for target tests/CMakeFiles/test_query_pipeline.dir
+
+# All Build rule for target.
+tests/CMakeFiles/test_query_pipeline.dir/all: CMakeFiles/octree.dir/all
+	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_query_pipeline.dir/build.make tests/CMakeFiles/test_query_pipeline.dir/depend
+	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_query_pipeline.dir/build.make tests/CMakeFiles/test_query_pipeline.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/dm3/dev/octree_c/build/tests-release/CMakeFiles --progress-num=32,33 "Built target test_query_pipeline"
+.PHONY : tests/CMakeFiles/test_query_pipeline.dir/all
+
+# Build rule for subdir invocation for target.
+tests/CMakeFiles/test_query_pipeline.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/dm3/dev/octree_c/build/tests-release/CMakeFiles 17
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 tests/CMakeFiles/test_query_pipeline.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/dm3/dev/octree_c/build/tests-release/CMakeFiles 0
+.PHONY : tests/CMakeFiles/test_query_pipeline.dir/rule
+
+# Convenience name for target.
+test_query_pipeline: tests/CMakeFiles/test_query_pipeline.dir/rule
+.PHONY : test_query_pipeline
+
+# clean rule for target.
+tests/CMakeFiles/test_query_pipeline.dir/clean:
+	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_query_pipeline.dir/build.make tests/CMakeFiles/test_query_pipeline.dir/clean
+.PHONY : tests/CMakeFiles/test_query_pipeline.dir/clean
+
+#=============================================================================
+# Target rules for target tests/CMakeFiles/test_static_tree_bounds.dir
+
+# All Build rule for target.
+tests/CMakeFiles/test_static_tree_bounds.dir/all: CMakeFiles/octree.dir/all
+tests/CMakeFiles/test_static_tree_bounds.dir/all: tests/CMakeFiles/octree_test_fixtures.dir/all
+	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_static_tree_bounds.dir/build.make tests/CMakeFiles/test_static_tree_bounds.dir/depend
+	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_static_tree_bounds.dir/build.make tests/CMakeFiles/test_static_tree_bounds.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/dm3/dev/octree_c/build/tests-release/CMakeFiles --progress-num=36,37 "Built target test_static_tree_bounds"
+.PHONY : tests/CMakeFiles/test_static_tree_bounds.dir/all
+
+# Build rule for subdir invocation for target.
+tests/CMakeFiles/test_static_tree_bounds.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/dm3/dev/octree_c/build/tests-release/CMakeFiles 19
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 tests/CMakeFiles/test_static_tree_bounds.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/dm3/dev/octree_c/build/tests-release/CMakeFiles 0
+.PHONY : tests/CMakeFiles/test_static_tree_bounds.dir/rule
+
+# Convenience name for target.
+test_static_tree_bounds: tests/CMakeFiles/test_static_tree_bounds.dir/rule
+.PHONY : test_static_tree_bounds
+
+# clean rule for target.
+tests/CMakeFiles/test_static_tree_bounds.dir/clean:
+	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_static_tree_bounds.dir/build.make tests/CMakeFiles/test_static_tree_bounds.dir/clean
+.PHONY : tests/CMakeFiles/test_static_tree_bounds.dir/clean
+
+#=============================================================================
+# Target rules for target tests/CMakeFiles/test_static_tree_integration.dir
+
+# All Build rule for target.
+tests/CMakeFiles/test_static_tree_integration.dir/all: CMakeFiles/octree.dir/all
+tests/CMakeFiles/test_static_tree_integration.dir/all: tests/CMakeFiles/octree_test_fixtures.dir/all
+	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_static_tree_integration.dir/build.make tests/CMakeFiles/test_static_tree_integration.dir/depend
+	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_static_tree_integration.dir/build.make tests/CMakeFiles/test_static_tree_integration.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/dm3/dev/octree_c/build/tests-release/CMakeFiles --progress-num=40,41 "Built target test_static_tree_integration"
+.PHONY : tests/CMakeFiles/test_static_tree_integration.dir/all
+
+# Build rule for subdir invocation for target.
+tests/CMakeFiles/test_static_tree_integration.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/dm3/dev/octree_c/build/tests-release/CMakeFiles 19
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 tests/CMakeFiles/test_static_tree_integration.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/dm3/dev/octree_c/build/tests-release/CMakeFiles 0
+.PHONY : tests/CMakeFiles/test_static_tree_integration.dir/rule
+
+# Convenience name for target.
+test_static_tree_integration: tests/CMakeFiles/test_static_tree_integration.dir/rule
+.PHONY : test_static_tree_integration
+
+# clean rule for target.
+tests/CMakeFiles/test_static_tree_integration.dir/clean:
+	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_static_tree_integration.dir/build.make tests/CMakeFiles/test_static_tree_integration.dir/clean
+.PHONY : tests/CMakeFiles/test_static_tree_integration.dir/clean
+
+#=============================================================================
+# Target rules for target tests/CMakeFiles/test_octree.dir
+
+# All Build rule for target.
+tests/CMakeFiles/test_octree.dir/all: CMakeFiles/octree.dir/all
+	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_octree.dir/build.make tests/CMakeFiles/test_octree.dir/depend
+	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_octree.dir/build.make tests/CMakeFiles/test_octree.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/dm3/dev/octree_c/build/tests-release/CMakeFiles --progress-num=28,29 "Built target test_octree"
+.PHONY : tests/CMakeFiles/test_octree.dir/all
+
+# Build rule for subdir invocation for target.
+tests/CMakeFiles/test_octree.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/dm3/dev/octree_c/build/tests-release/CMakeFiles 17
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 tests/CMakeFiles/test_octree.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/dm3/dev/octree_c/build/tests-release/CMakeFiles 0
+.PHONY : tests/CMakeFiles/test_octree.dir/rule
+
+# Convenience name for target.
+test_octree: tests/CMakeFiles/test_octree.dir/rule
+.PHONY : test_octree
+
+# clean rule for target.
+tests/CMakeFiles/test_octree.dir/clean:
+	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_octree.dir/build.make tests/CMakeFiles/test_octree.dir/clean
+.PHONY : tests/CMakeFiles/test_octree.dir/clean
 
 #=============================================================================
 # Special targets to cleanup operation of make.

@@ -1,1 +1,0 @@
-/usr/bin/cc -O3 -DNDEBUG CMakeFiles/bench_geometry_pipeline.dir/bench_geometry_pipeline.c.o -o bench_geometry_pipeline  liboctree_benchmark_common.a liboctree_geometry_experimental.a ../liboctree.a -lm 

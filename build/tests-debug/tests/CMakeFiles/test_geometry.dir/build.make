@@ -92,8 +92,8 @@ test_geometry_EXTERNAL_OBJECTS =
 
 tests/test_geometry: tests/CMakeFiles/test_geometry.dir/test_geometry.c.o
 tests/test_geometry: tests/CMakeFiles/test_geometry.dir/build.make
-tests/test_geometry: liboctree.a
 tests/test_geometry: tests/liboctree_unity.a
+tests/test_geometry: liboctree.a
 tests/test_geometry: tests/CMakeFiles/test_geometry.dir/link.txt
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/dm3/dev/octree_c/build/tests-debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking C executable test_geometry"
 	cd /home/dm3/dev/octree_c/build/tests-debug/tests && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/test_geometry.dir/link.txt --verbose=$(VERBOSE)

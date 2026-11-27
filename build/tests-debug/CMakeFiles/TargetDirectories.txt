@@ -39,7 +39,12 @@
 /home/dm3/dev/octree_c/build/tests-debug/tests/CMakeFiles/test_static_tree.dir
 /home/dm3/dev/octree_c/build/tests-debug/tests/CMakeFiles/test_static_tree_builder.dir
 /home/dm3/dev/octree_c/build/tests-debug/tests/CMakeFiles/test_static_tree_query.dir
+/home/dm3/dev/octree_c/build/tests-debug/tests/CMakeFiles/octree_test_fixtures.dir
 /home/dm3/dev/octree_c/build/tests-debug/tests/CMakeFiles/test_subtree_acceptance.dir
+/home/dm3/dev/octree_c/build/tests-debug/tests/CMakeFiles/test_query_pipeline.dir
+/home/dm3/dev/octree_c/build/tests-debug/tests/CMakeFiles/test_static_tree_bounds.dir
+/home/dm3/dev/octree_c/build/tests-debug/tests/CMakeFiles/test_static_tree_integration.dir
+/home/dm3/dev/octree_c/build/tests-debug/tests/CMakeFiles/test_octree.dir
 /home/dm3/dev/octree_c/build/tests-debug/tests/CMakeFiles/test.dir
 /home/dm3/dev/octree_c/build/tests-debug/tests/CMakeFiles/edit_cache.dir
 /home/dm3/dev/octree_c/build/tests-debug/tests/CMakeFiles/rebuild_cache.dir

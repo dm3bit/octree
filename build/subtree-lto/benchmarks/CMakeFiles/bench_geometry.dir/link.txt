@@ -1,1 +1,0 @@
-/usr/bin/cc -O3 -DNDEBUG -flto=auto -fno-fat-lto-objects CMakeFiles/bench_geometry.dir/bench_geometry.c.o -o bench_geometry  liboctree_benchmark_common.a liboctree_geometry_experimental.a ../liboctree.a -lm 

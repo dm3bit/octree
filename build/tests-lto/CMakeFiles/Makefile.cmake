@@ -88,6 +88,7 @@ set(CMAKE_MAKEFILE_DEPENDS
   "/usr/share/cmake-3.28/Modules/Compiler/XLClang-C-DetermineCompiler.cmake"
   "/usr/share/cmake-3.28/Modules/Compiler/zOS-C-DetermineCompiler.cmake"
   "/usr/share/cmake-3.28/Modules/DartConfiguration.tcl.in"
+  "/usr/share/cmake-3.28/Modules/GNUInstallDirs.cmake"
   "/usr/share/cmake-3.28/Modules/Internal/FeatureTesting.cmake"
   "/usr/share/cmake-3.28/Modules/Platform/Linux-GNU-C.cmake"
   "/usr/share/cmake-3.28/Modules/Platform/Linux-GNU.cmake"
@@ -155,5 +156,10 @@ set(CMAKE_DEPEND_INFO_FILES
   "tests/CMakeFiles/test_static_tree.dir/DependInfo.cmake"
   "tests/CMakeFiles/test_static_tree_builder.dir/DependInfo.cmake"
   "tests/CMakeFiles/test_static_tree_query.dir/DependInfo.cmake"
+  "tests/CMakeFiles/octree_test_fixtures.dir/DependInfo.cmake"
   "tests/CMakeFiles/test_subtree_acceptance.dir/DependInfo.cmake"
+  "tests/CMakeFiles/test_query_pipeline.dir/DependInfo.cmake"
+  "tests/CMakeFiles/test_static_tree_bounds.dir/DependInfo.cmake"
+  "tests/CMakeFiles/test_static_tree_integration.dir/DependInfo.cmake"
+  "tests/CMakeFiles/test_octree.dir/DependInfo.cmake"
   )

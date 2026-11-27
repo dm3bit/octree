@@ -52,4 +52,6 @@ tests/CMakeFiles/test_grid.dir/test_grid.c.o: \
  /usr/include/x86_64-linux-gnu/bits/stdio_lim.h \
  /home/dm3/dev/octree_c/src/grid.h \
  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdbool.h \
- /home/dm3/dev/octree_c/src/types.h /home/dm3/dev/octree_c/src/geometry.h
+ /home/dm3/dev/octree_c/src/types.h \
+ /home/dm3/dev/octree_c/include/octree/octree.h \
+ /home/dm3/dev/octree_c/src/geometry.h

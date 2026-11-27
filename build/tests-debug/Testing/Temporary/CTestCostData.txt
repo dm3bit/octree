@@ -1,10 +1,14 @@
-test_geometry 1 0.0804218
-test_grid 1 0.0019635
-test_morton 1 0.229742
-test_morton_grid 1 0.00506642
-test_partition 1 0.133374
-test_static_tree 1 0.00189472
-test_static_tree_builder 1 0.157004
-test_static_tree_query 1 0.525235
-test_subtree_acceptance 1 0.00112635
+test_geometry 1 0.0769894
+test_grid 1 0.00234349
+test_morton 1 0.225619
+test_morton_grid 1 0.0050707
+test_partition 1 0.343551
+test_static_tree 1 0.00204491
+test_static_tree_builder 1 0.164461
+test_static_tree_query 1 0.516514
+test_subtree_acceptance 1 0.0019467
+test_query_pipeline 1 0.140746
+test_static_tree_bounds 1 1.17294
+test_static_tree_integration 1 6.92681
+test_octree 1 0.00167431
 ---

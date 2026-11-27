@@ -1,6 +1,27 @@
 cmake_minimum_required(VERSION 3.20)
 
-project(octree LANGUAGES C)
+project(octree
+    VERSION 0.1.0
+    DESCRIPTION "High-performance static 3D spatial indexing library"
+    LANGUAGES C
+)
+
+# Project mode (compatible with CMake 3.20)
+if(CMAKE_SOURCE_DIR STREQUAL CMAKE_CURRENT_SOURCE_DIR)
+    set(OCTREE_IS_TOP_LEVEL ON)
+else()
+    set(OCTREE_IS_TOP_LEVEL OFF)
+endif()
+
+option(OCTREE_BUILD_TESTS
+    "Build octree tests"
+    ${OCTREE_IS_TOP_LEVEL}
+)
+
+option(OCTREE_INSTALL
+    "Generate octree installation rules"
+    ${OCTREE_IS_TOP_LEVEL}
+)
 
 option(OCTREE_ENABLE_IPO
     "Enable interprocedural optimization (LTO)"
@@ -18,36 +39,37 @@ option(
     OFF
 )
 
-option(
-    OCTREE_BENCHMARK_VECTORIZATION_REPORT
-    "Enable compiler vectorization diagnostics"
+option(OCTREE_ENABLE_CLANG_FORMAT
+    "Enable clang-format development targets"
+    ${OCTREE_IS_TOP_LEVEL}
+)
+
+option(OCTREE_ENABLE_CLANG_TIDY
+    "Enable clang-tidy static analysis"
     OFF
 )
 
-option(
-    OCTREE_BENCHMARK_DISABLE_VECTORIZATION
-    "Disable automatic vectorization in experimental geometry"
-    OFF
-)
-
-option(
-    OCTREE_BENCHMARK_NATIVE_ARCH
-    "Optimize experimental geometry for the host CPU"
-    OFF
-)
+include(GNUInstallDirs)
 
 # Library
 add_library(octree STATIC
     src/octree.c
+    src/entity_compaction.c
     src/geometry.c
+    src/geometry_prepared.c
+    src/geometry_query_batch.c
     src/grid.c
     src/morton.c
     src/morton_grid.c
     src/partition.c
     src/static_tree.c
     src/static_tree_builder.c
+    src/static_tree_bounds.c
     src/static_tree_query.c
+    src/static_tree_query_entities.c
 )
+
+add_library(octree::octree ALIAS octree)
 
 target_compile_features(octree
     PUBLIC c_std_17
@@ -55,12 +77,15 @@ target_compile_features(octree
 
 set_target_properties(octree PROPERTIES
     C_EXTENSIONS OFF
+    POSITION_INDEPENDENT_CODE ON
 )
 
 target_include_directories(octree
     PUBLIC
         $<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}/include>
-        $<INSTALL_INTERFACE:include>
+        $<INSTALL_INTERFACE:${CMAKE_INSTALL_INCLUDEDIR}>
+    PRIVATE
+        ${CMAKE_CURRENT_SOURCE_DIR}/src
 )
 
 # Compiler warnings
@@ -75,6 +100,7 @@ if(CMAKE_C_COMPILER_ID MATCHES "GNU|Clang")
 elseif(MSVC)
     target_compile_options(octree PRIVATE
         /W4
+        /fp:precise
     )
 endif()
 
@@ -88,7 +114,7 @@ endif()
 
 # Math library (Unix)
 if(UNIX)
-    target_link_libraries(octree PUBLIC m)
+    target_link_libraries(octree PRIVATE m)
 endif()
 
 # Interprocedural optimization (LTO)
@@ -117,9 +143,13 @@ if(OCTREE_ENABLE_IPO)
 endif()
 
 # Tests
-include(CTest)
+if(OCTREE_IS_TOP_LEVEL)
+    include(CTest)
+endif()
 
-if(BUILD_TESTING)
+if(OCTREE_BUILD_TESTS AND
+   (NOT DEFINED BUILD_TESTING OR BUILD_TESTING))
+    enable_testing()
     add_subdirectory(tests)
 endif()
 
@@ -129,4 +159,60 @@ if(OCTREE_BUILD_BENCHMARKS)
     endif()
 
     add_subdirectory(benchmarks)
+endif()
+
+# Installation and package discovery
+if(OCTREE_INSTALL)
+    include(CMakePackageConfigHelpers)
+
+    set(OCTREE_INSTALL_CMAKEDIR "${CMAKE_INSTALL_LIBDIR}/cmake/octree")
+
+    install(TARGETS octree
+        EXPORT octreeTargets
+        ARCHIVE DESTINATION ${CMAKE_INSTALL_LIBDIR}
+    )
+
+    install(DIRECTORY include/octree
+        DESTINATION ${CMAKE_INSTALL_INCLUDEDIR}
+        FILES_MATCHING PATTERN "*.h"
+    )
+
+    install(EXPORT octreeTargets
+        FILE octreeTargets.cmake
+        NAMESPACE octree::
+        DESTINATION ${OCTREE_INSTALL_CMAKEDIR}
+    )
+
+    configure_package_config_file(
+        ${CMAKE_CURRENT_SOURCE_DIR}/cmake/octreeConfig.cmake.in
+        ${CMAKE_CURRENT_BINARY_DIR}/octreeConfig.cmake
+        INSTALL_DESTINATION ${OCTREE_INSTALL_CMAKEDIR}
+    )
+
+    write_basic_package_version_file(
+        ${CMAKE_CURRENT_BINARY_DIR}/octreeConfigVersion.cmake
+        VERSION ${PROJECT_VERSION}
+        COMPATIBILITY ExactVersion
+    )
+
+    install(FILES
+        ${CMAKE_CURRENT_BINARY_DIR}/octreeConfig.cmake
+        ${CMAKE_CURRENT_BINARY_DIR}/octreeConfigVersion.cmake
+        DESTINATION ${OCTREE_INSTALL_CMAKEDIR}
+    )
+endif()
+
+if(OCTREE_ENABLE_CLANG_FORMAT)
+    include(cmake/ClangFormat.cmake)
+endif()
+
+if(OCTREE_ENABLE_CLANG_TIDY)
+    find_program(OCTREE_CLANG_TIDY_EXECUTABLE
+        NAMES clang-tidy
+        REQUIRED
+    )
+
+    set_target_properties(octree PROPERTIES
+        C_CLANG_TIDY "${OCTREE_CLANG_TIDY_EXECUTABLE}"
+    )
 endif()

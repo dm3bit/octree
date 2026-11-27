@@ -92,8 +92,8 @@ test_morton_grid_EXTERNAL_OBJECTS =
 
 tests/test_morton_grid: tests/CMakeFiles/test_morton_grid.dir/test_morton_grid.c.o
 tests/test_morton_grid: tests/CMakeFiles/test_morton_grid.dir/build.make
-tests/test_morton_grid: liboctree.a
 tests/test_morton_grid: tests/liboctree_unity.a
+tests/test_morton_grid: liboctree.a
 tests/test_morton_grid: tests/CMakeFiles/test_morton_grid.dir/link.txt
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/dm3/dev/octree_c/build/tests-release/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking C executable test_morton_grid"
 	cd /home/dm3/dev/octree_c/build/tests-release/tests && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/test_morton_grid.dir/link.txt --verbose=$(VERBOSE)

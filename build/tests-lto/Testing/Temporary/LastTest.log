@@ -1,10 +1,10 @@
-Start testing: Nov 27 09:35 +05
+Start testing: Nov 27 22:05 +05
 ----------------------------------------------------------
-1/9 Testing: test_geometry
-1/9 Test: test_geometry
+1/13 Testing: test_geometry
+1/13 Test: test_geometry
 Command: "/home/dm3/dev/octree_c/build/tests-lto/tests/test_geometry"
 Directory: /home/dm3/dev/octree_c/build/tests-lto/tests
-"test_geometry" start time: Nov 27 09:35 +05
+"test_geometry" start time: Nov 27 22:05 +05
 Output:
 ----------------------------------------------------------
 /home/dm3/dev/octree_c/tests/test_geometry.c:3864:test_vec3_add:PASS
@@ -130,15 +130,15 @@ OK
 Test time =   0.03 sec
 ----------------------------------------------------------
 Test Passed.
-"test_geometry" end time: Nov 27 09:35 +05
+"test_geometry" end time: Nov 27 22:05 +05
 "test_geometry" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-2/9 Testing: test_grid
-2/9 Test: test_grid
+2/13 Testing: test_grid
+2/13 Test: test_grid
 Command: "/home/dm3/dev/octree_c/build/tests-lto/tests/test_grid"
 Directory: /home/dm3/dev/octree_c/build/tests-lto/tests
-"test_grid" start time: Nov 27 09:35 +05
+"test_grid" start time: Nov 27 22:05 +05
 Output:
 ----------------------------------------------------------
 /home/dm3/dev/octree_c/tests/test_grid.c:937:test_grid_init:PASS
@@ -190,15 +190,15 @@ OK
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"test_grid" end time: Nov 27 09:35 +05
+"test_grid" end time: Nov 27 22:05 +05
 "test_grid" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-3/9 Testing: test_morton
-3/9 Test: test_morton
+3/13 Testing: test_morton
+3/13 Test: test_morton
 Command: "/home/dm3/dev/octree_c/build/tests-lto/tests/test_morton"
 Directory: /home/dm3/dev/octree_c/build/tests-lto/tests
-"test_morton" start time: Nov 27 09:35 +05
+"test_morton" start time: Nov 27 22:05 +05
 Output:
 ----------------------------------------------------------
 /home/dm3/dev/octree_c/tests/test_morton.c:1855:test_encode_origin:PASS
@@ -276,15 +276,15 @@ OK
 Test time =   0.05 sec
 ----------------------------------------------------------
 Test Passed.
-"test_morton" end time: Nov 27 09:35 +05
+"test_morton" end time: Nov 27 22:05 +05
 "test_morton" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-4/9 Testing: test_morton_grid
-4/9 Test: test_morton_grid
+4/13 Testing: test_morton_grid
+4/13 Test: test_morton_grid
 Command: "/home/dm3/dev/octree_c/build/tests-lto/tests/test_morton_grid"
 Directory: /home/dm3/dev/octree_c/build/tests-lto/tests
-"test_morton_grid" start time: Nov 27 09:35 +05
+"test_morton_grid" start time: Nov 27 22:05 +05
 Output:
 ----------------------------------------------------------
 /home/dm3/dev/octree_c/tests/test_morton_grid.c:1772:test_init:PASS
@@ -359,63 +359,74 @@ OK
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"test_morton_grid" end time: Nov 27 09:35 +05
+"test_morton_grid" end time: Nov 27 22:05 +05
 "test_morton_grid" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-5/9 Testing: test_partition
-5/9 Test: test_partition
+5/13 Testing: test_partition
+5/13 Test: test_partition
 Command: "/home/dm3/dev/octree_c/build/tests-lto/tests/test_partition"
 Directory: /home/dm3/dev/octree_c/build/tests-lto/tests
-"test_partition" start time: Nov 27 09:35 +05
+"test_partition" start time: Nov 27 22:05 +05
 Output:
 ----------------------------------------------------------
-/home/dm3/dev/octree_c/tests/test_partition.c:1867:test_non_refinable_empty:PASS
-/home/dm3/dev/octree_c/tests/test_partition.c:1868:test_non_refinable_single_matching:PASS
-/home/dm3/dev/octree_c/tests/test_partition.c:1869:test_non_refinable_single_nonmatching:PASS
-/home/dm3/dev/octree_c/tests/test_partition.c:1870:test_non_refinable_all_matching:PASS
-/home/dm3/dev/octree_c/tests/test_partition.c:1871:test_non_refinable_none_matching:PASS
-/home/dm3/dev/octree_c/tests/test_partition.c:1872:test_non_refinable_mixed:PASS
-/home/dm3/dev/octree_c/tests/test_partition.c:1873:test_non_refinable_reversed:PASS
-/home/dm3/dev/octree_c/tests/test_partition.c:1874:test_non_refinable_root:PASS
-/home/dm3/dev/octree_c/tests/test_partition.c:1875:test_non_refinable_maximum_depth:PASS
-/home/dm3/dev/octree_c/tests/test_partition.c:1879:test_child_single_entity:PASS
-/home/dm3/dev/octree_c/tests/test_partition.c:1880:test_child_all_matching:PASS
-/home/dm3/dev/octree_c/tests/test_partition.c:1881:test_child_only_pivot_matches:PASS
-/home/dm3/dev/octree_c/tests/test_partition.c:1882:test_child_mixed:PASS
-/home/dm3/dev/octree_c/tests/test_partition.c:1886:test_child_compressed_location:PASS
-/home/dm3/dev/octree_c/tests/test_partition.c:1887:test_child_placement_depth_constraint:PASS
-/home/dm3/dev/octree_c/tests/test_partition.c:1888:test_child_identical_codes_different_depths:PASS
-/home/dm3/dev/octree_c/tests/test_partition.c:1889:test_child_non_root_parent:PASS
-/home/dm3/dev/octree_c/tests/test_partition.c:1890:test_child_maximum_depth:PASS
-/home/dm3/dev/octree_c/tests/test_partition.c:1891:test_child_highest_morton_bits:PASS
-/home/dm3/dev/octree_c/tests/test_partition.c:1895:test_non_refinable_subrange:PASS
-/home/dm3/dev/octree_c/tests/test_partition.c:1896:test_child_subrange:PASS
-/home/dm3/dev/octree_c/tests/test_partition.c:1900:test_partition_all_children:PASS
-/home/dm3/dev/octree_c/tests/test_partition.c:1904:test_child_invalid_arguments:PASS
-/home/dm3/dev/octree_c/tests/test_partition.c:1905:test_child_invalid_depth:PASS
-/home/dm3/dev/octree_c/tests/test_partition.c:1906:test_child_invalid_pivot:PASS
-/home/dm3/dev/octree_c/tests/test_partition.c:1907:test_child_preserves_output:PASS
-/home/dm3/dev/octree_c/tests/test_partition.c:1911:test_non_refinable_randomized:PASS
-/home/dm3/dev/octree_c/tests/test_partition.c:1912:test_child_partition_randomized:PASS
-/home/dm3/dev/octree_c/tests/test_partition.c:1916:test_partition_node:PASS
+/home/dm3/dev/octree_c/tests/test_partition.c:2063:test_non_refinable_empty:PASS
+/home/dm3/dev/octree_c/tests/test_partition.c:2064:test_non_refinable_single_matching:PASS
+/home/dm3/dev/octree_c/tests/test_partition.c:2065:test_non_refinable_single_nonmatching:PASS
+/home/dm3/dev/octree_c/tests/test_partition.c:2066:test_non_refinable_all_matching:PASS
+/home/dm3/dev/octree_c/tests/test_partition.c:2067:test_non_refinable_none_matching:PASS
+/home/dm3/dev/octree_c/tests/test_partition.c:2068:test_non_refinable_mixed:PASS
+/home/dm3/dev/octree_c/tests/test_partition.c:2069:test_non_refinable_reversed:PASS
+/home/dm3/dev/octree_c/tests/test_partition.c:2070:test_non_refinable_root:PASS
+/home/dm3/dev/octree_c/tests/test_partition.c:2071:test_non_refinable_maximum_depth:PASS
+/home/dm3/dev/octree_c/tests/test_partition.c:2075:test_child_single_entity:PASS
+/home/dm3/dev/octree_c/tests/test_partition.c:2076:test_child_all_matching:PASS
+/home/dm3/dev/octree_c/tests/test_partition.c:2077:test_child_only_pivot_matches:PASS
+/home/dm3/dev/octree_c/tests/test_partition.c:2078:test_child_mixed:PASS
+/home/dm3/dev/octree_c/tests/test_partition.c:2082:test_child_compressed_location:PASS
+/home/dm3/dev/octree_c/tests/test_partition.c:2083:test_child_placement_depth_constraint:PASS
+/home/dm3/dev/octree_c/tests/test_partition.c:2084:test_child_identical_codes_different_depths:PASS
+/home/dm3/dev/octree_c/tests/test_partition.c:2085:test_child_non_root_parent:PASS
+/home/dm3/dev/octree_c/tests/test_partition.c:2086:test_child_maximum_depth:PASS
+/home/dm3/dev/octree_c/tests/test_partition.c:2087:test_child_highest_morton_bits:PASS
+/home/dm3/dev/octree_c/tests/test_partition.c:2091:test_non_refinable_subrange:PASS
+/home/dm3/dev/octree_c/tests/test_partition.c:2092:test_child_subrange:PASS
+/home/dm3/dev/octree_c/tests/test_partition.c:2096:test_partition_all_children:PASS
+/home/dm3/dev/octree_c/tests/test_partition.c:2100:test_child_invalid_arguments:PASS
+/home/dm3/dev/octree_c/tests/test_partition.c:2101:test_child_invalid_depth:PASS
+/home/dm3/dev/octree_c/tests/test_partition.c:2102:test_child_invalid_pivot:PASS
+/home/dm3/dev/octree_c/tests/test_partition.c:2103:test_child_preserves_output:PASS
+/home/dm3/dev/octree_c/tests/test_partition.c:2107:test_non_refinable_randomized:PASS
+/home/dm3/dev/octree_c/tests/test_partition.c:2108:test_child_partition_randomized:PASS
+/home/dm3/dev/octree_c/tests/test_partition.c:2112:test_partition_node:PASS
+/home/dm3/dev/octree_c/tests/test_partition.c:2116:test_multiway_all_resident:PASS
+/home/dm3/dev/octree_c/tests/test_partition.c:2117:test_multiway_all_children:PASS
+/home/dm3/dev/octree_c/tests/test_partition.c:2118:test_multiway_sparse_mixed:PASS
+/home/dm3/dev/octree_c/tests/test_partition.c:2119:test_multiway_single_compressed_child:PASS
+/home/dm3/dev/octree_c/tests/test_partition.c:2120:test_multiway_non_root:PASS
+/home/dm3/dev/octree_c/tests/test_partition.c:2121:test_multiway_max_depth:PASS
+/home/dm3/dev/octree_c/tests/test_partition.c:2122:test_multiway_invalid_arguments:PASS
+/home/dm3/dev/octree_c/tests/test_partition.c:2123:test_multiway_randomized:PASS
+/home/dm3/dev/octree_c/tests/test_partition.c:2124:test_resident_sampling:PASS
+/home/dm3/dev/octree_c/tests/test_partition.c:2125:test_resident_misleading_sample:PASS
+/home/dm3/dev/octree_c/tests/test_partition.c:2126:test_scratch_capacity:PASS
 
 -----------------------
-29 Tests 0 Failures 0 Ignored 
+40 Tests 0 Failures 0 Ignored 
 OK
 <end of output>
-Test time =   0.03 sec
+Test time =   0.07 sec
 ----------------------------------------------------------
 Test Passed.
-"test_partition" end time: Nov 27 09:35 +05
+"test_partition" end time: Nov 27 22:05 +05
 "test_partition" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-6/9 Testing: test_static_tree
-6/9 Test: test_static_tree
+6/13 Testing: test_static_tree
+6/13 Test: test_static_tree
 Command: "/home/dm3/dev/octree_c/build/tests-lto/tests/test_static_tree"
 Directory: /home/dm3/dev/octree_c/build/tests-lto/tests
-"test_static_tree" start time: Nov 27 09:35 +05
+"test_static_tree" start time: Nov 27 22:05 +05
 Output:
 ----------------------------------------------------------
 /home/dm3/dev/octree_c/tests/test_static_tree.c:2816:test_init:PASS
@@ -502,15 +513,15 @@ OK
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"test_static_tree" end time: Nov 27 09:35 +05
+"test_static_tree" end time: Nov 27 22:05 +05
 "test_static_tree" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-7/9 Testing: test_static_tree_builder
-7/9 Test: test_static_tree_builder
+7/13 Testing: test_static_tree_builder
+7/13 Test: test_static_tree_builder
 Command: "/home/dm3/dev/octree_c/build/tests-lto/tests/test_static_tree_builder"
 Directory: /home/dm3/dev/octree_c/build/tests-lto/tests
-"test_static_tree_builder" start time: Nov 27 09:35 +05
+"test_static_tree_builder" start time: Nov 27 22:05 +05
 Output:
 ----------------------------------------------------------
 /home/dm3/dev/octree_c/tests/test_static_tree_builder.c:3359:test_build_empty_automatic_bounds:PASS
@@ -559,18 +570,18 @@ Output:
 41 Tests 0 Failures 0 Ignored 
 OK
 <end of output>
-Test time =   0.05 sec
+Test time =   0.04 sec
 ----------------------------------------------------------
 Test Passed.
-"test_static_tree_builder" end time: Nov 27 09:35 +05
+"test_static_tree_builder" end time: Nov 27 22:05 +05
 "test_static_tree_builder" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-8/9 Testing: test_static_tree_query
-8/9 Test: test_static_tree_query
+8/13 Testing: test_static_tree_query
+8/13 Test: test_static_tree_query
 Command: "/home/dm3/dev/octree_c/build/tests-lto/tests/test_static_tree_query"
 Directory: /home/dm3/dev/octree_c/build/tests-lto/tests
-"test_static_tree_query" start time: Nov 27 09:35 +05
+"test_static_tree_query" start time: Nov 27 22:05 +05
 Output:
 ----------------------------------------------------------
 /home/dm3/dev/octree_c/tests/test_static_tree_query.c:3121:test_frustum_empty_tree:PASS
@@ -620,18 +631,18 @@ Output:
 42 Tests 0 Failures 0 Ignored 
 OK
 <end of output>
-Test time =   0.17 sec
+Test time =   0.16 sec
 ----------------------------------------------------------
 Test Passed.
-"test_static_tree_query" end time: Nov 27 09:35 +05
+"test_static_tree_query" end time: Nov 27 22:05 +05
 "test_static_tree_query" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-9/9 Testing: test_subtree_acceptance
-9/9 Test: test_subtree_acceptance
+9/13 Testing: test_subtree_acceptance
+9/13 Test: test_subtree_acceptance
 Command: "/home/dm3/dev/octree_c/build/tests-lto/tests/test_subtree_acceptance"
 Directory: /home/dm3/dev/octree_c/build/tests-lto/tests
-"test_subtree_acceptance" start time: Nov 27 09:35 +05
+"test_subtree_acceptance" start time: Nov 27 22:05 +05
 Output:
 ----------------------------------------------------------
 Subtree acceptance regression: passed
@@ -639,8 +650,74 @@ Subtree acceptance regression: passed
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"test_subtree_acceptance" end time: Nov 27 09:35 +05
+"test_subtree_acceptance" end time: Nov 27 22:05 +05
 "test_subtree_acceptance" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-End testing: Nov 27 09:35 +05
+10/13 Testing: test_query_pipeline
+10/13 Test: test_query_pipeline
+Command: "/home/dm3/dev/octree_c/build/tests-lto/tests/test_query_pipeline"
+Directory: /home/dm3/dev/octree_c/build/tests-lto/tests
+"test_query_pipeline" start time: Nov 27 22:05 +05
+Output:
+----------------------------------------------------------
+Resident pipeline comparisons: 7182
+Tree comparisons: 684 plus all-invisible resident case
+Production query pipeline regression: passed
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"test_query_pipeline" end time: Nov 27 22:05 +05
+"test_query_pipeline" time elapsed: 00:00:00
+----------------------------------------------------------
+
+11/13 Testing: test_static_tree_bounds
+11/13 Test: test_static_tree_bounds
+Command: "/home/dm3/dev/octree_c/build/tests-lto/tests/test_static_tree_bounds"
+Directory: /home/dm3/dev/octree_c/build/tests-lto/tests
+"test_static_tree_bounds" start time: Nov 27 22:05 +05
+Output:
+----------------------------------------------------------
+Static tree bounds tests passed
+<end of output>
+Test time =   0.46 sec
+----------------------------------------------------------
+Test Passed.
+"test_static_tree_bounds" end time: Nov 27 22:05 +05
+"test_static_tree_bounds" time elapsed: 00:00:00
+----------------------------------------------------------
+
+12/13 Testing: test_static_tree_integration
+12/13 Test: test_static_tree_integration
+Command: "/home/dm3/dev/octree_c/build/tests-lto/tests/test_static_tree_integration"
+Directory: /home/dm3/dev/octree_c/build/tests-lto/tests
+"test_static_tree_integration" start time: Nov 27 22:05 +05
+Output:
+----------------------------------------------------------
+Static tree integration regression passed (12 standard scenes, 10 edge scenes, fallback)
+<end of output>
+Test time =   2.42 sec
+----------------------------------------------------------
+Test Passed.
+"test_static_tree_integration" end time: Nov 27 22:05 +05
+"test_static_tree_integration" time elapsed: 00:00:02
+----------------------------------------------------------
+
+13/13 Testing: test_octree
+13/13 Test: test_octree
+Command: "/home/dm3/dev/octree_c/build/tests-lto/tests/test_octree"
+Directory: /home/dm3/dev/octree_c/build/tests-lto/tests
+"test_octree" start time: Nov 27 22:05 +05
+Output:
+----------------------------------------------------------
+Public API smoke regression passed
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"test_octree" end time: Nov 27 22:05 +05
+"test_octree" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Nov 27 22:05 +05

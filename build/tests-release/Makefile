@@ -621,6 +621,19 @@ test_static_tree_query/fast:
 .PHONY : test_static_tree_query/fast
 
 #=============================================================================
+# Target rules for targets named octree_test_fixtures
+
+# Build rule for target.
+octree_test_fixtures: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 octree_test_fixtures
+.PHONY : octree_test_fixtures
+
+# fast build rule for target.
+octree_test_fixtures/fast:
+	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/octree_test_fixtures.dir/build.make tests/CMakeFiles/octree_test_fixtures.dir/build
+.PHONY : octree_test_fixtures/fast
+
+#=============================================================================
 # Target rules for targets named test_subtree_acceptance
 
 # Build rule for target.
@@ -632,6 +645,82 @@ test_subtree_acceptance: cmake_check_build_system
 test_subtree_acceptance/fast:
 	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_subtree_acceptance.dir/build.make tests/CMakeFiles/test_subtree_acceptance.dir/build
 .PHONY : test_subtree_acceptance/fast
+
+#=============================================================================
+# Target rules for targets named test_query_pipeline
+
+# Build rule for target.
+test_query_pipeline: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 test_query_pipeline
+.PHONY : test_query_pipeline
+
+# fast build rule for target.
+test_query_pipeline/fast:
+	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_query_pipeline.dir/build.make tests/CMakeFiles/test_query_pipeline.dir/build
+.PHONY : test_query_pipeline/fast
+
+#=============================================================================
+# Target rules for targets named test_static_tree_bounds
+
+# Build rule for target.
+test_static_tree_bounds: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 test_static_tree_bounds
+.PHONY : test_static_tree_bounds
+
+# fast build rule for target.
+test_static_tree_bounds/fast:
+	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_static_tree_bounds.dir/build.make tests/CMakeFiles/test_static_tree_bounds.dir/build
+.PHONY : test_static_tree_bounds/fast
+
+#=============================================================================
+# Target rules for targets named test_static_tree_integration
+
+# Build rule for target.
+test_static_tree_integration: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 test_static_tree_integration
+.PHONY : test_static_tree_integration
+
+# fast build rule for target.
+test_static_tree_integration/fast:
+	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_static_tree_integration.dir/build.make tests/CMakeFiles/test_static_tree_integration.dir/build
+.PHONY : test_static_tree_integration/fast
+
+#=============================================================================
+# Target rules for targets named test_octree
+
+# Build rule for target.
+test_octree: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 test_octree
+.PHONY : test_octree
+
+# fast build rule for target.
+test_octree/fast:
+	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_octree.dir/build.make tests/CMakeFiles/test_octree.dir/build
+.PHONY : test_octree/fast
+
+src/entity_compaction.o: src/entity_compaction.c.o
+.PHONY : src/entity_compaction.o
+
+# target to build an object file
+src/entity_compaction.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/octree.dir/build.make CMakeFiles/octree.dir/src/entity_compaction.c.o
+.PHONY : src/entity_compaction.c.o
+
+src/entity_compaction.i: src/entity_compaction.c.i
+.PHONY : src/entity_compaction.i
+
+# target to preprocess a source file
+src/entity_compaction.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/octree.dir/build.make CMakeFiles/octree.dir/src/entity_compaction.c.i
+.PHONY : src/entity_compaction.c.i
+
+src/entity_compaction.s: src/entity_compaction.c.s
+.PHONY : src/entity_compaction.s
+
+# target to generate assembly for a file
+src/entity_compaction.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/octree.dir/build.make CMakeFiles/octree.dir/src/entity_compaction.c.s
+.PHONY : src/entity_compaction.c.s
 
 src/geometry.o: src/geometry.c.o
 .PHONY : src/geometry.o
@@ -656,6 +745,54 @@ src/geometry.s: src/geometry.c.s
 src/geometry.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/octree.dir/build.make CMakeFiles/octree.dir/src/geometry.c.s
 .PHONY : src/geometry.c.s
+
+src/geometry_prepared.o: src/geometry_prepared.c.o
+.PHONY : src/geometry_prepared.o
+
+# target to build an object file
+src/geometry_prepared.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/octree.dir/build.make CMakeFiles/octree.dir/src/geometry_prepared.c.o
+.PHONY : src/geometry_prepared.c.o
+
+src/geometry_prepared.i: src/geometry_prepared.c.i
+.PHONY : src/geometry_prepared.i
+
+# target to preprocess a source file
+src/geometry_prepared.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/octree.dir/build.make CMakeFiles/octree.dir/src/geometry_prepared.c.i
+.PHONY : src/geometry_prepared.c.i
+
+src/geometry_prepared.s: src/geometry_prepared.c.s
+.PHONY : src/geometry_prepared.s
+
+# target to generate assembly for a file
+src/geometry_prepared.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/octree.dir/build.make CMakeFiles/octree.dir/src/geometry_prepared.c.s
+.PHONY : src/geometry_prepared.c.s
+
+src/geometry_query_batch.o: src/geometry_query_batch.c.o
+.PHONY : src/geometry_query_batch.o
+
+# target to build an object file
+src/geometry_query_batch.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/octree.dir/build.make CMakeFiles/octree.dir/src/geometry_query_batch.c.o
+.PHONY : src/geometry_query_batch.c.o
+
+src/geometry_query_batch.i: src/geometry_query_batch.c.i
+.PHONY : src/geometry_query_batch.i
+
+# target to preprocess a source file
+src/geometry_query_batch.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/octree.dir/build.make CMakeFiles/octree.dir/src/geometry_query_batch.c.i
+.PHONY : src/geometry_query_batch.c.i
+
+src/geometry_query_batch.s: src/geometry_query_batch.c.s
+.PHONY : src/geometry_query_batch.s
+
+# target to generate assembly for a file
+src/geometry_query_batch.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/octree.dir/build.make CMakeFiles/octree.dir/src/geometry_query_batch.c.s
+.PHONY : src/geometry_query_batch.c.s
 
 src/grid.o: src/grid.c.o
 .PHONY : src/grid.o
@@ -801,6 +938,30 @@ src/static_tree.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/octree.dir/build.make CMakeFiles/octree.dir/src/static_tree.c.s
 .PHONY : src/static_tree.c.s
 
+src/static_tree_bounds.o: src/static_tree_bounds.c.o
+.PHONY : src/static_tree_bounds.o
+
+# target to build an object file
+src/static_tree_bounds.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/octree.dir/build.make CMakeFiles/octree.dir/src/static_tree_bounds.c.o
+.PHONY : src/static_tree_bounds.c.o
+
+src/static_tree_bounds.i: src/static_tree_bounds.c.i
+.PHONY : src/static_tree_bounds.i
+
+# target to preprocess a source file
+src/static_tree_bounds.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/octree.dir/build.make CMakeFiles/octree.dir/src/static_tree_bounds.c.i
+.PHONY : src/static_tree_bounds.c.i
+
+src/static_tree_bounds.s: src/static_tree_bounds.c.s
+.PHONY : src/static_tree_bounds.s
+
+# target to generate assembly for a file
+src/static_tree_bounds.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/octree.dir/build.make CMakeFiles/octree.dir/src/static_tree_bounds.c.s
+.PHONY : src/static_tree_bounds.c.s
+
 src/static_tree_builder.o: src/static_tree_builder.c.o
 .PHONY : src/static_tree_builder.o
 
@@ -849,6 +1010,30 @@ src/static_tree_query.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/octree.dir/build.make CMakeFiles/octree.dir/src/static_tree_query.c.s
 .PHONY : src/static_tree_query.c.s
 
+src/static_tree_query_entities.o: src/static_tree_query_entities.c.o
+.PHONY : src/static_tree_query_entities.o
+
+# target to build an object file
+src/static_tree_query_entities.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/octree.dir/build.make CMakeFiles/octree.dir/src/static_tree_query_entities.c.o
+.PHONY : src/static_tree_query_entities.c.o
+
+src/static_tree_query_entities.i: src/static_tree_query_entities.c.i
+.PHONY : src/static_tree_query_entities.i
+
+# target to preprocess a source file
+src/static_tree_query_entities.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/octree.dir/build.make CMakeFiles/octree.dir/src/static_tree_query_entities.c.i
+.PHONY : src/static_tree_query_entities.c.i
+
+src/static_tree_query_entities.s: src/static_tree_query_entities.c.s
+.PHONY : src/static_tree_query_entities.s
+
+# target to generate assembly for a file
+src/static_tree_query_entities.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/octree.dir/build.make CMakeFiles/octree.dir/src/static_tree_query_entities.c.s
+.PHONY : src/static_tree_query_entities.c.s
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -887,19 +1072,33 @@ help:
 	@echo "... NightlyTest"
 	@echo "... NightlyUpdate"
 	@echo "... octree"
+	@echo "... octree_test_fixtures"
 	@echo "... octree_unity"
 	@echo "... test_geometry"
 	@echo "... test_grid"
 	@echo "... test_morton"
 	@echo "... test_morton_grid"
+	@echo "... test_octree"
 	@echo "... test_partition"
+	@echo "... test_query_pipeline"
 	@echo "... test_static_tree"
+	@echo "... test_static_tree_bounds"
 	@echo "... test_static_tree_builder"
+	@echo "... test_static_tree_integration"
 	@echo "... test_static_tree_query"
 	@echo "... test_subtree_acceptance"
+	@echo "... src/entity_compaction.o"
+	@echo "... src/entity_compaction.i"
+	@echo "... src/entity_compaction.s"
 	@echo "... src/geometry.o"
 	@echo "... src/geometry.i"
 	@echo "... src/geometry.s"
+	@echo "... src/geometry_prepared.o"
+	@echo "... src/geometry_prepared.i"
+	@echo "... src/geometry_prepared.s"
+	@echo "... src/geometry_query_batch.o"
+	@echo "... src/geometry_query_batch.i"
+	@echo "... src/geometry_query_batch.s"
 	@echo "... src/grid.o"
 	@echo "... src/grid.i"
 	@echo "... src/grid.s"
@@ -918,12 +1117,18 @@ help:
 	@echo "... src/static_tree.o"
 	@echo "... src/static_tree.i"
 	@echo "... src/static_tree.s"
+	@echo "... src/static_tree_bounds.o"
+	@echo "... src/static_tree_bounds.i"
+	@echo "... src/static_tree_bounds.s"
 	@echo "... src/static_tree_builder.o"
 	@echo "... src/static_tree_builder.i"
 	@echo "... src/static_tree_builder.s"
 	@echo "... src/static_tree_query.o"
 	@echo "... src/static_tree_query.i"
 	@echo "... src/static_tree_query.s"
+	@echo "... src/static_tree_query_entities.o"
+	@echo "... src/static_tree_query_entities.i"
+	@echo "... src/static_tree_query_entities.s"
 .PHONY : help
 
 

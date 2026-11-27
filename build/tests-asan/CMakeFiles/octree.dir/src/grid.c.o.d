@@ -2,6 +2,8 @@ CMakeFiles/octree.dir/src/grid.c.o: /home/dm3/dev/octree_c/src/grid.c \
  /usr/include/stdc-predef.h /home/dm3/dev/octree_c/src/grid.h \
  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdbool.h \
  /home/dm3/dev/octree_c/src/types.h \
+ /home/dm3/dev/octree_c/include/octree/octree.h \
+ /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h \
  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h /usr/include/stdint.h \
  /usr/include/x86_64-linux-gnu/bits/libc-header-start.h \
  /usr/include/features.h /usr/include/features-time64.h \
@@ -27,5 +29,4 @@ CMakeFiles/octree.dir/src/grid.c.o: /home/dm3/dev/octree_c/src/grid.c \
  /usr/include/x86_64-linux-gnu/bits/fp-logb.h \
  /usr/include/x86_64-linux-gnu/bits/fp-fast.h \
  /usr/include/x86_64-linux-gnu/bits/mathcalls-helper-functions.h \
- /usr/include/x86_64-linux-gnu/bits/mathcalls.h \
- /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h
+ /usr/include/x86_64-linux-gnu/bits/mathcalls.h

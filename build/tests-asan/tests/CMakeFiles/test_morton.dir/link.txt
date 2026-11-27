@@ -1,1 +1,1 @@
-/usr/bin/cc -fsanitize=address,undefined -fno-omit-frame-pointer -g -fsanitize=address,undefined CMakeFiles/test_morton.dir/test_morton.c.o -o test_morton  ../liboctree.a liboctree_unity.a -lm 
+/usr/bin/cc -fsanitize=address,undefined -fno-omit-frame-pointer -g -fsanitize=address,undefined CMakeFiles/test_morton.dir/test_morton.c.o -o test_morton  liboctree_unity.a ../liboctree.a -lm 

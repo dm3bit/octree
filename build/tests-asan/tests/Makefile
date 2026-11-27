@@ -253,6 +253,20 @@ test_static_tree_query/fast:
 .PHONY : test_static_tree_query/fast
 
 # Convenience name for target.
+tests/CMakeFiles/octree_test_fixtures.dir/rule:
+	cd /home/dm3/dev/octree_c/build/tests-asan && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 tests/CMakeFiles/octree_test_fixtures.dir/rule
+.PHONY : tests/CMakeFiles/octree_test_fixtures.dir/rule
+
+# Convenience name for target.
+octree_test_fixtures: tests/CMakeFiles/octree_test_fixtures.dir/rule
+.PHONY : octree_test_fixtures
+
+# fast build rule for target.
+octree_test_fixtures/fast:
+	cd /home/dm3/dev/octree_c/build/tests-asan && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/octree_test_fixtures.dir/build.make tests/CMakeFiles/octree_test_fixtures.dir/build
+.PHONY : octree_test_fixtures/fast
+
+# Convenience name for target.
 tests/CMakeFiles/test_subtree_acceptance.dir/rule:
 	cd /home/dm3/dev/octree_c/build/tests-asan && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 tests/CMakeFiles/test_subtree_acceptance.dir/rule
 .PHONY : tests/CMakeFiles/test_subtree_acceptance.dir/rule
@@ -266,29 +280,85 @@ test_subtree_acceptance/fast:
 	cd /home/dm3/dev/octree_c/build/tests-asan && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_subtree_acceptance.dir/build.make tests/CMakeFiles/test_subtree_acceptance.dir/build
 .PHONY : test_subtree_acceptance/fast
 
-__/benchmarks/experimental/static_tree_query_baseline.o: __/benchmarks/experimental/static_tree_query_baseline.c.o
-.PHONY : __/benchmarks/experimental/static_tree_query_baseline.o
+# Convenience name for target.
+tests/CMakeFiles/test_query_pipeline.dir/rule:
+	cd /home/dm3/dev/octree_c/build/tests-asan && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 tests/CMakeFiles/test_query_pipeline.dir/rule
+.PHONY : tests/CMakeFiles/test_query_pipeline.dir/rule
+
+# Convenience name for target.
+test_query_pipeline: tests/CMakeFiles/test_query_pipeline.dir/rule
+.PHONY : test_query_pipeline
+
+# fast build rule for target.
+test_query_pipeline/fast:
+	cd /home/dm3/dev/octree_c/build/tests-asan && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_query_pipeline.dir/build.make tests/CMakeFiles/test_query_pipeline.dir/build
+.PHONY : test_query_pipeline/fast
+
+# Convenience name for target.
+tests/CMakeFiles/test_static_tree_bounds.dir/rule:
+	cd /home/dm3/dev/octree_c/build/tests-asan && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 tests/CMakeFiles/test_static_tree_bounds.dir/rule
+.PHONY : tests/CMakeFiles/test_static_tree_bounds.dir/rule
+
+# Convenience name for target.
+test_static_tree_bounds: tests/CMakeFiles/test_static_tree_bounds.dir/rule
+.PHONY : test_static_tree_bounds
+
+# fast build rule for target.
+test_static_tree_bounds/fast:
+	cd /home/dm3/dev/octree_c/build/tests-asan && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_static_tree_bounds.dir/build.make tests/CMakeFiles/test_static_tree_bounds.dir/build
+.PHONY : test_static_tree_bounds/fast
+
+# Convenience name for target.
+tests/CMakeFiles/test_static_tree_integration.dir/rule:
+	cd /home/dm3/dev/octree_c/build/tests-asan && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 tests/CMakeFiles/test_static_tree_integration.dir/rule
+.PHONY : tests/CMakeFiles/test_static_tree_integration.dir/rule
+
+# Convenience name for target.
+test_static_tree_integration: tests/CMakeFiles/test_static_tree_integration.dir/rule
+.PHONY : test_static_tree_integration
+
+# fast build rule for target.
+test_static_tree_integration/fast:
+	cd /home/dm3/dev/octree_c/build/tests-asan && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_static_tree_integration.dir/build.make tests/CMakeFiles/test_static_tree_integration.dir/build
+.PHONY : test_static_tree_integration/fast
+
+# Convenience name for target.
+tests/CMakeFiles/test_octree.dir/rule:
+	cd /home/dm3/dev/octree_c/build/tests-asan && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 tests/CMakeFiles/test_octree.dir/rule
+.PHONY : tests/CMakeFiles/test_octree.dir/rule
+
+# Convenience name for target.
+test_octree: tests/CMakeFiles/test_octree.dir/rule
+.PHONY : test_octree
+
+# fast build rule for target.
+test_octree/fast:
+	cd /home/dm3/dev/octree_c/build/tests-asan && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_octree.dir/build.make tests/CMakeFiles/test_octree.dir/build
+.PHONY : test_octree/fast
+
+__/benchmarks/benchmark_common.o: __/benchmarks/benchmark_common.c.o
+.PHONY : __/benchmarks/benchmark_common.o
 
 # target to build an object file
-__/benchmarks/experimental/static_tree_query_baseline.c.o:
-	cd /home/dm3/dev/octree_c/build/tests-asan && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_subtree_acceptance.dir/build.make tests/CMakeFiles/test_subtree_acceptance.dir/__/benchmarks/experimental/static_tree_query_baseline.c.o
-.PHONY : __/benchmarks/experimental/static_tree_query_baseline.c.o
+__/benchmarks/benchmark_common.c.o:
+	cd /home/dm3/dev/octree_c/build/tests-asan && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/octree_test_fixtures.dir/build.make tests/CMakeFiles/octree_test_fixtures.dir/__/benchmarks/benchmark_common.c.o
+.PHONY : __/benchmarks/benchmark_common.c.o
 
-__/benchmarks/experimental/static_tree_query_baseline.i: __/benchmarks/experimental/static_tree_query_baseline.c.i
-.PHONY : __/benchmarks/experimental/static_tree_query_baseline.i
+__/benchmarks/benchmark_common.i: __/benchmarks/benchmark_common.c.i
+.PHONY : __/benchmarks/benchmark_common.i
 
 # target to preprocess a source file
-__/benchmarks/experimental/static_tree_query_baseline.c.i:
-	cd /home/dm3/dev/octree_c/build/tests-asan && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_subtree_acceptance.dir/build.make tests/CMakeFiles/test_subtree_acceptance.dir/__/benchmarks/experimental/static_tree_query_baseline.c.i
-.PHONY : __/benchmarks/experimental/static_tree_query_baseline.c.i
+__/benchmarks/benchmark_common.c.i:
+	cd /home/dm3/dev/octree_c/build/tests-asan && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/octree_test_fixtures.dir/build.make tests/CMakeFiles/octree_test_fixtures.dir/__/benchmarks/benchmark_common.c.i
+.PHONY : __/benchmarks/benchmark_common.c.i
 
-__/benchmarks/experimental/static_tree_query_baseline.s: __/benchmarks/experimental/static_tree_query_baseline.c.s
-.PHONY : __/benchmarks/experimental/static_tree_query_baseline.s
+__/benchmarks/benchmark_common.s: __/benchmarks/benchmark_common.c.s
+.PHONY : __/benchmarks/benchmark_common.s
 
 # target to generate assembly for a file
-__/benchmarks/experimental/static_tree_query_baseline.c.s:
-	cd /home/dm3/dev/octree_c/build/tests-asan && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_subtree_acceptance.dir/build.make tests/CMakeFiles/test_subtree_acceptance.dir/__/benchmarks/experimental/static_tree_query_baseline.c.s
-.PHONY : __/benchmarks/experimental/static_tree_query_baseline.c.s
+__/benchmarks/benchmark_common.c.s:
+	cd /home/dm3/dev/octree_c/build/tests-asan && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/octree_test_fixtures.dir/build.make tests/CMakeFiles/octree_test_fixtures.dir/__/benchmarks/benchmark_common.c.s
+.PHONY : __/benchmarks/benchmark_common.c.s
 
 __/vendors/unity/src/unity.o: __/vendors/unity/src/unity.c.o
 .PHONY : __/vendors/unity/src/unity.o
@@ -410,6 +480,30 @@ test_morton_grid.c.s:
 	cd /home/dm3/dev/octree_c/build/tests-asan && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_morton_grid.dir/build.make tests/CMakeFiles/test_morton_grid.dir/test_morton_grid.c.s
 .PHONY : test_morton_grid.c.s
 
+test_octree.o: test_octree.c.o
+.PHONY : test_octree.o
+
+# target to build an object file
+test_octree.c.o:
+	cd /home/dm3/dev/octree_c/build/tests-asan && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_octree.dir/build.make tests/CMakeFiles/test_octree.dir/test_octree.c.o
+.PHONY : test_octree.c.o
+
+test_octree.i: test_octree.c.i
+.PHONY : test_octree.i
+
+# target to preprocess a source file
+test_octree.c.i:
+	cd /home/dm3/dev/octree_c/build/tests-asan && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_octree.dir/build.make tests/CMakeFiles/test_octree.dir/test_octree.c.i
+.PHONY : test_octree.c.i
+
+test_octree.s: test_octree.c.s
+.PHONY : test_octree.s
+
+# target to generate assembly for a file
+test_octree.c.s:
+	cd /home/dm3/dev/octree_c/build/tests-asan && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_octree.dir/build.make tests/CMakeFiles/test_octree.dir/test_octree.c.s
+.PHONY : test_octree.c.s
+
 test_partition.o: test_partition.c.o
 .PHONY : test_partition.o
 
@@ -433,6 +527,30 @@ test_partition.s: test_partition.c.s
 test_partition.c.s:
 	cd /home/dm3/dev/octree_c/build/tests-asan && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_partition.dir/build.make tests/CMakeFiles/test_partition.dir/test_partition.c.s
 .PHONY : test_partition.c.s
+
+test_query_pipeline.o: test_query_pipeline.c.o
+.PHONY : test_query_pipeline.o
+
+# target to build an object file
+test_query_pipeline.c.o:
+	cd /home/dm3/dev/octree_c/build/tests-asan && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_query_pipeline.dir/build.make tests/CMakeFiles/test_query_pipeline.dir/test_query_pipeline.c.o
+.PHONY : test_query_pipeline.c.o
+
+test_query_pipeline.i: test_query_pipeline.c.i
+.PHONY : test_query_pipeline.i
+
+# target to preprocess a source file
+test_query_pipeline.c.i:
+	cd /home/dm3/dev/octree_c/build/tests-asan && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_query_pipeline.dir/build.make tests/CMakeFiles/test_query_pipeline.dir/test_query_pipeline.c.i
+.PHONY : test_query_pipeline.c.i
+
+test_query_pipeline.s: test_query_pipeline.c.s
+.PHONY : test_query_pipeline.s
+
+# target to generate assembly for a file
+test_query_pipeline.c.s:
+	cd /home/dm3/dev/octree_c/build/tests-asan && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_query_pipeline.dir/build.make tests/CMakeFiles/test_query_pipeline.dir/test_query_pipeline.c.s
+.PHONY : test_query_pipeline.c.s
 
 test_static_tree.o: test_static_tree.c.o
 .PHONY : test_static_tree.o
@@ -458,6 +576,30 @@ test_static_tree.c.s:
 	cd /home/dm3/dev/octree_c/build/tests-asan && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_static_tree.dir/build.make tests/CMakeFiles/test_static_tree.dir/test_static_tree.c.s
 .PHONY : test_static_tree.c.s
 
+test_static_tree_bounds.o: test_static_tree_bounds.c.o
+.PHONY : test_static_tree_bounds.o
+
+# target to build an object file
+test_static_tree_bounds.c.o:
+	cd /home/dm3/dev/octree_c/build/tests-asan && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_static_tree_bounds.dir/build.make tests/CMakeFiles/test_static_tree_bounds.dir/test_static_tree_bounds.c.o
+.PHONY : test_static_tree_bounds.c.o
+
+test_static_tree_bounds.i: test_static_tree_bounds.c.i
+.PHONY : test_static_tree_bounds.i
+
+# target to preprocess a source file
+test_static_tree_bounds.c.i:
+	cd /home/dm3/dev/octree_c/build/tests-asan && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_static_tree_bounds.dir/build.make tests/CMakeFiles/test_static_tree_bounds.dir/test_static_tree_bounds.c.i
+.PHONY : test_static_tree_bounds.c.i
+
+test_static_tree_bounds.s: test_static_tree_bounds.c.s
+.PHONY : test_static_tree_bounds.s
+
+# target to generate assembly for a file
+test_static_tree_bounds.c.s:
+	cd /home/dm3/dev/octree_c/build/tests-asan && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_static_tree_bounds.dir/build.make tests/CMakeFiles/test_static_tree_bounds.dir/test_static_tree_bounds.c.s
+.PHONY : test_static_tree_bounds.c.s
+
 test_static_tree_builder.o: test_static_tree_builder.c.o
 .PHONY : test_static_tree_builder.o
 
@@ -481,6 +623,30 @@ test_static_tree_builder.s: test_static_tree_builder.c.s
 test_static_tree_builder.c.s:
 	cd /home/dm3/dev/octree_c/build/tests-asan && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_static_tree_builder.dir/build.make tests/CMakeFiles/test_static_tree_builder.dir/test_static_tree_builder.c.s
 .PHONY : test_static_tree_builder.c.s
+
+test_static_tree_integration.o: test_static_tree_integration.c.o
+.PHONY : test_static_tree_integration.o
+
+# target to build an object file
+test_static_tree_integration.c.o:
+	cd /home/dm3/dev/octree_c/build/tests-asan && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_static_tree_integration.dir/build.make tests/CMakeFiles/test_static_tree_integration.dir/test_static_tree_integration.c.o
+.PHONY : test_static_tree_integration.c.o
+
+test_static_tree_integration.i: test_static_tree_integration.c.i
+.PHONY : test_static_tree_integration.i
+
+# target to preprocess a source file
+test_static_tree_integration.c.i:
+	cd /home/dm3/dev/octree_c/build/tests-asan && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_static_tree_integration.dir/build.make tests/CMakeFiles/test_static_tree_integration.dir/test_static_tree_integration.c.i
+.PHONY : test_static_tree_integration.c.i
+
+test_static_tree_integration.s: test_static_tree_integration.c.s
+.PHONY : test_static_tree_integration.s
+
+# target to generate assembly for a file
+test_static_tree_integration.c.s:
+	cd /home/dm3/dev/octree_c/build/tests-asan && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_static_tree_integration.dir/build.make tests/CMakeFiles/test_static_tree_integration.dir/test_static_tree_integration.c.s
+.PHONY : test_static_tree_integration.c.s
 
 test_static_tree_query.o: test_static_tree_query.c.o
 .PHONY : test_static_tree_query.o
@@ -539,19 +705,24 @@ help:
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
 	@echo "... test"
+	@echo "... octree_test_fixtures"
 	@echo "... octree_unity"
 	@echo "... test_geometry"
 	@echo "... test_grid"
 	@echo "... test_morton"
 	@echo "... test_morton_grid"
+	@echo "... test_octree"
 	@echo "... test_partition"
+	@echo "... test_query_pipeline"
 	@echo "... test_static_tree"
+	@echo "... test_static_tree_bounds"
 	@echo "... test_static_tree_builder"
+	@echo "... test_static_tree_integration"
 	@echo "... test_static_tree_query"
 	@echo "... test_subtree_acceptance"
-	@echo "... __/benchmarks/experimental/static_tree_query_baseline.o"
-	@echo "... __/benchmarks/experimental/static_tree_query_baseline.i"
-	@echo "... __/benchmarks/experimental/static_tree_query_baseline.s"
+	@echo "... __/benchmarks/benchmark_common.o"
+	@echo "... __/benchmarks/benchmark_common.i"
+	@echo "... __/benchmarks/benchmark_common.s"
 	@echo "... __/vendors/unity/src/unity.o"
 	@echo "... __/vendors/unity/src/unity.i"
 	@echo "... __/vendors/unity/src/unity.s"
@@ -567,15 +738,27 @@ help:
 	@echo "... test_morton_grid.o"
 	@echo "... test_morton_grid.i"
 	@echo "... test_morton_grid.s"
+	@echo "... test_octree.o"
+	@echo "... test_octree.i"
+	@echo "... test_octree.s"
 	@echo "... test_partition.o"
 	@echo "... test_partition.i"
 	@echo "... test_partition.s"
+	@echo "... test_query_pipeline.o"
+	@echo "... test_query_pipeline.i"
+	@echo "... test_query_pipeline.s"
 	@echo "... test_static_tree.o"
 	@echo "... test_static_tree.i"
 	@echo "... test_static_tree.s"
+	@echo "... test_static_tree_bounds.o"
+	@echo "... test_static_tree_bounds.i"
+	@echo "... test_static_tree_bounds.s"
 	@echo "... test_static_tree_builder.o"
 	@echo "... test_static_tree_builder.i"
 	@echo "... test_static_tree_builder.s"
+	@echo "... test_static_tree_integration.o"
+	@echo "... test_static_tree_integration.i"
+	@echo "... test_static_tree_integration.s"
 	@echo "... test_static_tree_query.o"
 	@echo "... test_static_tree_query.i"
 	@echo "... test_static_tree_query.s"

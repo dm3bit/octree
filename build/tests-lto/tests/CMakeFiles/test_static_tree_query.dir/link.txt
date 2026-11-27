@@ -1,1 +1,1 @@
-/usr/bin/cc -O3 -DNDEBUG -flto=auto -fno-fat-lto-objects CMakeFiles/test_static_tree_query.dir/test_static_tree_query.c.o -o test_static_tree_query  ../liboctree.a liboctree_unity.a -lm 
+/usr/bin/cc -O3 -DNDEBUG -flto=auto -fno-fat-lto-objects CMakeFiles/test_static_tree_query.dir/test_static_tree_query.c.o -o test_static_tree_query  liboctree_unity.a ../liboctree.a -lm 

@@ -5,6 +5,7 @@ tests/CMakeFiles/test_subtree_acceptance.dir/test_subtree_acceptance.c.o: \
  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdbool.h \
  /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h \
  /home/dm3/dev/octree_c/src/geometry.h /home/dm3/dev/octree_c/src/types.h \
+ /home/dm3/dev/octree_c/include/octree/octree.h \
  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h /usr/include/stdint.h \
  /usr/include/x86_64-linux-gnu/bits/libc-header-start.h \
  /usr/include/features.h /usr/include/features-time64.h \
@@ -23,7 +24,6 @@ tests/CMakeFiles/test_subtree_acceptance.dir/test_subtree_acceptance.c.o: \
  /usr/include/x86_64-linux-gnu/bits/stdint-least.h \
  /home/dm3/dev/octree_c/src/static_tree.h \
  /home/dm3/dev/octree_c/src/morton.h /home/dm3/dev/octree_c/src/grid.h \
- /home/dm3/dev/octree_c/benchmarks/experimental/static_tree_query_baseline.h \
  /usr/include/stdio.h /usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h \
  /usr/include/x86_64-linux-gnu/bits/types/__fpos_t.h \
  /usr/include/x86_64-linux-gnu/bits/types/__mbstate_t.h \

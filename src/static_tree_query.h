@@ -49,7 +49,6 @@ bool ot_static_tree_frustum_cull(
     ot_scalar_t tolerance,
     ot_entity_id_t* visible_ids,
     size_t capacity,
-    size_t* visible_count
-);
+    size_t* visible_count);
 
 #endif /* OT_STATIC_TREE_QUERY_H */

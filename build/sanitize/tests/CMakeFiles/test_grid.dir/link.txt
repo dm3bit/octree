@@ -1,1 +1,0 @@
-/usr/bin/cc -fsanitize=address,undefined -fno-omit-frame-pointer -fno-sanitize-recover=all -g CMakeFiles/test_grid.dir/test_grid.c.o -o test_grid  ../liboctree.a liboctree_unity.a -lm 

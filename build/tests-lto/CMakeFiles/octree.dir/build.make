@@ -83,10 +83,24 @@ CMakeFiles/octree.dir/src/octree.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/octree.dir/src/octree.c.s"
 	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/dm3/dev/octree_c/src/octree.c -o CMakeFiles/octree.dir/src/octree.c.s
 
+CMakeFiles/octree.dir/src/entity_compaction.c.o: CMakeFiles/octree.dir/flags.make
+CMakeFiles/octree.dir/src/entity_compaction.c.o: /home/dm3/dev/octree_c/src/entity_compaction.c
+CMakeFiles/octree.dir/src/entity_compaction.c.o: CMakeFiles/octree.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/dm3/dev/octree_c/build/tests-lto/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building C object CMakeFiles/octree.dir/src/entity_compaction.c.o"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/octree.dir/src/entity_compaction.c.o -MF CMakeFiles/octree.dir/src/entity_compaction.c.o.d -o CMakeFiles/octree.dir/src/entity_compaction.c.o -c /home/dm3/dev/octree_c/src/entity_compaction.c
+
+CMakeFiles/octree.dir/src/entity_compaction.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/octree.dir/src/entity_compaction.c.i"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /home/dm3/dev/octree_c/src/entity_compaction.c > CMakeFiles/octree.dir/src/entity_compaction.c.i
+
+CMakeFiles/octree.dir/src/entity_compaction.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/octree.dir/src/entity_compaction.c.s"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/dm3/dev/octree_c/src/entity_compaction.c -o CMakeFiles/octree.dir/src/entity_compaction.c.s
+
 CMakeFiles/octree.dir/src/geometry.c.o: CMakeFiles/octree.dir/flags.make
 CMakeFiles/octree.dir/src/geometry.c.o: /home/dm3/dev/octree_c/src/geometry.c
 CMakeFiles/octree.dir/src/geometry.c.o: CMakeFiles/octree.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/dm3/dev/octree_c/build/tests-lto/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building C object CMakeFiles/octree.dir/src/geometry.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/dm3/dev/octree_c/build/tests-lto/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building C object CMakeFiles/octree.dir/src/geometry.c.o"
 	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/octree.dir/src/geometry.c.o -MF CMakeFiles/octree.dir/src/geometry.c.o.d -o CMakeFiles/octree.dir/src/geometry.c.o -c /home/dm3/dev/octree_c/src/geometry.c
 
 CMakeFiles/octree.dir/src/geometry.c.i: cmake_force
@@ -97,10 +111,38 @@ CMakeFiles/octree.dir/src/geometry.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/octree.dir/src/geometry.c.s"
 	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/dm3/dev/octree_c/src/geometry.c -o CMakeFiles/octree.dir/src/geometry.c.s
 
+CMakeFiles/octree.dir/src/geometry_prepared.c.o: CMakeFiles/octree.dir/flags.make
+CMakeFiles/octree.dir/src/geometry_prepared.c.o: /home/dm3/dev/octree_c/src/geometry_prepared.c
+CMakeFiles/octree.dir/src/geometry_prepared.c.o: CMakeFiles/octree.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/dm3/dev/octree_c/build/tests-lto/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building C object CMakeFiles/octree.dir/src/geometry_prepared.c.o"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/octree.dir/src/geometry_prepared.c.o -MF CMakeFiles/octree.dir/src/geometry_prepared.c.o.d -o CMakeFiles/octree.dir/src/geometry_prepared.c.o -c /home/dm3/dev/octree_c/src/geometry_prepared.c
+
+CMakeFiles/octree.dir/src/geometry_prepared.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/octree.dir/src/geometry_prepared.c.i"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /home/dm3/dev/octree_c/src/geometry_prepared.c > CMakeFiles/octree.dir/src/geometry_prepared.c.i
+
+CMakeFiles/octree.dir/src/geometry_prepared.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/octree.dir/src/geometry_prepared.c.s"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/dm3/dev/octree_c/src/geometry_prepared.c -o CMakeFiles/octree.dir/src/geometry_prepared.c.s
+
+CMakeFiles/octree.dir/src/geometry_query_batch.c.o: CMakeFiles/octree.dir/flags.make
+CMakeFiles/octree.dir/src/geometry_query_batch.c.o: /home/dm3/dev/octree_c/src/geometry_query_batch.c
+CMakeFiles/octree.dir/src/geometry_query_batch.c.o: CMakeFiles/octree.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/dm3/dev/octree_c/build/tests-lto/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building C object CMakeFiles/octree.dir/src/geometry_query_batch.c.o"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/octree.dir/src/geometry_query_batch.c.o -MF CMakeFiles/octree.dir/src/geometry_query_batch.c.o.d -o CMakeFiles/octree.dir/src/geometry_query_batch.c.o -c /home/dm3/dev/octree_c/src/geometry_query_batch.c
+
+CMakeFiles/octree.dir/src/geometry_query_batch.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/octree.dir/src/geometry_query_batch.c.i"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /home/dm3/dev/octree_c/src/geometry_query_batch.c > CMakeFiles/octree.dir/src/geometry_query_batch.c.i
+
+CMakeFiles/octree.dir/src/geometry_query_batch.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/octree.dir/src/geometry_query_batch.c.s"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/dm3/dev/octree_c/src/geometry_query_batch.c -o CMakeFiles/octree.dir/src/geometry_query_batch.c.s
+
 CMakeFiles/octree.dir/src/grid.c.o: CMakeFiles/octree.dir/flags.make
 CMakeFiles/octree.dir/src/grid.c.o: /home/dm3/dev/octree_c/src/grid.c
 CMakeFiles/octree.dir/src/grid.c.o: CMakeFiles/octree.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/dm3/dev/octree_c/build/tests-lto/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building C object CMakeFiles/octree.dir/src/grid.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/dm3/dev/octree_c/build/tests-lto/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building C object CMakeFiles/octree.dir/src/grid.c.o"
 	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/octree.dir/src/grid.c.o -MF CMakeFiles/octree.dir/src/grid.c.o.d -o CMakeFiles/octree.dir/src/grid.c.o -c /home/dm3/dev/octree_c/src/grid.c
 
 CMakeFiles/octree.dir/src/grid.c.i: cmake_force
@@ -114,7 +156,7 @@ CMakeFiles/octree.dir/src/grid.c.s: cmake_force
 CMakeFiles/octree.dir/src/morton.c.o: CMakeFiles/octree.dir/flags.make
 CMakeFiles/octree.dir/src/morton.c.o: /home/dm3/dev/octree_c/src/morton.c
 CMakeFiles/octree.dir/src/morton.c.o: CMakeFiles/octree.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/dm3/dev/octree_c/build/tests-lto/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building C object CMakeFiles/octree.dir/src/morton.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/dm3/dev/octree_c/build/tests-lto/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building C object CMakeFiles/octree.dir/src/morton.c.o"
 	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/octree.dir/src/morton.c.o -MF CMakeFiles/octree.dir/src/morton.c.o.d -o CMakeFiles/octree.dir/src/morton.c.o -c /home/dm3/dev/octree_c/src/morton.c
 
 CMakeFiles/octree.dir/src/morton.c.i: cmake_force
@@ -128,7 +170,7 @@ CMakeFiles/octree.dir/src/morton.c.s: cmake_force
 CMakeFiles/octree.dir/src/morton_grid.c.o: CMakeFiles/octree.dir/flags.make
 CMakeFiles/octree.dir/src/morton_grid.c.o: /home/dm3/dev/octree_c/src/morton_grid.c
 CMakeFiles/octree.dir/src/morton_grid.c.o: CMakeFiles/octree.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/dm3/dev/octree_c/build/tests-lto/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building C object CMakeFiles/octree.dir/src/morton_grid.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/dm3/dev/octree_c/build/tests-lto/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building C object CMakeFiles/octree.dir/src/morton_grid.c.o"
 	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/octree.dir/src/morton_grid.c.o -MF CMakeFiles/octree.dir/src/morton_grid.c.o.d -o CMakeFiles/octree.dir/src/morton_grid.c.o -c /home/dm3/dev/octree_c/src/morton_grid.c
 
 CMakeFiles/octree.dir/src/morton_grid.c.i: cmake_force
@@ -142,7 +184,7 @@ CMakeFiles/octree.dir/src/morton_grid.c.s: cmake_force
 CMakeFiles/octree.dir/src/partition.c.o: CMakeFiles/octree.dir/flags.make
 CMakeFiles/octree.dir/src/partition.c.o: /home/dm3/dev/octree_c/src/partition.c
 CMakeFiles/octree.dir/src/partition.c.o: CMakeFiles/octree.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/dm3/dev/octree_c/build/tests-lto/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building C object CMakeFiles/octree.dir/src/partition.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/dm3/dev/octree_c/build/tests-lto/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building C object CMakeFiles/octree.dir/src/partition.c.o"
 	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/octree.dir/src/partition.c.o -MF CMakeFiles/octree.dir/src/partition.c.o.d -o CMakeFiles/octree.dir/src/partition.c.o -c /home/dm3/dev/octree_c/src/partition.c
 
 CMakeFiles/octree.dir/src/partition.c.i: cmake_force
@@ -156,7 +198,7 @@ CMakeFiles/octree.dir/src/partition.c.s: cmake_force
 CMakeFiles/octree.dir/src/static_tree.c.o: CMakeFiles/octree.dir/flags.make
 CMakeFiles/octree.dir/src/static_tree.c.o: /home/dm3/dev/octree_c/src/static_tree.c
 CMakeFiles/octree.dir/src/static_tree.c.o: CMakeFiles/octree.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/dm3/dev/octree_c/build/tests-lto/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building C object CMakeFiles/octree.dir/src/static_tree.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/dm3/dev/octree_c/build/tests-lto/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building C object CMakeFiles/octree.dir/src/static_tree.c.o"
 	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/octree.dir/src/static_tree.c.o -MF CMakeFiles/octree.dir/src/static_tree.c.o.d -o CMakeFiles/octree.dir/src/static_tree.c.o -c /home/dm3/dev/octree_c/src/static_tree.c
 
 CMakeFiles/octree.dir/src/static_tree.c.i: cmake_force
@@ -170,7 +212,7 @@ CMakeFiles/octree.dir/src/static_tree.c.s: cmake_force
 CMakeFiles/octree.dir/src/static_tree_builder.c.o: CMakeFiles/octree.dir/flags.make
 CMakeFiles/octree.dir/src/static_tree_builder.c.o: /home/dm3/dev/octree_c/src/static_tree_builder.c
 CMakeFiles/octree.dir/src/static_tree_builder.c.o: CMakeFiles/octree.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/dm3/dev/octree_c/build/tests-lto/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building C object CMakeFiles/octree.dir/src/static_tree_builder.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/dm3/dev/octree_c/build/tests-lto/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building C object CMakeFiles/octree.dir/src/static_tree_builder.c.o"
 	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/octree.dir/src/static_tree_builder.c.o -MF CMakeFiles/octree.dir/src/static_tree_builder.c.o.d -o CMakeFiles/octree.dir/src/static_tree_builder.c.o -c /home/dm3/dev/octree_c/src/static_tree_builder.c
 
 CMakeFiles/octree.dir/src/static_tree_builder.c.i: cmake_force
@@ -181,10 +223,24 @@ CMakeFiles/octree.dir/src/static_tree_builder.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/octree.dir/src/static_tree_builder.c.s"
 	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/dm3/dev/octree_c/src/static_tree_builder.c -o CMakeFiles/octree.dir/src/static_tree_builder.c.s
 
+CMakeFiles/octree.dir/src/static_tree_bounds.c.o: CMakeFiles/octree.dir/flags.make
+CMakeFiles/octree.dir/src/static_tree_bounds.c.o: /home/dm3/dev/octree_c/src/static_tree_bounds.c
+CMakeFiles/octree.dir/src/static_tree_bounds.c.o: CMakeFiles/octree.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/dm3/dev/octree_c/build/tests-lto/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building C object CMakeFiles/octree.dir/src/static_tree_bounds.c.o"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/octree.dir/src/static_tree_bounds.c.o -MF CMakeFiles/octree.dir/src/static_tree_bounds.c.o.d -o CMakeFiles/octree.dir/src/static_tree_bounds.c.o -c /home/dm3/dev/octree_c/src/static_tree_bounds.c
+
+CMakeFiles/octree.dir/src/static_tree_bounds.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/octree.dir/src/static_tree_bounds.c.i"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /home/dm3/dev/octree_c/src/static_tree_bounds.c > CMakeFiles/octree.dir/src/static_tree_bounds.c.i
+
+CMakeFiles/octree.dir/src/static_tree_bounds.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/octree.dir/src/static_tree_bounds.c.s"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/dm3/dev/octree_c/src/static_tree_bounds.c -o CMakeFiles/octree.dir/src/static_tree_bounds.c.s
+
 CMakeFiles/octree.dir/src/static_tree_query.c.o: CMakeFiles/octree.dir/flags.make
 CMakeFiles/octree.dir/src/static_tree_query.c.o: /home/dm3/dev/octree_c/src/static_tree_query.c
 CMakeFiles/octree.dir/src/static_tree_query.c.o: CMakeFiles/octree.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/dm3/dev/octree_c/build/tests-lto/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building C object CMakeFiles/octree.dir/src/static_tree_query.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/dm3/dev/octree_c/build/tests-lto/CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Building C object CMakeFiles/octree.dir/src/static_tree_query.c.o"
 	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/octree.dir/src/static_tree_query.c.o -MF CMakeFiles/octree.dir/src/static_tree_query.c.o.d -o CMakeFiles/octree.dir/src/static_tree_query.c.o -c /home/dm3/dev/octree_c/src/static_tree_query.c
 
 CMakeFiles/octree.dir/src/static_tree_query.c.i: cmake_force
@@ -195,33 +251,57 @@ CMakeFiles/octree.dir/src/static_tree_query.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/octree.dir/src/static_tree_query.c.s"
 	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/dm3/dev/octree_c/src/static_tree_query.c -o CMakeFiles/octree.dir/src/static_tree_query.c.s
 
+CMakeFiles/octree.dir/src/static_tree_query_entities.c.o: CMakeFiles/octree.dir/flags.make
+CMakeFiles/octree.dir/src/static_tree_query_entities.c.o: /home/dm3/dev/octree_c/src/static_tree_query_entities.c
+CMakeFiles/octree.dir/src/static_tree_query_entities.c.o: CMakeFiles/octree.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/dm3/dev/octree_c/build/tests-lto/CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Building C object CMakeFiles/octree.dir/src/static_tree_query_entities.c.o"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/octree.dir/src/static_tree_query_entities.c.o -MF CMakeFiles/octree.dir/src/static_tree_query_entities.c.o.d -o CMakeFiles/octree.dir/src/static_tree_query_entities.c.o -c /home/dm3/dev/octree_c/src/static_tree_query_entities.c
+
+CMakeFiles/octree.dir/src/static_tree_query_entities.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/octree.dir/src/static_tree_query_entities.c.i"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /home/dm3/dev/octree_c/src/static_tree_query_entities.c > CMakeFiles/octree.dir/src/static_tree_query_entities.c.i
+
+CMakeFiles/octree.dir/src/static_tree_query_entities.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/octree.dir/src/static_tree_query_entities.c.s"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/dm3/dev/octree_c/src/static_tree_query_entities.c -o CMakeFiles/octree.dir/src/static_tree_query_entities.c.s
+
 # Object files for target octree
 octree_OBJECTS = \
 "CMakeFiles/octree.dir/src/octree.c.o" \
+"CMakeFiles/octree.dir/src/entity_compaction.c.o" \
 "CMakeFiles/octree.dir/src/geometry.c.o" \
+"CMakeFiles/octree.dir/src/geometry_prepared.c.o" \
+"CMakeFiles/octree.dir/src/geometry_query_batch.c.o" \
 "CMakeFiles/octree.dir/src/grid.c.o" \
 "CMakeFiles/octree.dir/src/morton.c.o" \
 "CMakeFiles/octree.dir/src/morton_grid.c.o" \
 "CMakeFiles/octree.dir/src/partition.c.o" \
 "CMakeFiles/octree.dir/src/static_tree.c.o" \
 "CMakeFiles/octree.dir/src/static_tree_builder.c.o" \
-"CMakeFiles/octree.dir/src/static_tree_query.c.o"
+"CMakeFiles/octree.dir/src/static_tree_bounds.c.o" \
+"CMakeFiles/octree.dir/src/static_tree_query.c.o" \
+"CMakeFiles/octree.dir/src/static_tree_query_entities.c.o"
 
 # External object files for target octree
 octree_EXTERNAL_OBJECTS =
 
 liboctree.a: CMakeFiles/octree.dir/src/octree.c.o
+liboctree.a: CMakeFiles/octree.dir/src/entity_compaction.c.o
 liboctree.a: CMakeFiles/octree.dir/src/geometry.c.o
+liboctree.a: CMakeFiles/octree.dir/src/geometry_prepared.c.o
+liboctree.a: CMakeFiles/octree.dir/src/geometry_query_batch.c.o
 liboctree.a: CMakeFiles/octree.dir/src/grid.c.o
 liboctree.a: CMakeFiles/octree.dir/src/morton.c.o
 liboctree.a: CMakeFiles/octree.dir/src/morton_grid.c.o
 liboctree.a: CMakeFiles/octree.dir/src/partition.c.o
 liboctree.a: CMakeFiles/octree.dir/src/static_tree.c.o
 liboctree.a: CMakeFiles/octree.dir/src/static_tree_builder.c.o
+liboctree.a: CMakeFiles/octree.dir/src/static_tree_bounds.c.o
 liboctree.a: CMakeFiles/octree.dir/src/static_tree_query.c.o
+liboctree.a: CMakeFiles/octree.dir/src/static_tree_query_entities.c.o
 liboctree.a: CMakeFiles/octree.dir/build.make
 liboctree.a: CMakeFiles/octree.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/dm3/dev/octree_c/build/tests-lto/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Linking C static library liboctree.a"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/dm3/dev/octree_c/build/tests-lto/CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Linking C static library liboctree.a"
 	$(CMAKE_COMMAND) -P CMakeFiles/octree.dir/cmake_clean_target.cmake
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/octree.dir/link.txt --verbose=$(VERBOSE)
 

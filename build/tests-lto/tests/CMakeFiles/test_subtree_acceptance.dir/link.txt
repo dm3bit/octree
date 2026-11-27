@@ -1,1 +1,1 @@
-/usr/bin/cc -O3 -DNDEBUG CMakeFiles/test_subtree_acceptance.dir/test_subtree_acceptance.c.o CMakeFiles/test_subtree_acceptance.dir/__/benchmarks/experimental/static_tree_query_baseline.c.o -o test_subtree_acceptance  ../liboctree.a -lm 
+/usr/bin/cc -O3 -DNDEBUG -flto=auto -fno-fat-lto-objects CMakeFiles/test_subtree_acceptance.dir/test_subtree_acceptance.c.o -o test_subtree_acceptance  ../liboctree.a -lm 

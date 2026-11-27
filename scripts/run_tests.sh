@@ -22,6 +22,8 @@ run_tests() {
     cmake -S . -B "$build_dir" \
         -DCMAKE_BUILD_TYPE="$build_type" \
         -DBUILD_TESTING=ON \
+        -DOCTREE_BUILD_TESTS=ON \
+        -DOCTREE_INSTALL=OFF \
         -DOCTREE_BUILD_BENCHMARKS=OFF \
         -DOCTREE_BUILD_UPSTREAM_BENCHMARKS=OFF \
         -DOCTREE_ENABLE_IPO="$ipo" \
@@ -30,7 +32,7 @@ run_tests() {
     cmake --build "$build_dir" -j
 
     ctest --test-dir "$build_dir" \
-        --output-on-failure
+        --output-on-failure --no-tests=error
 }
 
 export ASAN_OPTIONS="detect_leaks=1:halt_on_error=1"

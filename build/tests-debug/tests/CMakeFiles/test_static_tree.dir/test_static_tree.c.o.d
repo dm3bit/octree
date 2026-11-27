@@ -77,5 +77,7 @@ tests/CMakeFiles/test_static_tree.dir/test_static_tree.c.o: \
  /usr/include/x86_64-linux-gnu/bits/stdlib-float.h \
  /home/dm3/dev/octree_c/src/static_tree.h \
  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdbool.h \
- /home/dm3/dev/octree_c/src/types.h /home/dm3/dev/octree_c/src/geometry.h \
+ /home/dm3/dev/octree_c/src/types.h \
+ /home/dm3/dev/octree_c/include/octree/octree.h \
+ /home/dm3/dev/octree_c/src/geometry.h \
  /home/dm3/dev/octree_c/src/morton.h /home/dm3/dev/octree_c/src/grid.h
