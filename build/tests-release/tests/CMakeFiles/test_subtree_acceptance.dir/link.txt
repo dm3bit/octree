@@ -1,1 +1,0 @@
-/usr/bin/cc -O3 -DNDEBUG CMakeFiles/test_subtree_acceptance.dir/test_subtree_acceptance.c.o -o test_subtree_acceptance  ../liboctree.a -lm 

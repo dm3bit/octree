@@ -1,1 +1,0 @@
-/usr/bin/cc -g CMakeFiles/test_partition.dir/test_partition.c.o -o test_partition  liboctree_unity.a ../liboctree.a -lm 

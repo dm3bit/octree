@@ -1,1 +1,0 @@
-/usr/bin/cc -fsanitize=address,undefined -fno-omit-frame-pointer -g -fsanitize=address,undefined CMakeFiles/test_static_tree_query.dir/test_static_tree_query.c.o -o test_static_tree_query  liboctree_unity.a ../liboctree.a -lm 
