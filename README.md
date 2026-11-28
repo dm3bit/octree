@@ -1,6 +1,6 @@
 # Octree C
 
-[![CI](https://github.com/OWNER/REPOSITORY/actions/workflows/ci.yml/badge.svg)](https://github.com/OWNER/REPOSITORY/actions/workflows/ci.yml)
+[![CI](https://github.com/dm3bit/octree/actions/workflows/ci.yml/badge.svg)](https://github.com/OWNER/REPOSITORY/actions/workflows/ci.yml)
 
 A native C17 port of the static 3D octree functionality of [Octree (OrthoTree)](https://github.com/attcs/Octree), originally developed by attcs.
 
