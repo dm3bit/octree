@@ -1,0 +1,265 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build-and-test:
+    name: ${{ matrix.name }}
+
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+
+    strategy:
+      fail-fast: false
+
+      matrix:
+        include:
+          - name: GCC Debug
+            cc: gcc
+            build_type: Debug
+            ipo: "OFF"
+            cflags: ""
+
+          - name: GCC Release
+            cc: gcc
+            build_type: Release
+            ipo: "OFF"
+            cflags: ""
+
+          - name: GCC Release LTO
+            cc: gcc
+            build_type: Release
+            ipo: "ON"
+            cflags: ""
+
+          - name: GCC ASan UBSan
+            cc: gcc
+            build_type: Debug
+            ipo: "OFF"
+            cflags: "-fsanitize=address,undefined -fno-omit-frame-pointer"
+
+          - name: Clang Debug
+            cc: clang
+            build_type: Debug
+            ipo: "OFF"
+            cflags: ""
+
+          - name: Clang Release
+            cc: clang
+            build_type: Release
+            ipo: "OFF"
+            cflags: ""
+
+    env:
+      CC: ${{ matrix.cc }}
+      ASAN_OPTIONS: detect_leaks=1:halt_on_error=1
+      UBSAN_OPTIONS: print_stacktrace=1:halt_on_error=1
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+        with:
+          submodules: recursive
+          persist-credentials: false
+
+      - name: Compiler information
+        run: |
+          $CC --version
+          cmake --version
+
+      - name: Configure
+        run: |
+          cmake -S . -B build/ci \
+            -DCMAKE_BUILD_TYPE=${{ matrix.build_type }} \
+            -DCMAKE_C_FLAGS="${{ matrix.cflags }}" \
+            -DBUILD_TESTING=ON \
+            -DOCTREE_BUILD_TESTS=ON \
+            -DOCTREE_BUILD_BENCHMARKS=OFF \
+            -DOCTREE_BUILD_UPSTREAM_BENCHMARKS=OFF \
+            -DOCTREE_ENABLE_IPO=${{ matrix.ipo }} \
+            -DOCTREE_INSTALL=OFF
+
+      - name: Build
+        run: cmake --build build/ci --parallel
+
+      - name: Test
+        run: |
+          ctest --test-dir build/ci \
+            --output-on-failure \
+            --no-tests=error
+
+  formatting:
+    name: Code formatting
+
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - name: Install clang-format
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y clang-format
+
+      - name: Formatter information
+        run: clang-format --version
+
+      - name: Configure
+        run: |
+          cmake -S . -B build/format \
+            -DOCTREE_BUILD_TESTS=OFF \
+            -DOCTREE_BUILD_BENCHMARKS=OFF \
+            -DOCTREE_ENABLE_IPO=OFF \
+            -DOCTREE_ENABLE_FORMAT_TARGETS=ON \
+            -DOCTREE_INSTALL=OFF
+
+      - name: Check formatting
+        run: |
+          cmake --build build/format --target format-check
+
+  static-analysis:
+    name: Clang static analysis
+
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+
+    strategy:
+      fail-fast: false
+
+      matrix:
+        build_type:
+          - Debug
+          - Release
+
+    env:
+      CC: clang
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - name: Install clang-tidy
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y clang-tidy
+
+      - name: Analyzer information
+        run: clang-tidy --version
+
+      - name: Configure
+        run: |
+          cmake -S . -B build/analysis \
+            -DCMAKE_BUILD_TYPE=${{ matrix.build_type }} \
+            -DCMAKE_EXPORT_COMPILE_COMMANDS=ON \
+            -DOCTREE_BUILD_TESTS=OFF \
+            -DOCTREE_BUILD_BENCHMARKS=OFF \
+            -DOCTREE_ENABLE_IPO=OFF \
+            -DOCTREE_INSTALL=OFF
+
+      - name: Analyze production sources
+        run: |
+          clang-tidy \
+            -p build/analysis \
+            --warnings-as-errors='*' \
+            src/*.c
+
+  package:
+    name: CMake package verification
+
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - name: Configure library
+        run: |
+          cmake -S . -B build/package \
+            -DCMAKE_BUILD_TYPE=Release \
+            -DCMAKE_INSTALL_PREFIX="$PWD/build/install" \
+            -DOCTREE_BUILD_TESTS=OFF \
+            -DOCTREE_BUILD_BENCHMARKS=OFF \
+            -DOCTREE_ENABLE_IPO=OFF \
+            -DOCTREE_INSTALL=ON
+
+      - name: Build library
+        run: cmake --build build/package --parallel
+
+      - name: Install library
+        run: cmake --install build/package
+
+      - name: Create consumer project
+        run: |
+          mkdir -p build/consumer
+
+          cat > build/consumer/CMakeLists.txt <<'EOF'
+          cmake_minimum_required(VERSION 3.20)
+
+          project(octree_consumer LANGUAGES C CXX)
+
+          find_package(octree CONFIG REQUIRED)
+
+          add_executable(consumer_c main.c)
+          target_compile_features(consumer_c PRIVATE c_std_17)
+          target_link_libraries(consumer_c PRIVATE octree::octree)
+
+          add_executable(consumer_cpp main.cpp)
+          target_compile_features(consumer_cpp PRIVATE cxx_std_20)
+          target_link_libraries(consumer_cpp PRIVATE octree::octree)
+
+          enable_testing()
+          add_test(NAME consumer_c COMMAND consumer_c)
+          add_test(NAME consumer_cpp COMMAND consumer_cpp)
+          EOF
+
+          cat > build/consumer/main.c <<'EOF'
+          #include <octree/octree.h>
+
+          int main(void)
+          {
+              ot_octree_t* tree = ot_octree_create();
+
+              if (!tree) {
+                  return 1;
+              }
+
+              ot_octree_destroy(tree);
+
+              return 0;
+          }
+          EOF
+
+          cp build/consumer/main.c build/consumer/main.cpp
+
+      - name: Configure consumer
+        run: |
+          cmake -S build/consumer -B build/consumer-build \
+            -DCMAKE_PREFIX_PATH="$PWD/build/install"
+
+      - name: Build consumer
+        run: cmake --build build/consumer-build --parallel
+
+      - name: Test consumer
+        run: |
+          ctest --test-dir build/consumer-build \
+            --output-on-failure \
+            --no-tests=error
