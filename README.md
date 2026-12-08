@@ -224,3 +224,12 @@ from [Octree (OrthoTree)](https://github.com/attcs/Octree),
 originally developed by Attila Csikós.
 
 The original copyright and license notices are retained.
+### Exact AABB queries
+
+`ot_octree_query_aabb()` returns original geometry indices for all boxes
+intersecting a finite, closed query AABB, including touching boundaries and
+point boxes. The output capacity must cover the entire indexed entity count;
+results are unordered and unique. As with frustum culling, queries allocate
+nothing, preserve output on invalid input and require immutable borrowed
+geometry. This query uses direct axis comparisons and does not change frustum
+culling or tree construction.

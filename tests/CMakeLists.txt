@@ -112,3 +112,5 @@ target_link_libraries(test_static_tree_integration PRIVATE
 )
 
 octree_add_standalone_test(test_octree test_octree.c)
+
+octree_add_standalone_test(test_query_aabb test_query_aabb.c)

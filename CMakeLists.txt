@@ -66,6 +66,7 @@ add_library(octree STATIC
     src/static_tree_builder.c
     src/static_tree_bounds.c
     src/static_tree_query.c
+    src/static_tree_query_aabb.c
     src/static_tree_query_entities.c
 )
 

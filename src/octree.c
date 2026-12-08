@@ -154,3 +154,17 @@ bool ot_octree_frustum_cull(
         capacity,
         visible_count);
 }
+
+bool ot_octree_query_aabb(
+    const ot_octree_t* octree,
+    const ot_aabb_t* query,
+    ot_entity_id_t* ids,
+    size_t capacity,
+    size_t* count)
+{
+    if (!octree) {
+        return false;
+    }
+    return ot_static_tree_query_aabb(
+        &octree->tree, octree->entity_bounds, query, ids, capacity, count);
+}

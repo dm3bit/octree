@@ -130,6 +130,17 @@ bool ot_octree_frustum_cull(
     size_t capacity,
     size_t* visible_count);
 
+/* Exact closed AABB intersection (touching counts). Returns original
+ * geometry indices, unordered and unique. Same buffer capacity, empty-tree,
+ * failure, allocation and concurrency contracts as frustum culling.
+ * The query box must be finite with min <= max on every axis. */
+bool ot_octree_query_aabb(
+    const ot_octree_t* octree,
+    const ot_aabb_t* query,
+    ot_entity_id_t* ids,
+    size_t capacity,
+    size_t* count);
+
 #ifdef __cplusplus
 }
 #endif

@@ -51,4 +51,12 @@ bool ot_static_tree_frustum_cull(
     size_t capacity,
     size_t* visible_count);
 
+bool ot_static_tree_query_aabb(
+    const ot_static_tree_t* tree,
+    const ot_aabb_t* entity_bounds,
+    const ot_aabb_t* query,
+    ot_entity_id_t* ids,
+    size_t capacity,
+    size_t* count);
+
 #endif /* OT_STATIC_TREE_QUERY_H */
